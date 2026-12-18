@@ -98,7 +98,7 @@ Your memo skill should **not** load: a birthday message isn't a monthly memo. If
 
 **7. Improve it once.** If either test went wrong, find where the failure lives. The skill didn't load when it should have, or loaded when it shouldn't: fix the **description**. It loaded but missed a rule: fix that **instruction**. Change one thing, ask Claude to repackage the ZIP, upload it again (replacing the old one), and repeat the test that failed.
 
-> 🧰 **Two skills made for this bootcamp.** Now that you can upload a skill, you can add two that were written for this bootcamp: **practice-questions** (it quizzes you on any step's practice questions, one at a time) and **job-record-checker** (it shows you what your partner will look for in your job record). Both are optional and free: see [skills/README.md](../skills/README.md). Add them now or at home.
+> 🧰 **Two skills made for this bootcamp.** Now that you can upload a skill, you can add two that were written for this bootcamp: **practice-questions** (it quizzes you on any step's practice questions, one at a time) and **job-record-checker** (it shows you what your partner will look for in your job record). Both are optional and free: see [skills/README.md](../skills/README.md). Add them to Claude now or at home. On the full route they're already in OpenCode, from Module 2 on: nothing to install.
 
 **8. Answer the three questions, then connect a source.** Hina's problem is AI inventing Excel menus. A connector to an official source helps. Microsoft publishes one for its documentation, called **Microsoft Learn**. First, in your notebook, answer the three questions for it:
 

@@ -43,7 +43,12 @@ Learners are beginners, many reading English as a second language. Use short sen
 
 ## If the script can't run
 
-On Claude, skills need **Code execution and file creation** (in newer layouts, **Create and edit files**) on under **Settings, Capabilities**. If code can't run, ask the learner to paste the step's whole **Practice questions** section (with the answers, inside the closed *Open the answers* block), and run the quiz from it by hand under the same rules: copy each question word for word, never look at an answer until they've answered, and quote the explanation as written.
+Sometimes code can't run: on Claude, skills need **Code execution and file creation** (in newer layouts, **Create and edit files**) on under **Settings, Capabilities**; in **OpenCode**, the Inkwell desk's limits deny every command. Then run the quiz by reading, under the same rules:
+
+- **If you can read the bootcamp folder** (OpenCode opened inside the learner's clone): open the step's `step-NN-*/README.md` and read its **Practice questions** section **only down to the question you're asking**. Copy that question word for word. Open the `### Answers` block only after the learner has answered, and read only that question's answer line.
+- **Otherwise**, ask the learner to paste the step's whole Practice questions section (the answers stay inside the closed *Open the answers* block), and use it the same way.
+
+Quote the bootcamp's explanation as written, and say that you ran the quiz by reading, not by code.
 
 ## Commands
 

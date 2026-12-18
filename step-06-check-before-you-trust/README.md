@@ -10,10 +10,7 @@ This is the step the whole bootcamp turns on. You write your checks **before** t
 
 AI work can look finished when it isn't. In Step 02 you checked by going through everything. That doesn't scale, and it lets the result decide what you look at. So you write a short list of checks **before** you see the result. Four kinds cover most jobs:
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/checks-and-decision-dark.png">
-  <img alt="Write four kinds of checks before the result comes back, run them, then decide: accept, correct or reject" src="../assets/checks-and-decision-light.png">
-</picture>
+<img alt="Write four kinds of checks before the result comes back, run them, then decide: accept, correct or reject" src="../assets/checks-and-decision.png">
 
 | Check | What you do | In this job |
 | --- | --- | --- |

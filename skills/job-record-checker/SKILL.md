@@ -39,7 +39,7 @@ Keep it short and plain: learners are beginners, many reading English as a secon
 
 ## If the script can't run
 
-On Claude, skills need **Code execution and file creation** (in newer layouts, **Create and edit files**) on under **Settings, Capabilities**. Without it, do your half only, and go through the code's list by hand: each field of the record template present and filled in, the four brief parts named, the three limits filled, each check with a pass or fail and its evidence, one clear decision. Say that you did it by reading, not by code.
+On Claude, skills need **Code execution and file creation** (in newer layouts, **Create and edit files**) on under **Settings, Capabilities**; in **OpenCode**, the Inkwell desk's limits deny every command. Without code, read `references/standard.md` yourself, do your half, and go through the code's list by hand: each field of the record template present and filled in, the four brief parts named, the three limits filled, each check with a pass or fail and its evidence, one clear decision. Say that you did it by reading, not by code.
 
 ## Commands
 

@@ -61,10 +61,7 @@ Everyone does the same bootcamp, with the same final job. Module 2 can be done t
 
 If you're unsure, choose the full route: it's where AI agents and AI Workers really happen. You can switch to the browser route at any time; you can switch the other way after doing Part B.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/two-routes-dark.png">
-  <img alt="Two routes: the browser route uses only Claude and ChatGPT; the full AI Worker route adds GitHub Desktop and OpenCode. Both finish the bootcamp" src="../assets/two-routes-light.png">
-</picture>
+<img alt="Two routes: the browser route uses only Claude and ChatGPT; the full AI Worker route adds GitHub Desktop and OpenCode. Both finish the bootcamp" src="../assets/two-routes.png">
 
 ### Part A: everyone (about 35 minutes)
 

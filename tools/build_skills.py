@@ -36,3 +36,11 @@ for name in ("practice-questions", "job-record-checker"):
             for f in sorted(files):
                 p = os.path.join(d, f); z.write(p, os.path.join(name, os.path.relpath(p, base)))
     print("wrote", zp)
+
+# Copies OpenCode finds on its own: it looks for .agents/skills/ in the folder it opens and every folder above it,
+# so a learner who opens inkwell-desk/ (or any folder in their clone) gets both skills.
+for name in ("practice-questions", "job-record-checker"):
+    dst = os.path.join(ROOT, ".agents", "skills", name)
+    shutil.rmtree(dst, ignore_errors=True)
+    shutil.copytree(os.path.join(ROOT, "skills", name), dst, ignore=shutil.ignore_patterns("__pycache__"))
+    print("copied", dst)

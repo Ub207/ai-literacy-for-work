@@ -10,10 +10,7 @@ Most bad AI results come from a job that left something out. You learn the **fou
 
 A capable new colleague on their first day can do good work, *if* you tell them what you want. An AI is the same, except that it often doesn't ask. Faced with a gap, it may ask you, but it is just as likely to infer an answer, refuse, or quietly guess, and a guess looks the same as a fact. A **brief** closes the gaps before the work starts. It has four parts:
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/four-part-brief-dark.png">
-  <img alt="The four-part brief: outcome, context, format and constraints" src="../assets/four-part-brief-light.png">
-</picture>
+<img alt="The four-part brief: outcome, context, format and constraints" src="../assets/four-part-brief.png">
 
 | Part | The question it answers | For the November summary |
 | --- | --- | --- |

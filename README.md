@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-  <img alt="AI Literacy for Work: Learn to Work with AI Workers. Understand AI. Delegate work. Verify results. Stay in control." src="assets/hero-light.png">
-</picture>
+<img alt="AI Literacy for Work: Learn to Work with AI Workers. Understand AI. Delegate work. Verify results. Stay in control." src="assets/hero.png">
 
 # AI Literacy for Work
 
@@ -37,10 +34,7 @@ You learn by doing. Every step is a real job for a small business, done in Claud
 
 The two modules climb one ladder, a rung at a time. Each rung hands AI more of the work, and asks more of you as its manager.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ladder-dark.png">
-  <img alt="The ladder: from chatbot to AI Worker, one rung at a time" src="assets/ladder-light.png">
-</picture>
+<img alt="The ladder: from chatbot to AI Worker, one rung at a time" src="assets/ladder.png">
 
 | Rung | What it means | Where you do it |
 | --- | --- | --- |
@@ -71,10 +65,7 @@ By the end of the bootcamp you can:
 
 ## How you work with AI: 10-80-10
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ten-eighty-ten-dark.png">
-  <img alt="10-80-10: you direct the first 10 percent, AI does the middle 80, you verify the final 10" src="assets/ten-eighty-ten-light.png">
-</picture>
+<img alt="10-80-10: you direct the first 10 percent, AI does the middle 80, you verify the final 10" src="assets/ten-eighty-ten.png">
 
 | The first 10 percent: **you direct** | The middle 80 percent: **AI does the work** | The final 10 percent: **you verify** |
 | --- | --- | --- |
@@ -162,10 +153,7 @@ A bootcamp starts a skill; using it keeps it. Each step ends with a reflection, 
 
 This bootcamp is the on-ramp. When you've finished, seven hands-on bootcamps, open to everyone on GitHub, take you further. Each is a GitHub repo you fork and work through step by step, and each prepares you for an exam. They use the same habits you learned here: brief the AI, check its work, decide what it may do, and record it.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/next-steps-dark.png">
-  <img alt="Next steps: this bootcamp is the on-ramp to bootcamp 1, Put AI Workers to Work, then three routes: managers, builders, founders and FDEs" src="assets/next-steps-light.png">
-</picture>
+<img alt="Next steps: this bootcamp is the on-ramp to bootcamp 1, Put AI Workers to Work, then three routes: managers, builders, founders and FDEs" src="assets/next-steps.png">
 
 **Start with bootcamp 1**, which builds straight on this one. Then pick a route:
 

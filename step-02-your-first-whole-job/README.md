@@ -17,10 +17,7 @@ Your role changes. You stop doing the adding up, and you do the two things no AI
 
 This is the **10-80-10** way of working that the whole bootcamp follows:
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/ten-eighty-ten-dark.png">
-  <img alt="10-80-10: you direct the first 10 percent, AI does the middle 80, you verify the final 10" src="../assets/ten-eighty-ten-light.png">
-</picture>
+<img alt="10-80-10: you direct the first 10 percent, AI does the middle 80, you verify the final 10" src="../assets/ten-eighty-ten.png">
 
 | The first 10 percent: you direct | The middle 80 percent: AI does the work | The final 10 percent: you verify |
 | --- | --- | --- |

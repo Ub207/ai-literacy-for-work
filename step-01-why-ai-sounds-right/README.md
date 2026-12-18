@@ -10,10 +10,7 @@ Before you hand AI any real work, you need to know where its answers come from, 
 
 ### How an AI app works
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/how-an-ai-app-works-dark.png">
-  <img alt="How an AI app works: your input goes into the context, the model predicts an answer and can call tools, and you check the result" src="../assets/how-an-ai-app-works-light.png">
-</picture>
+<img alt="How an AI app works: your input goes into the context, the model predicts an answer and can call tools, and you check the result" src="../assets/how-an-ai-app-works.png">
 
 Eight ideas explain most of what you'll see in this bootcamp:
 
@@ -42,10 +39,7 @@ So the first skill of AI at work is this: **judge an answer by its evidence, not
 
 The bootcamp's title promises AI Workers. Here is the ladder you'll climb, one rung at a time:
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/ladder-dark.png">
-  <img alt="The ladder: from chatbot to AI Worker, one rung at a time" src="../assets/ladder-light.png">
-</picture>
+<img alt="The ladder: from chatbot to AI Worker, one rung at a time" src="../assets/ladder.png">
 
 | Level | Your relationship with AI | Where you do it |
 | --- | --- | --- |

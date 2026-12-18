@@ -36,10 +36,7 @@ That gives you **three layers** of control, and you use all three today:
 2. **Permission** (`opencode.jsonc`): the app blocks it, whatever the AI decides.
 3. **Verification** (GitHub Desktop): you read every change before you commit it. Nothing is kept until a person has read it.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/three-layers-dark.png">
-  <img alt="Three layers of control: instruction in AGENTS.md, permission in opencode.jsonc, verification in GitHub Desktop" src="../assets/three-layers-light.png">
-</picture>
+<img alt="Three layers of control: instruction in AGENTS.md, permission in opencode.jsonc, verification in GitHub Desktop" src="../assets/three-layers.png">
 
 The app can enforce limits on **actions** (read, write, browse). It can't enforce limits on **judgement**, such as "no discount over 10 percent": those stay in `AGENTS.md`, and in your checks.
 

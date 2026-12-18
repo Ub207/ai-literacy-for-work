@@ -36,10 +36,7 @@ Three templates come back again and again, until you can write them without look
 
 ## Two routes through Module 2
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/two-routes-dark.png">
-  <img alt="Two routes: the browser route uses only Claude and ChatGPT; the full AI Worker route adds GitHub Desktop and OpenCode. Both finish the bootcamp" src="../assets/two-routes-light.png">
-</picture>
+<img alt="Two routes: the browser route uses only Claude and ChatGPT; the full AI Worker route adds GitHub Desktop and OpenCode. Both finish the bootcamp" src="../assets/two-routes.png">
 
 In Step 00 you choose a route. Both finish the bootcamp:
 
@@ -48,10 +45,7 @@ In Step 00 you choose a route. Both finish the bootcamp:
 
 ## How you work on the full route: three layers
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/three-layers-dark.png">
-  <img alt="Three layers of control: instruction in AGENTS.md, permission in opencode.jsonc, verification in GitHub Desktop" src="../assets/three-layers-light.png">
-</picture>
+<img alt="Three layers of control: instruction in AGENTS.md, permission in opencode.jsonc, verification in GitHub Desktop" src="../assets/three-layers.png">
 
 From Step 07, an AI agent works on a folder of files in OpenCode. Three layers keep it safe:
 
