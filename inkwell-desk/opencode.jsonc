@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // Inkwell's limits, enforced by OpenCode itself, not just requested.
+  // allow = may do, ask = ask first (you approve it), deny = never.
+  // When several rules match, the LAST one wins, so the general rules come first.
+
+  // Never put a session on a public link.
+  "share": "disabled",
+
+  "permissions": [
+    // May do: read and search files.
+    { "action": "read", "resource": "*", "effect": "allow" },
+    { "action": "glob", "resource": "*", "effect": "allow" },
+    { "action": "grep", "resource": "*", "effect": "allow" },
+
+    // Never: write anywhere, run commands (including git), or use the web.
+    { "action": "edit", "resource": "*", "effect": "deny" },
+    { "action": "shell", "resource": "*", "effect": "deny" },
+    { "action": "webfetch", "resource": "*", "effect": "deny" },
+    { "action": "websearch", "resource": "*", "effect": "deny" },
+    { "action": "external_directory", "resource": "*", "effect": "deny" },
+
+    // Ask first: writing a file in the drafts folder. Nowhere else.
+    { "action": "edit", "resource": "drafts/*", "effect": "ask" }
+  ]
+}

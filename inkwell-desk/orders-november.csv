@@ -1,0 +1,25 @@
+order_id,date,customer,item,qty,unit_price_rs,line_total_rs,status
+ORD-1101,2026-11-02,Al-Noor School,A4 paper (ream),20,1150,23000,paid
+ORD-1102,2026-11-03,Zara Ahmed,Gel pens (pack of 10),2,650,1300,paid
+ORD-1103,2026-11-04,Bilal Traders,Printer ink cartridge,3,2600,7800,paid
+ORD-1104,2026-11-05,Bright Future Academy,Registers (200 pages),40,320,12800,unpaid
+ORD-1105,2026-11-06,Hamza Khan,Scientific calculator,1,4200,4200,paid
+ORD-1106,2026-11-07,Al-Noor School,Whiteboard markers (box),10,900,9000,paid
+ORD-1107,2026-11-09,Sana Iqbal,Notebooks (pack of 5),4,750,3000,paid
+ORD-1107,2026-11-09,Sana Iqbal,Notebooks (pack of 5),4,750,3000,paid
+ORD-1108,2026-11-10,City Clinic,A4 paper (ream),10,1150,11500,unpaid
+ORD-1109,2026-11-11,Usman Ali,Geometry box,2,850,1700,paid
+ORD-1110,2026-11-12,Bright Future Academy,Gel pens (pack of 10),15,650,9750,paid
+ORD-1111,2026-11-13,Hira Shah,Registers (200 pages),10,320,3200,paid
+ORD-1112,2026-11-17,Sana Iqbal,Notebooks (pack of 5),2,750,1500,paid
+ORD-1113,2026-11-18,Kamran Malik,Office chair mat,1,6500,6500,paid
+ORD-1114,2026-11-18,Al-Noor School,Printer ink cartridge,4,2600,10400,unpaid
+ORD-1115,2026-11-19,Zara Ahmed,Sticky notes (pack),3,450,1530,paid
+ORD-1116,2026-11-20,City Clinic,Whiteboard markers (box),5,900,4500,paid
+ORD-1117,2026-11-23,Hamza Khan,A4 paper (ream),3,1150,3450,paid
+ORD-1118,2026-11-24,Bilal Traders,A4 paper (ream),25,1150,28750,paid
+ORD-1119,2026-11-25,Usman Ali,Scientific calculator,1,4200,4200,returned
+ORD-1120,2026-11-26,Bright Future Academy,Whiteboard markers (box),8,900,7200,unpaid
+ORD-1121,2026-11-27,Hira Shah,Gel pens (pack of 10),6,650,3900,paid
+ORD-1122,2026-11-27,Al-Noor School,Registers (200 pages),30,320,9600,paid
+ORD-1123,2026-11-28,Kamran Malik,Printer ink cartridge,2,2600,5200,paid

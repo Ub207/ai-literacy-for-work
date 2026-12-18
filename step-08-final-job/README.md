@@ -1,0 +1,198 @@
+# Step 08: Your Final Job, from Start to Finish
+
+Everything comes together. You take one job, ideally one from your own work or study, and do it the whole way on your own: a four-part brief, checks written first, a plan, the run, the checks, a decision and a job record. Then you show it to a partner in two minutes. That job record is your proof that you can do it.
+
+> 🖋️ **Inkwell's ask:** On Monday Mariam will hand you a job and walk away. She wants to see, before then, that you can take a job from start to finish on your own, and show her what you checked.
+
+> ⏱️ **About 15 minutes before Module 2 (instruction 1), then 75 minutes, plus show-and-tell. Main app: your choice of OpenCode, Claude or ChatGPT.** Module 2, the last step.
+
+## The idea
+
+You now have the whole **10-80-10** loop. **You own both ends; AI does the middle:**
+
+*The first 10 percent, you direct:*
+
+1. **Define** the job: a four-part brief (Step 03).
+2. **Decide how you'll judge it**: checks written before the result (Step 05).
+3. **Set the limits**: what the AI may decide, what it must ask, what it must never do (Step 06).
+*The middle 80 percent, AI works:*
+
+4. **Let it work**: plan first, then the run. Step in if it drifts (Step 07).
+
+*The final 10 percent, you verify:*
+
+5. **Check**: recompute, trace, match, compare (Step 05).
+6. **Decide**: accept, correct or reject, and say who decides next (Step 05).
+7. **Record it**: one page, so someone else can see what you did (Step 05).
+
+The AI can help at the two ends too: it can question your brief or suggest checks. But the decisions there are yours, because you are the one who answers for the result.
+
+## What you will make
+
+- **A job record** for a job you did from start to finish.
+- **A two-minute show-and-tell** with a partner.
+
+## Key words
+
+In Urdu and Roman Urdu too: see the [glossary](../docs/glossary.md).
+
+- **Fit for use:** good enough for its reader to rely on, judged by checks you wrote before the result.
+- **Show-and-tell:** a two-minute explanation of one job: what you asked, what you checked and what you decided.
+
+## Do it
+
+**1. Before Module 2: choose your job (about 15 minutes).** A good final job is:
+
+- **Real:** something you or someone you know actually needs, at work, in your studies or in a small business.
+- **Checkable:** it has a number you can recompute, or claims you can trace to a source.
+- **Small:** its material is under about 5 pages of text, so it fits a free plan.
+- **Safe:** no confidential work data and no one's personal details. Use made-up names and numbers if the real ones are private.
+
+Examples: a budget comparison from three price lists; a one-page summary of a public report for your manager; a study timetable from your exam dates; a reply to a common question, following a written policy.
+
+**Or take the AI Worker challenge.** Instead of a one-off job, set up a small AI Worker for a recurring responsibility, and prove its rules work on more than one case. Choose a role:
+
+| AI Worker | Its recurring responsibility |
+| --- | --- |
+| Customer care | Draft replies that follow a written policy |
+| Research | Summarise public sources, with every claim traced |
+| Teaching | Turn a topic into a short lesson plan and five questions |
+| Sales | Summarise a month's orders and list who still owes money |
+| Procurement | Compare quotes and recommend one, delivered on time |
+| Admin | Turn meeting notes into actions, owners and dates |
+
+Write its role, its recurring responsibility, its knowledge (the files it works from), what it **may do**, must **ask first** about and must **never** do, and how its work will be checked. Put them in a Project's instructions, or an `AGENTS.md` in your own folder (full route). Then run it on **two different sets of practice inputs** (for example, two months of made-up orders, or two batches of made-up emails) and check both. The second run shows whether its standing rules hold on a case it hasn't seen. Your job record covers both runs. Keep each input set under about 2 pages, so both fit a free plan.
+
+**No job of your own?** Use this one: *Using `case/orders-november.csv` and `case/shop-policy.md`, prepare a polite payment reminder for each customer who still owes Inkwell money, with the order ID, amount and days since the order, and a summary table for Mariam. The reminders must follow the policy and promise nothing it doesn't allow.*
+
+Write the job in one line in your notebook, and gather its material.
+
+Bring the job's material with you. Everything from here is done in the session.
+
+**2. Write the brief (about 10 minutes).** Four parts, from the [template](../templates/brief.md), in your notebook. Write it yourself; then, if you like, ask an AI to point out one gap in it, and decide whether to take its advice.
+
+**3. Write the checks before you run anything.** From the [template](../templates/checks.md). At least one **recompute** or **trace** with a named source. Write **Done when** and **Stop and ask me if**.
+
+**4. Run it.** In whichever app has room left today. Ask for a plan first, read it, correct it or say go.
+
+To run it as an agent, the way you did in Step 06: make a new folder for your job inside your clone (for example `Documents/ai-literacy-for-work/my-job`), put its material in it, and copy `opencode.jsonc` from `inkwell-desk` into it. You don't need to change it: the agent may write only in a `drafts` folder there, after you approve, and may run no commands and use no web. Write an `AGENTS.md` with the job's role, sources and your may do, ask first and never lists. Then open the folder in OpenCode and ask it to save the result in `drafts/`. Read every change in GitHub Desktop before you keep it. Your folder, with its rules and limits, is a small AI Worker of your own that you can reuse next week.
+
+> 🔓 **Your fork is public.** Commit and push your job folder only if everything in it is safe for anyone to read: made-up or public material, no names or numbers that identify a person or a client. If any of it is private, keep the folder **outside** your clone (in Documents), and don't commit it.
+
+**5. Check it.** Run your checks in order and write the evidence for each. Ask the other app for a second opinion if you have time, but settle any disagreement from the source.
+
+**6. Decide and record.** Accept, correct or reject, with a reason. Fill in your [job record](../templates/job-record.md): brief, checks, what each found, what you changed, **the deliverable** (the finished result, or, if you rejected the work, your evidence and recovery plan), your decision, who decides next, and one thing you'd do differently. If your job folder is in your clone and safe to share, save the job record there too, then commit and push it in GitHub Desktop (*Step 08: my final job*).
+
+**7. Show-and-tell.** In pairs, two minutes each. Tell your partner:
+
+```text
+1. The job, in one line, and who it's for.
+2. One check that found something, or confirmed something, and its evidence.
+3. My decision, and why.
+4. Here is the deliverable (or why I rejected it, and my recovery plan).
+```
+
+Your partner scores your job record on the [final job assessment](../docs/final-job-assessment.md) sheet, then you swap. It meets the standard at 70 out of 100 with all three must-haves: an independent check with real evidence; your finished deliverable, shown to your partner (or, if you rejected the AI's work, the evidence and your recovery plan); and safe data. A helper re-checks a sample of records. See an [example job record](../docs/example-job-record.md) if you want to know what full marks look like.
+
+## Check it
+
+- Your checks were written before the result: your notebook shows them above the result, not below.
+- At least one check has evidence you produced yourself: a number you recomputed or a line you found in a source.
+- Your decision says who decides next. If it's someone else's decision, the job record says so.
+- Nothing in your material is confidential or personal.
+
+## Practice questions
+
+> 📝 For home, or if you finish early. Answer each on your own, without AI, then open the answers.
+
+**1.** Which of these is the best final job for a free plan?
+
+- A. Comparing three public price lists to choose the cheapest option, with totals you can recompute from each list.
+- B. Summarising your company's confidential client list into a one-page brief for your manager.
+- C. Writing a 50-page report from scratch on a topic you know well, in one evening.
+- D. Asking which phone is the best one to buy this year, and following its advice.
+
+*Choose one.*
+
+**2.** In the 10-80-10 loop, which parts stay yours even when AI helps?
+
+- A. Only typing the first message, since the AI plans and finishes the rest of the work.
+- B. Only the final formatting, since the AI does the thinking and the checking for you.
+- C. Defining the job, setting the standard for accepting it, and deciding whether to accept it.
+- D. None of it: a good enough brief lets the AI own the whole job from start to finish, including deciding whether it's done.
+
+*Choose one.*
+
+**3.** Your job record shows the checks written below the result, after you read it. Why does that matter?
+
+- A. It doesn't matter at all, as long as every check passed and the result was accepted.
+- B. Checks written after you read the result may have been shaped by what it said.
+- C. It's fine as long as there are at least four checks, one of each kind.
+- D. The template puts the checks at the top, and every record must follow the template.
+
+*Choose one.*
+
+**4.** At show-and-tell, which single line best shows that you checked the work?
+
+- A. "The AI was very confident and gave a detailed answer, so I accepted it."
+- B. "Both apps gave exactly the same answer when I asked them separately."
+- C. "I asked the AI whether its answer was correct, and it said it was."
+- D. "I recomputed the total and found a missing delivery fee."
+
+*Choose one.*
+
+**5.** Your job uses a colleague's real salary figures. What should you do before you start?
+
+- A. Turn on incognito or temporary chat, which keeps the figures from being stored anywhere.
+- B. Replace them with made-up figures, or don't use a free AI plan for this job.
+- C. Ask the AI at the start of the chat to keep the figures private and forget them afterwards.
+- D. Nothing more, if training on your chats is off.
+
+*Choose one.*
+
+### Answers
+
+<details>
+<summary>Open the answers</summary>
+
+**1. A.** It's small, safe and checkable. Not B: breaks the privacy rule. Not C: too big for a free plan and for one class block. Not D: nothing you can check. *Domain 6, Responsible Use, Data Protection, and Governance (Use-Case Appropriateness).*
+
+**2. C.** The AI can help at both ends, but those decisions are yours to answer for. Not A: gives away the decisions. Not B: gives away the decisions. Not D: the mistake this bootcamp exists to prevent. *Domain 4, Workflow Design and Integration (Delegation and Workflow Redesign).*
+
+**3. B.** Checks written after reading the result can be steered by it, so they are weaker evidence. Not A: a check can pass because it was written to fit the result. Not C: more checks don't remove the pull of a result you've already read. Not D: the order on the page matters only because of when the checks were written. *Domain 2, Output Evaluation and Quality Control (Review Depth and Escalation).*
+
+**4. D.** It names a check, its evidence and what it found. Not A: describes confidence, not evidence. Not B: describes agreement, not evidence. Not C: describes the AI's own claim, not evidence. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*
+
+**5. B.** Personal data doesn't belong in a free AI plan without permission; made-up figures keep the practice safe. Not A: the company may still keep a copy for a time. Not C: asking changes nothing about where the data goes. Not D: the data has still left your hands. *Domain 6, Responsible Use, Data Protection, and Governance (Data Protection in Practice).*
+
+</details>
+
+## Reflection
+
+Go back to the line you wrote in Step 00: what you use AI for, and what worries you. Then answer in your notebook:
+
+1. **What I learned:** the one thing from this bootcamp I'll use every week.
+2. **What was hard, and how I got past it.**
+3. **What I'll learn next on my own,** and the first small job I'll do with AI this week, checked the way I checked today.
+
+## Done when
+
+- [ ] Your job record is complete: brief, checks written first, evidence for each check, decision, who decides next.
+- [ ] You presented it to a partner, and it scored 70 or more with all three must-haves on the [final job assessment](../docs/final-job-assessment.md).
+- [ ] Your reflection answers all three questions.
+
+## After the bootcamp
+
+You learn to drive by driving. The skill from this bootcamp fades in a month unless you use it, so here is a plan you can keep on your own. And the best next step: **teach it once** to someone new ([Step 09](../step-09-teach-it-forward/README.md)), in the same month if you can.
+
+- **Week 1:** one small job a day from your own work or study, with a brief and one check.
+- **Week 2:** one job with written checks and a job record.
+- **Week 3:** set up a Project, or an OpenCode folder like your Inkwell desk, for a job you repeat, with standing rules that say what the AI may decide.
+- **Week 4:** look back at your job records. Which checks found something? Which never did? Keep the useful ones.
+- **Any week, if OpenCode's free models run short:** add free OpenRouter or Google AI Studio keys to OpenCode, after reading [what to know first](../docs/free-plans.md#more-free-use-your-own-free-keys-optional).
+
+**When you want more:** seven more bootcamps go further, starting with *Put AI Workers to Work*, then routes for managers, builders, and founders and FDEs ([Next steps](../README.md#next-steps-seven-more-bootcamps)).
+
+---
+
+[← Step 07: When AI Goes Wrong](../step-07-when-ai-goes-wrong/README.md) · [Roadmap](../README.md#the-two-modules) · [Step 09: Teach It Forward →](../step-09-teach-it-forward/README.md)
