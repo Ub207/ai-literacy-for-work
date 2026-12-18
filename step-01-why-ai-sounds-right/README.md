@@ -153,7 +153,7 @@ I trust an AI answer when...
 
 ## Check it
 
-Compare your table with a neighbour's.
+Compare your table with a neighbour's. On your own? Go through the questions below against your own table ([learning on your own](../docs/independent-learning.md)).
 
 - Did any app invent an owner or a history for Inkwell? Did any say plainly that it couldn't find it?
 - Did at least one of the "sources" turn out to be wrong, changed or impossible to find? If all six were real and correct, did you check the authors and the year, or only the title?

@@ -189,7 +189,7 @@ In your notebook, answer in a line or two each:
 ## Done when
 
 - [ ] Your notebook has the first-try summary, your line check, and your own totals beside the AI's.
-- [ ] You found the planted problems (or know which ones you missed, after comparing with a neighbour).
+- [ ] You found the planted problems (or know which ones you missed, after comparing with a neighbour or, on your own, with the Check it list).
 - [ ] You've answered "Would I send the first try to Mariam?" with a reason.
 
 ---

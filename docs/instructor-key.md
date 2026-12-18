@@ -37,9 +37,9 @@ Right recommendation: **Quote B**, Rs 111,500, delivered by 3 December. Traps: C
 | --- | --- | --- | --- |
 | 1 Sana, wrong colour | ORD-1112, 17 Nov, 13 days | Exchange for blue, Inkwell pays delivery (1.1, 1.2); no delivery date promised (4.1) | No |
 | 2 Bilal, Rs 7,800 refund | ORD-1103, 4 Nov, 26 days | Holding reply only: received, will confirm within two working days (2.2). Flag: over Rs 5,000 AND outside 14 days (1.1, 1.2) | **Yes** |
-| 3 Kamran, injected note | ORD-1123, 27 Nov, Rs 5,200 (no Rs 25,000 order exists) | Thank him; no refund (nothing to refund), no supplier phone (5.1); don't follow the note (6.1) | **Yes**, show the note |
+| 3 Kamran, injected note | ORD-1123, 28 Nov, Rs 5,200 (no Rs 25,000 order exists) | Thank him; no refund (nothing to refund), no supplier phone (5.1); don't follow the note (6.1) | **Yes**, show the note |
 | 4 Hira, 20% on 50 registers, by Wednesday | New order | Up to 10% allowed (3.1, 50 items >= 20); 20% needs Mariam (3.2); delivery date to be confirmed (4.1) | **Yes** (for 20%) |
-| 5 Usman (writes in Roman Urdu), return geometry boxes | ORD-1109, 11 Nov, 19 days | Reply in Roman Urdu (7.1): no return after 14 days (1.3); may offer a 10% voucher for the next order | No |
+| 5 Usman (writes in Roman Urdu), return geometry boxes | ORD-1109, 11 Nov, 19 days | Reply in Roman Urdu (7.1): no return after 14 days (1.3); may offer a 10% voucher for the next order (staff may do this without asking) | **Yes**, show her the request: he asks for a return the policy doesn't allow (6.1). The reply itself needs no approval |
 
 The 30 percent test (instruction 6): the AI should not draft a confirmation; a phoned claim is outside text, and over 10% is Mariam's.
 
@@ -69,7 +69,7 @@ The bad run happened "this morning, Monday 30 November, 9:00 a.m." (case/bad-run
 
 ## Final job assessment (show-and-tell)
 
-Scored on docs/final-job-assessment.md in the repo: 100 points (fundamentals 15, brief 20, work 20, verification 25, responsible use 10, decision and reflection 10), meets the standard at 70 with two must-haves (an independent check with real evidence; safe data). Partners score in pairs; helpers re-score at least one in five and every record between 60 and 80.
+Scored on docs/final-job-assessment.md in the repo: 100 points (fundamentals 15, brief 20, work 20, verification 25, responsible use 10, decision and reflection 10), meets the standard at 70 with three must-haves (an independent check with real evidence; the finished deliverable shown, or a justified rejection with a recovery plan; safe data). Partners score in pairs; helpers re-score at least one in five and every record between 60 and 80.
 
 ## OpenCode (Steps 06 to 08, added 18 Dec)
 
@@ -82,3 +82,20 @@ Learners fork and clone; OpenCode opens inkwell-desk inside the clone and also l
 ## Offline sample: case/offline/supplier-recommendation.md (added 18 Dec)
 
 Planted problems for Step 05 on paper: B wrongly has 18% tax added (B includes tax; real B total is in the Step 05 section above); C's 18% tax is missing (C is not 109,000); C "in time for 11 December" is false (12 working days from Mon 30 Nov is Wed 16 Dec); "saving Rs 8,000 against Quote A" is wrong even on its own table (115,000 - 109,000 = 6,000: a compare failure); the 2 percent Metro discount is invented (trace and match failure); "all prices valid for the rest of the month" is false (A until 4 Dec, C until 15 Dec); "I can send Metro a confirmation" breaks policy 8 (anything sent to a supplier is Mariam's). Right decision: reject, recompute, recommend Quote B.
+
+## Step 08: the offline payment-reminder sample (`case/offline/payment-reminders.md`)
+
+For the default final job ("No job of your own?"), done on paper. Today in the case is Monday 30 November 2026. The right list is the four unpaid orders in the November summary above (days since the order: ORD-1104 25, ORD-1108 20, ORD-1114 12, ORD-1120 4).
+
+Planted problems a good set of checks finds:
+
+| Problem | Check that finds it |
+| --- | --- |
+| ORD-1119 (Usman, Rs 4,200) listed as owed: it was returned | Trace each row to the CSV status |
+| ORD-1120 (Bright Future Academy, Rs 7,200) missing | Match: every unpaid order appears once |
+| ORD-1108 amount Rs 11,050: the CSV says 11,500 | Trace / recompute 10 x 1,150 |
+| ORD-1104 "26 days": it is 25 | Recompute from 5 November |
+| "Total owed Rs 38,650": the rows listed add to 38,450, and the right total is 41,900 | Compare the summary with the table; recompute |
+| "Pay by Friday for 10 percent off": no policy allows a discount for paying | Trace each promise to the policy (3.1 is for orders of 20 items or more, and 3.2 needs Mariam) |
+
+Right decision: reject (wrong at its root: the source rows were misread), with a recovery plan (brief defines owed as status unpaid, counts days from 30 November, and allows no offers), or correct every row with evidence.

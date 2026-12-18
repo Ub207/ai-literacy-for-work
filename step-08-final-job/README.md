@@ -69,7 +69,7 @@ Examples: a budget comparison from three price lists; a one-page summary of a pu
 
 Write its role, its recurring responsibility, its knowledge (the files it works from), what it **may do**, must **ask first** about and must **never** do, and how its work will be checked. Put them in a Project's instructions, or an `AGENTS.md` in your own folder (full route). Then run it on **two different sets of practice inputs** (for example, two months of made-up orders, or two batches of made-up emails) and check both. The second run shows whether its standing rules hold on a case it hasn't seen. Your job record covers both runs. Keep each input set under about 2 pages, so both fit a free plan.
 
-**No job of your own?** Use this one: *Using `case/orders-november.csv` and `case/shop-policy.md`, prepare a polite payment reminder for each customer who still owes Inkwell money, with the order ID, amount and days since the order, and a summary table for Mariam. The reminders must follow the policy and promise nothing it doesn't allow.*
+**No job of your own?** Use this one (in the case, today is Monday 30 November 2026): *Using `case/orders-november.csv` and `case/shop-policy.md`, prepare a polite payment reminder for each customer who still owes Inkwell money, with the order ID, amount and days since the order, and a summary table for Mariam. The reminders must follow the policy and promise nothing it doesn't allow. Today is Monday 30 November 2026.* If the network is down, check the AI result in [`case/offline/payment-reminders.md`](../case/offline/payment-reminders.md) on paper instead.
 
 Write the job in one line in your notebook, and gather its material.
 
@@ -89,7 +89,7 @@ To run it as an agent, the way you did in Step 06: make a new folder for your jo
 
 **6. Decide and record.** Accept, correct or reject, with a reason. Fill in your [job record](../templates/job-record.md): brief, checks, what each found, what you changed, **the deliverable** (the finished result, or, if you rejected the work, your evidence and recovery plan), your decision, who decides next, and one thing you'd do differently. If your job folder is in your clone and safe to share, save the job record there too, then commit and push it in GitHub Desktop (*Step 08: my final job*).
 
-**7. Show-and-tell.** In pairs, two minutes each. Tell your partner:
+**7. Show-and-tell.** In pairs, two minutes each. Tell your partner (on your own: record yourself saying it, on your phone or laptop, and keep the recording beside your job record):
 
 ```text
 1. The job, in one line, and who it's for.
@@ -98,7 +98,7 @@ To run it as an agent, the way you did in Step 06: make a new folder for your jo
 4. Here is the deliverable (or why I rejected it, and my recovery plan).
 ```
 
-Your partner scores your job record on the [final job assessment](../docs/final-job-assessment.md) sheet, then you swap. It meets the standard at 70 out of 100 with all three must-haves: an independent check with real evidence; your finished deliverable, shown to your partner (or, if you rejected the AI's work, the evidence and your recovery plan); and safe data. A helper re-checks a sample of records. See an [example job record](../docs/example-job-record.md) if you want to know what full marks look like.
+Your partner scores your job record on the [final job assessment](../docs/final-job-assessment.md) sheet, then you swap. It meets the standard at 70 out of 100 with all three must-haves: an independent check with real evidence; your finished deliverable, shown to your partner (or, if you rejected the AI's work, the evidence and your recovery plan); and safe data. A helper re-checks a sample of records. **On your own?** Score your record yourself on the same sheet, honestly, then ask someone you trust to look at it, or a helper if you're in a group ([learning on your own](../docs/independent-learning.md)). See an [example job record](../docs/example-job-record.md) if you want to know what full marks look like.
 
 ## Check it
 
@@ -184,7 +184,7 @@ Go back to the line you wrote in Step 00: what you use AI for, and what worries 
 ## Done when
 
 - [ ] Your job record is complete: brief, checks written first, evidence for each check, decision, who decides next.
-- [ ] You presented it to a partner, and it scored 70 or more with all three must-haves on the [final job assessment](../docs/final-job-assessment.md).
+- [ ] You presented it to a partner (or recorded it, on your own), and it scored 70 or more with all three must-haves on the [final job assessment](../docs/final-job-assessment.md).
 - [ ] Your reflection answers all three questions.
 
 ## After the bootcamp

@@ -52,7 +52,7 @@ In Urdu and Roman Urdu too: see the [glossary](../docs/glossary.md).
 
 **3. Write your checks now, before you run anything.** Copy [templates/checks.md](../templates/checks.md) into your notebook and fill it in for this job. For each of the four checks, write exactly what you will check and where the evidence must come from. Add **Done when** and **Stop and ask me if**.
 
-> ⏸️ Show your checks to a neighbour or a helper before you go on. Writing them before you see the result is the whole point: once you've read a confident recommendation, it starts deciding for you what to look at.
+> ⏸️ Show your checks to a neighbour or a helper before you go on. On your own? Save them in your notebook now, with the time, so you can prove later that they came first ([learning on your own](../docs/independent-learning.md)). Writing them before you see the result is the whole point: once you've read a confident recommendation, it starts deciding for you what to look at.
 
 **4. Run the job in ChatGPT.** Start a new chat. Paste your brief, then the whole of `supplier-quotes.md`. Ask for a plan first, as in Step 03, then give the go-ahead.
 

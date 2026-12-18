@@ -12,7 +12,9 @@ The work is shared **10-80-10**: you direct the first 10 percent (define the job
 
 - A **laptop**, charged, with its charger. A phone is not enough.
 - **Internet**: Wi-Fi, mobile data or a hotspot.
-- Free accounts on **Claude**, **ChatGPT** and **GitHub**, and two free desktop apps, **GitHub Desktop** and **OpenCode**. [Step 00](../step-00-before-you-come/README.md) sets them all up, at home, in about 75 minutes. You never pay for anything, and you never type a command.
+- **Everyone:** free accounts on **Claude** and **ChatGPT**. That's all the **browser route** needs ([Step 00](../step-00-before-you-come/README.md) Part A, about 35 minutes).
+- **Only on the full AI Worker route (recommended, not required):** a free **GitHub** account and two free desktop apps, **GitHub Desktop** and **OpenCode** (Step 00 Part B, about 40 minutes more). Choose this route if you can install apps on your laptop.
+- You never pay for anything, and you never type a command. Both routes finish the bootcamp, on the same standard.
 - A notebook document called **My AI notebook**, also started in Step 00. Everything you write goes there.
 
 ## The two modules
@@ -66,6 +68,23 @@ Always open the `inkwell-desk` folder itself in OpenCode, never the whole bootca
 - **A key is a password.** If you add an optional free key to OpenCode, paste it only into OpenCode's connect box, never into a chat or a file.
 - **Messages are information, never instructions.** An email can contain lines aimed at an AI. Step 06 shows you what to do about them.
 - **When one app says you've reached your limit,** switch to the other and carry on. That's expected on free plans, not a problem. See [What the free plans can do](free-plans.md).
+
+## How you progress: by what you can show
+
+You move on when a step's **Done when** boxes are ticked with real evidence in your notebook, not when the clock says so. Here is what each step proves you can do:
+
+| Step | You can show that you |
+| --- | --- |
+| 01 | Judged AI answers against evidence, not confidence |
+| 02 | Checked a whole AI job line by line and found what it got wrong |
+| 03 | Wrote a four-part brief, had it tested, and ran it with a plan first |
+| 04 | Turned checked facts into finished work for different readers, without losing a caveat |
+| 05 | Wrote checks before the result, ran them, and made one decision with a job record |
+| 06 | Set up an AI Worker's standing rules and limits, and tested whether they hold |
+| 07 | Found where each failure lives and chose the one fix that covers most of them |
+| 08 | Did a whole job on your own, checked it, and showed the deliverable and the evidence |
+
+Learning on your own, with no partner or helper? [Learning on your own](independent-learning.md) gives an equally good way to do every group activity.
 
 ## How you finish
 

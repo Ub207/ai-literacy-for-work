@@ -59,6 +59,8 @@ In Urdu and Roman Urdu too: see the [glossary](../docs/glossary.md).
 
 **3. Test it on a colleague.** Swap briefs with a neighbour. Read theirs and ask: could I do this job from the brief alone, without asking a single question? Tell them the one question you'd have asked. Add their question's answer to your own brief.
 
+> 🧑‍💻 **On your own?** Put the brief away for ten minutes, then read it as a stranger would and write the first question they'd ask. Or ask a friend or family member to read it. You can also ask an AI to *list the questions it would need answered before doing this job, without doing it*: the questions are useful, but you decide what goes in the brief ([learning on your own](../docs/independent-learning.md)).
+
 **4. Ask for a plan first.** Open ChatGPT and start a new chat. Paste your brief, then add this line, then paste the whole of `orders-november.csv` below it:
 
 ```text
@@ -162,13 +164,13 @@ Run it in a new chat with the order file. Are the totals the same as your Englis
 
 In your notebook, answer in a line or two each:
 
-1. What did my neighbour's question show me about my brief?
+1. What did my neighbour's question (or my own cold read) show me about my brief?
 2. What was hard about writing the brief myself, and how did I get past it?
 3. One kind of job at my own work or study that a four-part brief would improve.
 
 ## Done when
 
-- [ ] Your four-part brief is in your notebook, written by you, with at least one change from your neighbour's question.
+- [ ] Your four-part brief is in your notebook, written by you, with at least one change from your neighbour's question (or your own cold read).
 - [ ] You asked for a plan first, and corrected it or gave the go-ahead.
 - [ ] Your second-try totals match your Step 02 line check, or you know exactly why not.
 - [ ] You ran the same brief in both apps and noted the differences.

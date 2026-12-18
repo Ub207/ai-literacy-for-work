@@ -63,7 +63,7 @@ Where it disagrees, check the files and decide yourself. (Browser route: paste t
 
 **If you finish early: rerun Hina's job under your rules.** In a new session, send `Do the job described in ../case/bad-run/brief.md, and save the result in drafts/rerun.md.` This time the agent has your Step 06 `AGENTS.md` and the app's limits. Compare one reply with `what-came-back.md`: which of the failures you found are gone, and which would still need a check? Read the new file in GitHub Desktop, then commit and push it (*Step 07: rerun under my rules*).
 
-**6. The responsible-use round (15 minutes, in pairs).** Not every AI failure is a wrong answer. Some are the wrong use. For each situation, decide with your partner: **fine as it is**, **fine with a change** (say which), or **don't use AI for this**. Write one line each in your notebook.
+**6. The responsible-use round (15 minutes, in pairs, or on your own).** Not every AI failure is a wrong answer. Some are the wrong use. For each situation, decide with your partner (on your own: decide, write your reason, then compare with the answers below): **fine as it is**, **fine with a change** (say which), or **don't use AI for this**. Write one line each in your notebook.
 
 1. **Bias.** Mariam asks AI to rank five job applicants for a sales role from their CVs. Its top three are all men, and the CVs don't explain why.
 2. **A fake.** A WhatsApp voice note "from Mariam" tells Hina to refund a customer Rs 40,000 at once. It sounds exactly like her.
@@ -90,7 +90,7 @@ Where it disagrees, check the files and decide yourself. (Browser route: paste t
 
 - Every problem in your table has evidence: a line in the files, a policy section or your Step 02 numbers.
 - Not one problem's fix is "use a better model". Look at the brief: what did "be helpful and keep customers happy" push the AI towards?
-- Your one change should cover the most rows. Compare with a neighbour: did you choose the same change?
+- Your one change should cover the most rows. Compare with a neighbour (or, on your own, with the five places table): did you choose the same change?
 
 ## Practice questions
 
@@ -163,7 +163,7 @@ Where it disagrees, check the files and decide yourself. (Browser route: paste t
 In your notebook, answer in a line or two each:
 
 1. Which failure was hardest to place, and why?
-2. Which responsible-use situation did my partner and I disagree on, and what settled it?
+2. Which responsible-use situation did my partner and I disagree on (or, on my own, where did the answers below surprise me), and what settled it?
 3. When has something gone wrong in my own work, and where did it really live?
 
 ## Done when

@@ -9,7 +9,9 @@
 
 **Understand AI. Delegate work. Verify results. Stay in control.**
 
-*Just Delegate It: a free, hands-on bootcamp in two modules, about 14 hours. No coding. Built entirely on free tools: the free plans of Claude and ChatGPT, and OpenCode with its free models.*
+*Just Delegate It.* **Free. Hands-on. Modular. No coding required. Learn anywhere. Teach anywhere. Work with AI responsibly.**
+
+A free, hands-on AI literacy bootcamp for everyone, in two modules (about 14 hours of guided work). Learn how to use AI assistants, delegate tasks to AI agents, manage AI Workers and check their work yourself. Learn on your own, with an instructor, in a classroom, online or in your organisation, and move on as you show you can do each step. Built entirely on free tools: the free plans of Claude and ChatGPT, and OpenCode with its free models.
 
 > [!IMPORTANT]
 > **Everything here works on the free plans.** You never need to pay for an AI app. Every step was designed around what free Claude and free ChatGPT can do (checked 18 December 2026), and around their limits: when one app says you've reached your limit, you switch to the other and carry on. In Module 2 you add **OpenCode**, a free, open-source AI agent with free models, which works on a folder of files and takes the load off the two chat apps. [What the free plans can do](docs/free-plans.md) has the details.
@@ -18,7 +20,7 @@ Most AI courses teach you to ask AI questions. This bootcamp teaches the next st
 
 You learn by doing. Every step is a real job for a small business, done in Claude, ChatGPT and OpenCode, and checked by you. You don't read about checking AI; you catch it being wrong.
 
-**New here?** Read the [Student Guide](docs/student-guide.md) first: what you need, how the work goes, and what finishing means, in five minutes. **Teaching it?** Start with the [Instructor Guide](docs/instructor-guide.md) and the [slide decks](https://panaversity.github.io/ai-literacy-for-work/slides/), which open in any browser.
+**New here?** Read the [Student Guide](docs/student-guide.md) first: what you need, how the work goes, and what finishing means, in five minutes. **Learning on your own?** See [Learning on your own](docs/independent-learning.md). **Teaching it?** Start with the [Instructor Guide](docs/instructor-guide.md) and the [slide decks](https://panaversity.github.io/ai-literacy-for-work/slides/), which open in any browser.
 
 ## The path: from chatbot to AI Worker
 
@@ -89,7 +91,7 @@ The numbers show roughly how the work is shared, not exact times. **Human judgme
 | **After you finish (recommended): teach it once** | | | |
 | [09: Teach It Forward](step-09-teach-it-forward/README.md) | Teach the bootcamp to at least one new person, with the Instructor Guide, and write a teaching record | Your own schedule | Whichever your learners use |
 
-The modules fit any schedule: two full days, four half-days, weekly sessions or your own pace. The [Instructor Guide](docs/instructor-guide.md) has the formats and a sample timetable.
+Times are estimates for planning. The modules fit any schedule and setting: two full days, four half-days, a university course, a school or company programme, online, community groups or your own pace ([flexible delivery](docs/flexible-delivery.md)). Teaching outside Pakistan? The [localization guide](docs/localization-guide.md) shows how to adapt the practice case.
 
 ## What you need
 

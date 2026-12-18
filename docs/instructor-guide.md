@@ -79,7 +79,7 @@ The slides follow the steps, and the step is always the source: if they ever dis
 
 ## Choose a format
 
-The steps carry no days or times, so you can run them in any format. Keep the order of the steps, and keep each step in one sitting where you can (Step 06 splits cleanly after instruction 2).
+The steps carry no days or times, so you can run them in any format: [Flexible delivery](flexible-delivery.md) covers university courses, schools, companies, online, self-paced and community groups, and the [localization guide](localization-guide.md) explains how to adapt the practice case to your country and language. Keep the order of the steps, and keep each step in one sitting where you can (Step 06 splits cleanly after instruction 2).
 
 | Format | How to split it |
 | --- | --- |
