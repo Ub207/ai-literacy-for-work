@@ -34,12 +34,22 @@ Three templates come back again and again, until you can write them without look
 
 ## Two routes through Module 2
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/two-routes-dark.png">
+  <img alt="Two routes: the browser route uses only Claude and ChatGPT; the full AI Worker route adds GitHub Desktop and OpenCode. Both finish the bootcamp" src="../assets/two-routes-light.png">
+</picture>
+
 In Step 00 you choose a route. Both finish the bootcamp:
 
 - **Browser route:** Claude and ChatGPT only, in your web browser. Your first AI Worker (Step 06) lives in a Claude Project. Setup takes about 35 minutes. Good if your laptop isn't yours to install on, is very old, or you're short of time.
 - **Full AI Worker route (recommended):** adds **OpenCode**, a free AI agent that works on a folder of files, and **GitHub Desktop**. Setup takes about 75 minutes.
 
 ## How you work on the full route: three layers
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/three-layers-dark.png">
+  <img alt="Three layers of control: instruction in AGENTS.md, permission in opencode.jsonc, verification in GitHub Desktop" src="../assets/three-layers-light.png">
+</picture>
 
 From Step 06, an AI agent works on a folder of files in OpenCode. Three layers keep it safe:
 
@@ -64,7 +74,7 @@ You've finished the bootcamp when:
 1. Steps 00 to 08 are done, on either route, each with its **Done when** boxes ticked.
 2. Your **Step 08 job record** meets the standard on the [final job assessment](final-job-assessment.md): 70 points out of 100, with three must-haves: an independent check with real evidence, your finished deliverable (or a justified rejection with a recovery plan), and safe data. The [example job record](example-job-record.md) shows what a strong one looks like.
 
-**Then, recommended: teach it once.** Take someone new through the bootcamp ([Step 09](../step-09-teach-it-forward/README.md)), using the public [Instructor Guide](instructor-guide.md) and its slide decks. It isn't required to finish, but it's how the bootcamp spreads, and teaching it is how you learn it properly.
+**Then, recommended: teach it once.** Take someone new through the bootcamp ([Step 09](../step-09-teach-it-forward/README.md)), using the public [Instructor Guide](instructor-guide.md) and its [slide decks](https://panaversity.github.io/ai-literacy-for-work/slides/), which open in any browser. It isn't required to finish, but it's how the bootcamp spreads, and teaching it is how you learn it properly.
 
 **Next: seven more bootcamps.** This bootcamp is the on-ramp. Start with *Put AI Workers to Work*, then choose a route: managers, builders, or founders and FDEs. The README lists all seven ([Next steps](../README.md#next-steps-seven-more-bootcamps)).
 

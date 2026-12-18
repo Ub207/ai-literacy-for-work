@@ -8,6 +8,11 @@ Everything comes together. You take one job, ideally one from your own work or s
 
 ## The idea
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/whole-loop-dark.png">
+  <img alt="The whole loop: define, decide how you'll judge, set limits, let AI work, check, decide, record" src="../assets/whole-loop-light.png">
+</picture>
+
 You now have the whole **10-80-10** loop. **You own both ends; AI does the middle:**
 
 *The first 10 percent, you direct:*
@@ -15,6 +20,7 @@ You now have the whole **10-80-10** loop. **You own both ends; AI does the middl
 1. **Define** the job: a four-part brief (Step 03).
 2. **Decide how you'll judge it**: checks written before the result (Step 05).
 3. **Set the limits**: what the AI may decide, what it must ask, what it must never do (Step 06).
+
 *The middle 80 percent, AI works:*
 
 4. **Let it work**: plan first, then the run. Step in if it drifts (Step 07).

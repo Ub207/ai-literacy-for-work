@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+  <img alt="AI Literacy for Work: Learn to Work with AI Workers. Understand AI. Delegate work. Verify results. Stay in control." src="assets/hero-light.png">
+</picture>
+
 # AI Literacy for Work
 
 ### Learn to Work with AI Workers
@@ -13,11 +18,16 @@ Most AI courses teach you to ask AI questions. This bootcamp teaches the next st
 
 You learn by doing. Every step is a real job for a small business, done in Claude, ChatGPT and OpenCode, and checked by you. You don't read about checking AI; you catch it being wrong.
 
-**New here?** Read the [Student Guide](docs/student-guide.md) first: what you need, how the work goes, and what finishing means, in five minutes.
+**New here?** Read the [Student Guide](docs/student-guide.md) first: what you need, how the work goes, and what finishing means, in five minutes. **Teaching it?** Start with the [Instructor Guide](docs/instructor-guide.md) and the [slide decks](https://panaversity.github.io/ai-literacy-for-work/slides/), which open in any browser.
 
 ## The path: from chatbot to AI Worker
 
 The two modules climb one ladder, a rung at a time. Each rung hands AI more of the work, and asks more of you as its manager.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ladder-dark.png">
+  <img alt="The ladder: from chatbot to AI Worker, one rung at a time" src="assets/ladder-light.png">
+</picture>
 
 | Rung | What it means | Where you do it |
 | --- | --- | --- |
@@ -47,6 +57,11 @@ By the end of the bootcamp you can:
 - **teach it to someone else**, with the Instructor Guide in this repo
 
 ## How you work with AI: 10-80-10
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ten-eighty-ten-dark.png">
+  <img alt="10-80-10: you direct the first 10 percent, AI does the middle 80, you verify the final 10" src="assets/ten-eighty-ten-light.png">
+</picture>
 
 | The first 10 percent: **you direct** | The middle 80 percent: **AI does the work** | The final 10 percent: **you verify** |
 | --- | --- | --- |
@@ -132,6 +147,11 @@ A bootcamp starts a skill; using it keeps it. Each step ends with a reflection, 
 ## Next steps: seven more bootcamps
 
 This bootcamp is the on-ramp. When you've finished, seven hands-on bootcamps, open to everyone on GitHub, take you further. Each is a GitHub repo you fork and work through step by step, and each prepares you for an exam. They use the same habits you learned here: brief the AI, check its work, decide what it may do, and record it.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/next-steps-dark.png">
+  <img alt="Next steps: this bootcamp is the on-ramp to bootcamp 1, Put AI Workers to Work, then three routes: managers, builders, founders and FDEs" src="assets/next-steps-light.png">
+</picture>
 
 **Start with bootcamp 1**, which builds straight on this one. Then pick a route:
 

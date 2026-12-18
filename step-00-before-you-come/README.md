@@ -61,6 +61,11 @@ Everyone does the same bootcamp, with the same final job. Module 2 can be done t
 
 If you're unsure, choose the full route: it's where AI agents and AI Workers really happen. You can switch to the browser route at any time; you can switch the other way after doing Part B.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/two-routes-dark.png">
+  <img alt="Two routes: the browser route uses only Claude and ChatGPT; the full AI Worker route adds GitHub Desktop and OpenCode. Both finish the bootcamp" src="../assets/two-routes-light.png">
+</picture>
+
 ### Part A: everyone (about 35 minutes)
 
 **1. Create your Claude account.** Go to [claude.ai](https://claude.ai), choose to sign up, and use an email address you can open now. Enter the code it emails you. If you already have a free account, just sign in.

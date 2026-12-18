@@ -10,6 +10,11 @@ Sooner or later an AI result will be wrong in a way your checks catch, or nearly
 
 When a result is wrong, the tempting fixes are "use a better model" or "rewrite everything". Both usually miss. First find **where the failure lives**, the place it comes from, and fix that place and nothing else. Five places cover most failures:
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/five-places-dark.png">
+  <img alt="Five places a failure lives: the brief, the sources, the rules, outside text, the model, each with its fix" src="../assets/five-places-light.png">
+</picture>
+
 | Where it lives | What it looks like | The fix |
 | --- | --- | --- |
 | **The brief** | The AI guessed because the job didn't say | Add the missing outcome, definition or format |
