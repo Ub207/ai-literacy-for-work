@@ -10,15 +10,15 @@ This bootcamp runs entirely on free tools: the **free** plans of Claude and Chat
 | --- | --- | --- | --- |
 | Chat on the web, desktop and phone | Yes | Yes | Every step |
 | Voice mode (talk instead of typing) | Yes | Yes | Step 01, instruction 7 |
-| Upload a file | Yes | Limited (a few a day) | Steps 02 to 08 |
+| Upload a file | Yes | Limited (a few a day) | Steps 02 to 09 |
 | Run code to calculate, and create and edit files | Yes | Limited (data analysis) | Step 02, instruction 6b; Step 04, instruction 6 |
 | Search the web | Yes | Yes | Step 01 |
 | A document you edit beside the chat | Artifacts and Claude Docs | Canvas | Step 04 |
 | A spreadsheet, short deck, diagram or designed page beside the chat | Claude Sheets, Slides, Whiteboards and Design | Canvas (documents and code only) | Step 04, instruction 3b |
-| Skills (ready-made know-how, such as making Word or PDF files) | Yes | Yes | Step 04, instruction 6 |
-| Connectors (link to apps such as Google Drive) | Yes | Check your app | Shown by the instructor only: they reach your real accounts |
+| Skills (ready-made know-how, such as making Word or PDF files, and your own) | Yes, including uploading your own | Check your app | Step 04, instruction 6 (ready-made); Step 05 (your own) |
+| Connectors (link to other apps and sources) | Yes; one custom connector | Check your app (ChatGPT calls them apps) | Step 05: one public source that needs no account (Microsoft Learn). Connectors to real accounts: shown by the instructor only |
 | Desktop extensions | Yes, in Claude Desktop | Not offered | Not used |
-| Projects (files and standing instructions that every chat inside can use) | Up to 5 | Yes | Steps 03 and 04 (your *Inkwell* Project), and Step 06 (the route without OpenCode) |
+| Projects (files and standing instructions that every chat inside can use) | Up to 5 | Yes | Steps 03 and 04 (your *Inkwell* Project), and Step 07 (the route without OpenCode) |
 | Memory across chats, and your preferences | Yes | Limited | Step 00 (you write your preferences and decide whether to keep memory on) |
 | A chat that isn't saved or remembered | Incognito chat | Temporary chat | Step 01, test 4 |
 | Turn off training on your chats | Yes, in settings | Yes, in settings | Step 00 |
@@ -41,7 +41,7 @@ You won't need any of these. They are listed so you know why the bootcamp doesn'
 
 ## OpenCode and its free models
 
-[OpenCode](https://opencode.ai/) is a free, open-source **AI agent**: a desktop app for Windows, macOS and Linux that works on the files in a folder you open. It is what the two chat apps' free plans leave out: "working directly in the folders on your computer". You use it in Module 2, in Steps 06 to 08.
+[OpenCode](https://opencode.ai/) is a free, open-source **AI agent**: a desktop app for Windows, macOS and Linux that works on the files in a folder you open. It is what the two chat apps' free plans leave out: "working directly in the folders on your computer". You use it in Module 2, in Steps 07 to 09.
 
 | | What it means for you |
 | --- | --- |
@@ -50,7 +50,7 @@ You won't need any of these. They are listed so you know why the bootcamp doesn'
 | **Data use differs by model** | Some free models' providers keep nothing and don't train on it; others may use what you send to improve the model, or keep it for 30 days. Prefer one that says it isn't used for training, and use **practice data only** whichever you pick |
 | **Usage** | Free use is limited, but the amount isn't published. If a model stops answering, choose another free model |
 | **Limits it enforces** | `opencode.jsonc` in the folder sets what the agent may do (**allow**), must ask you about (**ask**) and may never do (**deny**). Without such a file, OpenCode allows almost everything, including writing anywhere in your clone and running git, which is why the Inkwell desk ships with one that allows writing only in `drafts/` and denies every command |
-| **Old laptops** | It doesn't run on very old processors (for example Intel Core 2). those laptops take the browser route (Step 00), with a Claude Project in Step 06 |
+| **Old laptops** | It doesn't run on very old processors (for example Intel Core 2). those laptops take the browser route (Step 00), with a Claude Project in Step 07 |
 
 On 18 December 2026 the free models included DeepSeek V4.1 Flash Free and Hy4 flash Free (whose providers don't keep or train on your data), and several others that may. The list will have changed by the time you read this.
 
@@ -71,7 +71,7 @@ Treat a key like a password: paste it only into OpenCode's connect box, never in
 
 What to do: the steps take turns between the two apps, so neither runs out. If one app says you've reached your limit, **switch to the other app and carry on**. Every step works in either app. This is also a lesson: a job that belongs to you, not to one app, survives an outage.
 
-**2. How much you can paste.** ChatGPT Free reads about 12 pages of text in one go. Every practice file in this bootcamp is far shorter than that. When you bring your own job in Step 08, keep it under about 5 pages.
+**2. How much you can paste.** ChatGPT Free reads about 12 pages of text in one go. Every practice file in this bootcamp is far shorter than that. When you bring your own job in Step 09, keep it under about 5 pages.
 
 **Uploads.** ChatGPT Free allows only a few uploads a day. So you **paste** the practice files instead of uploading them: open the file, select all, copy, paste into the chat. Each step says which file to paste.
 
@@ -85,7 +85,7 @@ Each step names a **main app**. Use another one when the main one hits its limit
 | 02 | Claude | |
 | 03 | ChatGPT | The same job in the other app, so you see the brief matters more than the app |
 | 04 | Claude | Claude Docs and Sheets; ChatGPT's canvas works too |
-| 05 | ChatGPT, then Claude as the second opinion | |
-| 06 | OpenCode | An agent on a folder: standing rules in `AGENTS.md`, limits enforced by `opencode.jsonc`. A Claude Project if OpenCode won't run |
-| 07 | OpenCode | The bad run, read inside the same desk folder; ChatGPT if OpenCode won't run |
-| 08 | Your choice | OpenCode if you want a reusable folder for your job |
+| 06 | ChatGPT, then Claude as the second opinion | |
+| 07 | OpenCode | An agent on a folder: standing rules in `AGENTS.md`, limits enforced by `opencode.jsonc`. A Claude Project if OpenCode won't run |
+| 08 | OpenCode | The bad run, read inside the same desk folder; ChatGPT if OpenCode won't run |
+| 09 | Your choice | OpenCode if you want a reusable folder for your job |

@@ -7,7 +7,7 @@
 | You may change | For example |
 | --- | --- |
 | **Currency** | Rupees to naira, pounds or dollars. Change every amount consistently, including the policy limits (Rs 5,000 refund limit, 10 percent discount) |
-| **Language** | The policy's language rule (section 7) and the Urdu and Roman Urdu tasks can use any local language. Keep at least one customer email in a language other than the main one, because checking a translation is part of Step 04 and Step 06 |
+| **Language** | The policy's language rule (section 7) and the Urdu and Roman Urdu tasks can use any local language. Keep at least one customer email in a language other than the main one, because checking a translation is part of Step 04 and Step 07 |
 | **Names** | The shop, the owner (Mariam), staff, customers and suppliers |
 | **Local terms** | Ream, register, voucher: use the words your learners use |
 | **Tax** | Keep one quote that excludes tax, at your local rate, so the "tax included or not" trap still works |

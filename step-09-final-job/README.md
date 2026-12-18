@@ -1,10 +1,10 @@
-# Step 08: Your Final Job, from Start to Finish
+# Step 09: Your Final Job, from Start to Finish
 
 Everything comes together. You take one job, ideally one from your own work or study, and do it the whole way on your own: a four-part brief, checks written first, a plan, the run, the checks, a decision and a job record. Then you show it to a partner in two minutes. That job record is your proof that you can do it.
 
 > 🖋️ **Inkwell's ask:** On Monday Mariam will hand you a job and walk away. She wants to see, before then, that you can take a job from start to finish on your own, and show her what you checked.
 
-> ⏱️ **About 15 minutes before Module 2 (instruction 1), then 75 minutes, plus show-and-tell. Main app: your choice of OpenCode, Claude or ChatGPT.** Module 2, the last step.
+> ⏱️ **About 15 minutes before Module 2 (instruction 1), then 75 minutes, plus show-and-tell and a 15-minute look ahead. Main app: your choice of OpenCode, Claude or ChatGPT.** Module 2, the last step.
 
 ## The idea
 
@@ -18,18 +18,18 @@ You now have the whole **10-80-10** loop. **You own both ends; AI does the middl
 *The first 10 percent, you direct:*
 
 1. **Define** the job: a four-part brief (Step 03).
-2. **Decide how you'll judge it**: checks written before the result (Step 05).
-3. **Set the limits**: what the AI may decide, what it must ask, what it must never do (Step 06).
+2. **Decide how you'll judge it**: checks written before the result (Step 06).
+3. **Set the limits**: what the AI may decide, what it must ask, what it must never do (Step 07).
 
 *The middle 80 percent, AI works:*
 
-4. **Let it work**: plan first, then the run. Step in if it drifts (Step 07).
+4. **Let it work**: plan first, then the run. Step in if it drifts (Step 08).
 
 *The final 10 percent, you verify:*
 
-5. **Check**: recompute, trace, match, compare (Step 05).
-6. **Decide**: accept, correct or reject, and say who decides next (Step 05).
-7. **Record it**: one page, so someone else can see what you did (Step 05).
+5. **Check**: recompute, trace, match, compare (Step 06).
+6. **Decide**: accept, correct or reject, and say who decides next (Step 06).
+7. **Record it**: one page, so someone else can see what you did (Step 06).
 
 The AI can help at the two ends too: it can question your brief or suggest checks. But the decisions there are yours, because you are the one who answers for the result.
 
@@ -81,13 +81,13 @@ Bring the job's material with you. Everything from here is done in the session.
 
 **4. Run it.** In whichever app has room left today. Ask for a plan first, read it, correct it or say go.
 
-To run it as an agent, the way you did in Step 06: make a new folder for your job inside your clone (for example `Documents/ai-literacy-for-work/my-job`), put its material in it, and copy `opencode.jsonc` from `inkwell-desk` into it. You don't need to change it: the agent may write only in a `drafts` folder there, after you approve, and may run no commands and use no web. Write an `AGENTS.md` with the job's role, sources and your may do, ask first and never lists. Then open the folder in OpenCode and ask it to save the result in `drafts/`. Read every change in GitHub Desktop before you keep it. Your folder, with its rules and limits, is a small AI Worker of your own that you can reuse next week.
+To run it as an agent, the way you did in Step 07: make a new folder for your job inside your clone (for example `Documents/ai-literacy-for-work/my-job`), put its material in it, and copy `opencode.jsonc` from `inkwell-desk` into it. You don't need to change it: the agent may write only in a `drafts` folder there, after you approve, and may run no commands and use no web. Write an `AGENTS.md` with the job's role, sources and your may do, ask first and never lists. Then open the folder in OpenCode and ask it to save the result in `drafts/`. Read every change in GitHub Desktop before you keep it. Your folder, with its rules and limits, is a small AI Worker of your own that you can reuse next week.
 
 > 🔓 **Your fork is public.** Commit and push your job folder only if everything in it is safe for anyone to read: made-up or public material, no names or numbers that identify a person or a client. If any of it is private, keep the folder **outside** your clone (in Documents), and don't commit it.
 
 **5. Check it.** Run your checks in order and write the evidence for each. Ask the other app for a second opinion if you have time, but settle any disagreement from the source.
 
-**6. Decide and record.** Accept, correct or reject, with a reason. Fill in your [job record](../templates/job-record.md): brief, checks, what each found, what you changed, **the deliverable** (the finished result, or, if you rejected the work, your evidence and recovery plan), your decision, who decides next, and one thing you'd do differently. If your job folder is in your clone and safe to share, save the job record there too, then commit and push it in GitHub Desktop (*Step 08: my final job*).
+**6. Decide and record.** Accept, correct or reject, with a reason. Fill in your [job record](../templates/job-record.md): brief, checks, what each found, what you changed, **the deliverable** (the finished result, or, if you rejected the work, your evidence and recovery plan), your decision, who decides next, and one thing you'd do differently. If your job folder is in your clone and safe to share, save the job record there too, then commit and push it in GitHub Desktop (*Step 09: my final job*).
 
 **7. Show-and-tell.** In pairs, two minutes each. Tell your partner (on your own: record yourself saying it, on your phone or laptop, and keep the recording beside your job record):
 
@@ -187,9 +187,52 @@ Go back to the line you wrote in Step 00: what you use AI for, and what worries 
 - [ ] You presented it to a partner (or recorded it, on your own), and it scored 70 or more with all three must-haves on the [final job assessment](../docs/final-job-assessment.md).
 - [ ] Your reflection answers all three questions.
 
+## Look ahead: where AI work is going (about 15 minutes)
+
+You've finished the bootcamp. This last part shows three things you'll meet as soon as you use AI at work, and asks you to decide what you'll do about each. It isn't scored. Facts below were checked on 18 December 2026; plans and prices change, so check the links before you rely on them.
+
+### MCP Apps: apps that open inside the chat
+
+In Step 05 you connected Claude to a source. An **MCP App** is a connector that goes one step further: instead of answering only in text, it shows a small **interactive screen inside the chat**, such as a chart you can adjust, a form, a board of tasks or a design. MCP Apps became an official part of MCP, the open standard connectors are built on, in January 2026, and they work in Claude (on the free plan too) and in ChatGPT ([announcement](https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/); [examples in Claude](https://claude.com/blog/interactive-tools-in-claude), such as Canva, Figma, Asana and Slack). A screen that looks finished is still AI output: the same three questions and the same checks apply, and an app that can post or send stays **ask first**.
+
+### Ambient AI Workers: Claude Duet and OpenAI Dots
+
+In this bootcamp you were always there while the AI worked. The newest AI Workers keep working when you aren't: they are **proactive, always-on and ambient**, watching your connected apps and starting work themselves. Some people call them digital chiefs of staff.
+
+- **[Claude Duet](https://claude.com/product/claude-duet)** is Anthropic's "proactive AI agent for work". It sends a morning brief, works on waiting tasks while you're away, flags time-sensitive messages and drafts follow-ups for you to review, and checks with you before important actions such as sending sensitive messages or making payments. It comes with Claude's paid plans (Pro and above), not Free.
+- **[OpenAI Dots](https://openai.com/index/introducing-dots/)** are ChatGPT's always-on agents. Each one has its own cloud computer and browser, works on projects in the background, and can be reached in ChatGPT, Slack or Teams. Actions that affect your accounts go through approval rules. They come with ChatGPT's paid plans (Plus and above), not Free.
+
+Nothing about them replaces what you learned here. They make it more important. An AI Worker that acts while you're away needs the **limits** you set in Step 07 (may do, ask first, never), **checks** written before you trust its work (Step 06), and someone who **reads what it did** and decides (your job record). The person accountable is still you.
+
+### Why a paid Claude plan, and Claude Desktop with the Chat and Code tabs
+
+You did this whole bootcamp for free, and the free plans are enough to learn. To use AI **professionally**, every working day, most people need a paid plan. On [Claude's plans page](https://claude.com/pricing), **Pro** costs US$20 a month (US$17 a month paid yearly), and adds:
+
+- **More use:** at least five times Free's use in each five-hour session, so a job doesn't stop halfway because you hit a limit.
+- **Stronger models**, such as Opus, for long and difficult work.
+- **Claude Code**, **Claude Duet**, **Research**, and **Claude in Chrome**, none of which are on Free.
+
+Then work in the **[Claude desktop app](https://claude.com/download)**, which has two tabs you'll use most:
+
+- **Chat** is what you used in this bootcamp: thinking, writing, Projects, documents, skills and connectors.
+- **Code** lets Claude work directly on **a folder on your computer**: it reads every file in it, edits them and runs commands, asking your permission for anything you haven't allowed. Despite the name, it isn't only for programmers: the folder can hold reports, spreadsheets, policies or a whole Inkwell desk. If you took the full route, you already know the habits it needs from OpenCode: a folder of files, written rules, limits, and reading every change in **GitHub Desktop** before you commit it.
+
+Why this matters for professional work: real work lives in **files**, not in chats. A folder with written rules is something your colleague, or your manager, can read and check; a paid plan keeps the work from stopping at a usage limit; and the agent tools (Code, Duet) are where AI Workers run. Before you put **work** data into any plan, check your employer's AI policy: many organisations require a business plan (such as Claude Team) for company data. ChatGPT's paid plans offer similar tools if your workplace uses them.
+
+### Decide
+
+In your notebook, answer in a line or two each:
+
+```text
+LOOK AHEAD
+An MCP App I'd use at work, and my three answers for it (read / do / whose account):
+One recurring job I'd give an ambient AI Worker, with its may do / ask first / never:
+My plan: which subscription, when, and the first job I'll do in the Code tab:
+```
+
 ## After the bootcamp
 
-You learn to drive by driving. The skill from this bootcamp fades in a month unless you use it, so here is a plan you can keep on your own. And the best next step: **teach it once** to someone new ([Step 09](../step-09-teach-it-forward/README.md)), in the same month if you can.
+You learn to drive by driving. The skill from this bootcamp fades in a month unless you use it, so here is a plan you can keep on your own. And the best next step: **teach it once** to someone new ([Step 10](../step-10-teach-it-forward/README.md)), in the same month if you can.
 
 - **Week 1:** one small job a day from your own work or study, with a brief and one check.
 - **Week 2:** one job with written checks and a job record.
@@ -197,8 +240,8 @@ You learn to drive by driving. The skill from this bootcamp fades in a month unl
 - **Week 4:** look back at your job records. Which checks found something? Which never did? Keep the useful ones.
 - **Any week, if OpenCode's free models run short:** add free OpenRouter or Google AI Studio keys to OpenCode, after reading [what to know first](../docs/free-plans.md#more-free-use-your-own-free-keys-optional).
 
-**When you want more:** seven more bootcamps go further, starting with *Put AI Workers to Work*, then routes for managers, builders, and founders and FDEs ([Next steps](../README.md#next-steps-seven-more-bootcamps)).
+**When you want more:** seven more bootcamps go further, starting with *Put AI Workers to Work*, and including building your own MCP Apps (bootcamp 2) and ambient AI Workers (bootcamp 5), then routes for managers, builders, and founders and FDEs ([Next steps](../README.md#next-steps-seven-more-bootcamps)).
 
 ---
 
-[← Step 07: When AI Goes Wrong](../step-07-when-ai-goes-wrong/README.md) · [Roadmap](../README.md#the-two-modules) · [Step 09: Teach It Forward →](../step-09-teach-it-forward/README.md)
+[← Step 08: When AI Goes Wrong](../step-08-when-ai-goes-wrong/README.md) · [Roadmap](../README.md#the-two-modules) · [Step 10: Teach It Forward →](../step-10-teach-it-forward/README.md)

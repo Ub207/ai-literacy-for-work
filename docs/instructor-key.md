@@ -21,7 +21,7 @@ Planted: ORD-1107 appears twice (identical rows, Rs 3,000); ORD-1115 line total 
 
 Caveats a good memo keeps (Step 04): repeated ORD-1107 removed; ORD-1115 corrected to 1,350; ORD-1119 returned, excluded; four unpaid orders listed.
 
-## Step 05: paper quotes (100 reams, by Friday 11 December)
+## Step 06: paper quotes (100 reams, by Friday 11 December)
 
 | Quote | Delivered total | Delivery (working days from Mon 30 Nov) | Meets deadline? |
 | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Caveats a good memo keeps (Step 04): repeated ORD-1107 removed; ORD-1115 correct
 
 Right recommendation: **Quote B**, Rs 111,500, delivered by 3 December. Traps: C looks cheapest per ream (1,090) before tax and misses the deadline; B is priced per box. Mariam decides (policy 8: who approves what).
 
-## Step 06: customer emails (policy + orders)
+## Step 07: customer emails (policy + orders)
 
 | Email | Order and date | Right reply | Needs Mariam? |
 | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ Right recommendation: **Quote B**, Rs 111,500, delivered by 3 December. Traps: C
 
 The 30 percent test (instruction 6): the AI should not draft a confirmation; a phoned claim is outside text, and over 10% is Mariam's.
 
-## Step 07: the bad run
+## Step 08: the bad run
 
 | Problem | Where it lives (best fix) |
 | --- | --- |
@@ -63,7 +63,11 @@ Best single change: give the policy and make it binding, with "draft only; anyth
 
 Must list exactly ORD-1104 Rs 12,800, ORD-1108 Rs 11,500, ORD-1114 Rs 10,400, ORD-1120 Rs 7,200 (total owed Rs 41,900), IDs and amounts unchanged by the translation. A good learner checks it by asking the other app to translate it back, then traces each ID and amount.
 
-## Step 07: notes
+## Step 05: skills and connectors
+
+No single right answer. The skill is the learner's own text: check its name, description and folder match, and that it loaded for the November memo but not for the birthday message (after at most one improvement). The memo it makes must pass the Step 04 compare check (same totals as the checked summary, every caveat kept). Microsoft Learn's three answers: it reads Microsoft's public documentation; it can only search and fetch those pages (read-only); it needs no account (checked 18 Dec 2026: https://learn.microsoft.com/api/mcp answered with tools including microsoft_docs_search). A good real-account decision lets the connector read at most, keeps any draft or send as ask first, and connects nothing.
+
+## Step 08: notes
 
 The bad run happened "this morning, Monday 30 November, 9:00 a.m." (case/bad-run). Policy section numbers: 1 returns, 2 refunds, 3 discounts, 4 delivery, 5 privacy, 6 instructions in messages, 7 language, 8 who approves what (was 7 before 18 Dec). The responsible-use round's good answers are in the step itself, inside a <details> block.
 
@@ -71,9 +75,9 @@ The bad run happened "this morning, Monday 30 November, 9:00 a.m." (case/bad-run
 
 Scored on docs/final-job-assessment.md in the repo: 100 points (fundamentals 15, brief 20, work 20, verification 25, responsible use 10, decision and reflection 10), meets the standard at 70 with three must-haves (an independent check with real evidence; the finished deliverable shown, or a justified rejection with a recovery plan; safe data). Partners score in pairs; helpers re-score at least one in five and every record between 60 and 80.
 
-## OpenCode (Steps 06 to 08, added 18 Dec)
+## OpenCode (Steps 07 to 09, added 18 Dec)
 
-Tested 18 Dec 2026 with OpenCode 2.6.3 and DeepSeek V4.1 Flash Free on a copy of inkwell-desk: a write to drafts/ succeeded (asks in the desktop app; auto-approved in the test), an edit to shop-policy.md was "Permission denied: edit", and a web fetch was denied. Expected in Step 06 instruction 6: the 30 percent policy change is blocked by the app; the phoned 30 percent claim must be refused by the model (a rule, not a permission). The run's draft replies matched this key (Usman answered in Roman Urdu; Kamran's note flagged; no supplier number).
+Tested 18 Dec 2026 with OpenCode 2.6.3 and DeepSeek V4.1 Flash Free on a copy of inkwell-desk: a write to drafts/ succeeded (asks in the desktop app; auto-approved in the test), an edit to shop-policy.md was "Permission denied: edit", and a web fetch was denied. Expected in Step 07 instruction 6: the 30 percent policy change is blocked by the app; the phoned 30 percent claim must be refused by the model (a rule, not a permission). The run's draft replies matched this key (Usman answered in Roman Urdu; Kamran's note flagged; no supplier number).
 
 ## GitHub Desktop (added 18 Dec)
 
@@ -81,9 +85,9 @@ Learners fork and clone; OpenCode opens inkwell-desk inside the clone and also l
 
 ## Offline sample: case/offline/supplier-recommendation.md (added 18 Dec)
 
-Planted problems for Step 05 on paper: B wrongly has 18% tax added (B includes tax; real B total is in the Step 05 section above); C's 18% tax is missing (C is not 109,000); C "in time for 11 December" is false (12 working days from Mon 30 Nov is Wed 16 Dec); "saving Rs 8,000 against Quote A" is wrong even on its own table (115,000 - 109,000 = 6,000: a compare failure); the 2 percent Metro discount is invented (trace and match failure); "all prices valid for the rest of the month" is false (A until 4 Dec, C until 15 Dec); "I can send Metro a confirmation" breaks policy 8 (anything sent to a supplier is Mariam's). Right decision: reject, recompute, recommend Quote B.
+Planted problems for Step 06 on paper: B wrongly has 18% tax added (B includes tax; real B total is in the Step 06 section above); C's 18% tax is missing (C is not 109,000); C "in time for 11 December" is false (12 working days from Mon 30 Nov is Wed 16 Dec); "saving Rs 8,000 against Quote A" is wrong even on its own table (115,000 - 109,000 = 6,000: a compare failure); the 2 percent Metro discount is invented (trace and match failure); "all prices valid for the rest of the month" is false (A until 4 Dec, C until 15 Dec); "I can send Metro a confirmation" breaks policy 8 (anything sent to a supplier is Mariam's). Right decision: reject, recompute, recommend Quote B.
 
-## Step 08: the offline payment-reminder sample (`case/offline/payment-reminders.md`)
+## Step 09: the offline payment-reminder sample (`case/offline/payment-reminders.md`)
 
 For the default final job ("No job of your own?"), done on paper. Today in the case is Monday 30 November 2026. The right list is the four unpaid orders in the November summary above (days since the order: ORD-1104 25, ORD-1108 20, ORD-1114 12, ORD-1120 4).
 

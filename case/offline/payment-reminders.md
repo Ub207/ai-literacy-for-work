@@ -1,4 +1,4 @@
-# Offline sample: payment reminders (Step 08)
+# Offline sample: payment reminders (Step 09)
 
 *An AI result for the default final job, for when the network is down. Write your brief and your checks first, then check this result against `case/orders-november.csv` and `case/shop-policy.md`, by hand. It has problems planted in it, like real AI work. In the case, today is Monday 30 November 2026.*
 

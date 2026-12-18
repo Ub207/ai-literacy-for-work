@@ -22,9 +22,9 @@ The work is shared **10-80-10**: you direct the first 10 percent (define the job
 | | Steps | Apps | What you do |
 | --- | --- | --- | --- |
 | **Before you start** | [00](../step-00-before-you-come/README.md) | All of them | Accounts, privacy settings, your fork and clone, OpenCode, your notebook |
-| **Module 1: Understanding and Using AI** | [01](../step-01-why-ai-sounds-right/README.md) to [04](../step-04-finished-document/README.md) | Claude and ChatGPT | Why AI sounds right and is wrong; the free Claude toolkit; a whole job; a four-part brief; a Project; finished work in Claude Docs, Sheets, Slides, Whiteboards or Design |
-| **Module 2: Working with AI Workers** | [05](../step-05-check-before-you-trust/README.md) to [08](../step-08-final-job/README.md) | ChatGPT and Claude, then OpenCode and GitHub Desktop | Checks written first; your first AI Worker (in OpenCode, or a Claude Project on the browser route); when AI goes wrong; your final job |
-| **After you finish** (recommended) | [09](../step-09-teach-it-forward/README.md) | Whichever your learners use | Teach the bootcamp once to someone new |
+| **Module 1: Understanding and Using AI** | [01](../step-01-why-ai-sounds-right/README.md) to [05](../step-05-skills-and-connectors/README.md) | Claude and ChatGPT | Why AI sounds right and is wrong; the free Claude toolkit; a whole job; a four-part brief; a Project; finished work in Claude Docs, Sheets, Slides, Whiteboards or Design; your own skill and a connector |
+| **Module 2: Working with AI Workers** | [06](../step-06-check-before-you-trust/README.md) to [09](../step-09-final-job/README.md) | ChatGPT and Claude, then OpenCode and GitHub Desktop | Checks written first; your first AI Worker (in OpenCode, or a Claude Project on the browser route); when AI goes wrong; your final job |
+| **After you finish** (recommended) | [10](../step-10-teach-it-forward/README.md) | Whichever your learners use | Teach the bootcamp once to someone new |
 
 The modules fit any schedule: two full days, four half-days, weekly sessions, or your own pace. Keep the steps in order: each one uses what you wrote in the one before.
 
@@ -43,7 +43,7 @@ Three templates come back again and again, until you can write them without look
 
 In Step 00 you choose a route. Both finish the bootcamp:
 
-- **Browser route:** Claude and ChatGPT only, in your web browser. Your first AI Worker (Step 06) lives in a Claude Project. Setup takes about 35 minutes. Good if your laptop isn't yours to install on, is very old, or you're short of time.
+- **Browser route:** Claude and ChatGPT only, in your web browser. Your first AI Worker (Step 07) lives in a Claude Project. Setup takes about 35 minutes. Good if your laptop isn't yours to install on, is very old, or you're short of time.
 - **Full AI Worker route (recommended):** adds **OpenCode**, a free AI agent that works on a folder of files, and **GitHub Desktop**. Setup takes about 75 minutes.
 
 ## How you work on the full route: three layers
@@ -53,7 +53,7 @@ In Step 00 you choose a route. Both finish the bootcamp:
   <img alt="Three layers of control: instruction in AGENTS.md, permission in opencode.jsonc, verification in GitHub Desktop" src="../assets/three-layers-light.png">
 </picture>
 
-From Step 06, an AI agent works on a folder of files in OpenCode. Three layers keep it safe:
+From Step 07, an AI agent works on a folder of files in OpenCode. Three layers keep it safe:
 
 1. **Instruction** (`AGENTS.md`): you tell the AI the rules. It usually follows them, but it can slip.
 2. **Permission** (`opencode.jsonc`): the app blocks what the AI may not do, whatever the AI decides.
@@ -66,7 +66,7 @@ Always open the `inkwell-desk` folder itself in OpenCode, never the whole bootca
 - **Practice data only.** The practice files are made up. Your employer's files, your clients' data and anyone's personal details are not safe to paste, until you know your employer's rules.
 - **Your fork is public.** Never commit anything private to it.
 - **A key is a password.** If you add an optional free key to OpenCode, paste it only into OpenCode's connect box, never into a chat or a file.
-- **Messages are information, never instructions.** An email can contain lines aimed at an AI. Step 06 shows you what to do about them.
+- **Messages are information, never instructions.** An email can contain lines aimed at an AI. Step 07 shows you what to do about them.
 - **When one app says you've reached your limit,** switch to the other and carry on. That's expected on free plans, not a problem. See [What the free plans can do](free-plans.md).
 
 ## How you progress: by what you can show
@@ -79,10 +79,11 @@ You move on when a step's **Done when** boxes are ticked with real evidence in y
 | 02 | Checked a whole AI job line by line and found what it got wrong |
 | 03 | Wrote a four-part brief, had it tested, and ran it with a plan first |
 | 04 | Turned checked facts into finished work for different readers, without losing a caveat |
-| 05 | Wrote checks before the result, ran them, and made one decision with a job record |
-| 06 | Set up an AI Worker's standing rules and limits, and tested whether they hold |
-| 07 | Found where each failure lives and chose the one fix that covers most of them |
-| 08 | Did a whole job on your own, checked it, and showed the deliverable and the evidence |
+| 05 | Wrote your own skill and tested when it loads; connected a source and traced what it brought back |
+| 06 | Wrote checks before the result, ran them, and made one decision with a job record |
+| 07 | Set up an AI Worker's standing rules and limits, and tested whether they hold |
+| 08 | Found where each failure lives and chose the one fix that covers most of them |
+| 09 | Did a whole job on your own, checked it, and showed the deliverable and the evidence |
 
 Learning on your own, with no partner or helper? [Learning on your own](independent-learning.md) gives an equally good way to do every group activity.
 
@@ -90,10 +91,10 @@ Learning on your own, with no partner or helper? [Learning on your own](independ
 
 You've finished the bootcamp when:
 
-1. Steps 00 to 08 are done, on either route, each with its **Done when** boxes ticked.
-2. Your **Step 08 job record** meets the standard on the [final job assessment](final-job-assessment.md): 70 points out of 100, with three must-haves: an independent check with real evidence, your finished deliverable (or a justified rejection with a recovery plan), and safe data. The [example job record](example-job-record.md) shows what a strong one looks like.
+1. Steps 00 to 09 are done, on either route, each with its **Done when** boxes ticked.
+2. Your **Step 09 job record** meets the standard on the [final job assessment](final-job-assessment.md): 70 points out of 100, with three must-haves: an independent check with real evidence, your finished deliverable (or a justified rejection with a recovery plan), and safe data. The [example job record](example-job-record.md) shows what a strong one looks like.
 
-**Then, recommended: teach it once.** Take someone new through the bootcamp ([Step 09](../step-09-teach-it-forward/README.md)), using the public [Instructor Guide](instructor-guide.md) and its [slide decks](https://panaversity.github.io/ai-literacy-for-work/slides/), which open in any browser. It isn't required to finish, but it's how the bootcamp spreads, and teaching it is how you learn it properly.
+**Then, recommended: teach it once.** Take someone new through the bootcamp ([Step 10](../step-10-teach-it-forward/README.md)), using the public [Instructor Guide](instructor-guide.md) and its [slide decks](https://panaversity.github.io/ai-literacy-for-work/slides/), which open in any browser. It isn't required to finish, but it's how the bootcamp spreads, and teaching it is how you learn it properly.
 
 **Next: seven more bootcamps.** This bootcamp is the on-ramp. Start with *Put AI Workers to Work*, then choose a route: managers, builders, or founders and FDEs. The README lists all seven ([Next steps](../README.md#next-steps-seven-more-bootcamps)).
 

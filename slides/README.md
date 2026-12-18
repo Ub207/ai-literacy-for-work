@@ -30,11 +30,12 @@ The slides follow the steps; the step README is always the source. If they ever 
 | [Step 01: Why AI Sounds Right and Is Wrong](01-why-ai-sounds-right.html) | Step 01 | 75 minutes | 15 |
 | [Step 02: Your First Whole Job](02-your-first-whole-job.html) | Step 02 | 65 minutes | 12 |
 | [Step 03: Write a Brief and Run It Again](03-write-a-brief.html) | Step 03 | 75 minutes | 12 |
-| [Step 04: Turn the Result into a Finished Document](04-finished-document.html) | Step 04 | 90 minutes | 13 |
-| [Step 05: Check Before You Trust](05-check-before-you-trust.html) | Step 05 | 15 minutes of Module 2 recap, then 105 minutes | 14 |
-| [Step 06: Your First AI Worker: Standing Rules and What AI May Decide](06-your-first-ai-worker.html) | Step 06 | 90 minutes, in two parts | 15 |
-| [Step 07: When AI Goes Wrong](07-when-ai-goes-wrong.html) | Step 07 | 40 minutes: 25 for the bad run, 15 for the responsible-use round | 10 |
-| [Step 08: Your Final Job, from Start to Finish](08-final-job.html) | Step 08 | 75 minutes, plus 25 minutes of show-and-tell | 12 |
-| [Step 09: Teach It Forward (a briefing for new teachers)](09-teach-it-forward.html) | Step 09 | 20 minutes, at the end of Step 08 or before you teach | 9 |
+| [Step 04: Turn the Result into a Finished Document](04-finished-document.html) | Step 04 | 90 minutes | 12 |
+| [Step 05: Teach Claude a Skill and Connect It to a Source](05-skills-and-connectors.html) | Step 05 | 60 minutes | 12 |
+| [Step 06: Check Before You Trust](06-check-before-you-trust.html) | Step 06 | 15 minutes of Module 2 recap, then 105 minutes | 14 |
+| [Step 07: Your First AI Worker: Standing Rules and What AI May Decide](07-your-first-ai-worker.html) | Step 07 | 90 minutes, in two parts | 15 |
+| [Step 08: When AI Goes Wrong](08-when-ai-goes-wrong.html) | Step 08 | 40 minutes: 25 for the bad run, 15 for the responsible-use round | 10 |
+| [Step 09: Your Final Job, from Start to Finish](09-final-job.html) | Step 09 | 75 minutes, plus 25 minutes of show-and-tell and 15 of look ahead | 16 |
+| [Step 10: Teach It Forward (a briefing for new teachers)](10-teach-it-forward.html) | Step 10 | 20 minutes, at the end of Step 09 or before you teach | 9 |
 
-Decks 00 to 04 are Module 1; decks 05 to 08 are Module 2. Deck 09 is a short briefing on teaching it forward, for the end of the bootcamp or for yourself before you teach for the first time.
+Decks 00 to 05 are Module 1; decks 06 to 09 are Module 2. Deck 10 is a short briefing on teaching it forward, for the end of the bootcamp or for yourself before you teach for the first time.

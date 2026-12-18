@@ -1,10 +1,10 @@
-# Step 09: Teach It Forward
+# Step 10: Teach It Forward
 
 You've finished the bootcamp. The best next step is to teach it: take at least one other person through it, using the [Instructor Guide](../docs/instructor-guide.md): a friend, a colleague, a family member, a classmate, or a group. Teaching is the hardest test of whether you understood: you'll have to explain why AI sounds right and is wrong, why the checks come first, and what an AI may decide, to someone who has never heard of any of it.
 
 > 🖋️ **Inkwell's ask:** Mariam has a second shop opening, and its assistant has never used AI. She wants you to teach them the way you were taught, so both shops work the same way.
 
-> ⏱️ **Your own schedule.** Teaching the whole bootcamp to one or two people takes about the same time it took you: two modules of about 7 hours, in any format the [Instructor Guide](../docs/instructor-guide.md#choose-a-format) lists. Your learners do [Step 00](../step-00-before-you-come/README.md) at home first. **Main app: whichever your learners use.**
+> ⏱️ **Your own schedule.** Teaching the whole bootcamp to one or two people takes about the same time it took you: two modules of about 7 to 8 hours each, in any format the [Instructor Guide](../docs/instructor-guide.md#choose-a-format) lists. Your learners do [Step 00](../step-00-before-you-come/README.md) at home first. **Main app: whichever your learners use.**
 
 ## The idea
 
@@ -21,7 +21,7 @@ Three rules make you a good first teacher:
 ## What you will make
 
 - **A teaching plan:** who, when, which format, and who helps you.
-- **The bootcamp, taught** to at least one person, all nine steps (00 to 08), in order.
+- **The bootcamp, taught** to at least one person, all ten steps (00 to 09), in order.
 - **A teaching record** from the [template](../templates/teaching-record.md): what you taught, what your learners found, what went wrong, and what you'd change.
 
 ## Key words
@@ -37,19 +37,19 @@ In Urdu and Roman Urdu too: see the [glossary](../docs/glossary.md).
 
 **2. Prepare.** Work through the Instructor Guide's [Before you teach](../docs/instructor-guide.md#before-you-teach) list: read the guide, check the free plans and OpenCode's free models, redo the practice case yourself so your own checked answers are fresh, and send your learners Step 00 a few days before.
 
-**3. Teach Module 1.** Follow the guide's plan for Steps 01 to 04. After each step, ask your learners the step's "what did you find?" question, and write down one thing that surprised you.
+**3. Teach Module 1.** Follow the guide's plan for Steps 01 to 05. After each step, ask your learners the step's "what did you find?" question, and write down one thing that surprised you.
 
-**4. Teach Module 2.** Follow the guide's plan for Steps 05 to 08, including show-and-tell. Score your learners' final jobs with them on the [final job assessment](../docs/final-job-assessment.md).
+**4. Teach Module 2.** Follow the guide's plan for Steps 06 to 09, including show-and-tell. Score your learners' final jobs with them on the [final job assessment](../docs/final-job-assessment.md).
 
 **5. Ask them to teach it forward.** Tell your learners that the best next step after finishing is to teach it once too, and point them to this step.
 
-**6. Write your teaching record.** Use the [template](../templates/teaching-record.md). Ask one learner to add a line: what helped them most, and what was confusing. If your clone is in GitHub Desktop and the record names nobody without their permission, save it as `my-teaching/teaching-record.md` in your clone, then commit and push it (*Step 09: I taught it forward*).
+**6. Write your teaching record.** Use the [template](../templates/teaching-record.md). Ask one learner to add a line: what helped them most, and what was confusing. If your clone is in GitHub Desktop and the record names nobody without their permission, save it as `my-teaching/teaching-record.md` in your clone, then commit and push it (*Step 10: I taught it forward*).
 
 **7. Help improve the bootcamp.** If an instruction confused your learners, or a link broke, open an issue in the bootcamp's repo on GitHub saying what happened. Never put anyone's personal details in it.
 
 ## Check it
 
-- You taught every step from 00 to 08, in order, and your learners did the work themselves.
+- You taught every step from 00 to 09, in order, and your learners did the work themselves.
 - You didn't give away the practice case's answers; your learners found them by checking.
 - Your learners' final jobs were scored on the assessment sheet.
 - Your teaching record has at least one thing that went wrong and what you did about it.
@@ -64,10 +64,10 @@ In your notebook, answer in a line or two each:
 
 ## Done when
 
-- [ ] You taught the bootcamp to at least one person, Steps 00 to 08.
+- [ ] You taught the bootcamp to at least one person, Steps 00 to 09.
 - [ ] Your teaching record is written, with a line from one of your learners.
 - [ ] You asked your learners to teach it forward too.
 
 ---
 
-[← Step 08: Your Final Job](../step-08-final-job/README.md) · [Roadmap](../README.md#the-two-modules)
+[← Step 09: Your Final Job](../step-09-final-job/README.md) · [Roadmap](../README.md#the-two-modules)

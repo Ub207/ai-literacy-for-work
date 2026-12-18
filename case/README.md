@@ -21,11 +21,11 @@ Each file is short on purpose, so it fits in a free AI plan. You can upload a fi
 
 | File | What it is | Used in |
 | --- | --- | --- |
-| [orders-november.csv](orders-november.csv) | Faraz's list of November orders, one row per order | Steps 02, 03, 04, 07 |
-| [shop-policy.md](shop-policy.md) | Inkwell's rules for refunds, exchanges, discounts and privacy | Steps 06, 07, 08 |
-| [customer-emails.md](customer-emails.md) | Five customer emails waiting for an answer | Steps 06, 07 |
-| [supplier-quotes.md](supplier-quotes.md) | Three quotes for next month's A4 paper | Step 05 |
-| [bad-run/](bad-run/) | A job someone else gave an AI, and what came back | Step 07 |
+| [orders-november.csv](orders-november.csv) | Faraz's list of November orders, one row per order | Steps 02, 03, 04, 08 |
+| [shop-policy.md](shop-policy.md) | Inkwell's rules for refunds, exchanges, discounts and privacy | Steps 07, 08, 09 |
+| [customer-emails.md](customer-emails.md) | Five customer emails waiting for an answer | Steps 07, 08 |
+| [supplier-quotes.md](supplier-quotes.md) | Three quotes for next month's A4 paper | Step 06 |
+| [bad-run/](bad-run/) | A job someone else gave an AI, and what came back | Step 08 |
 
 ## Facts you can rely on
 

@@ -1,10 +1,10 @@
 # Final job assessment
 
-This sheet scores one thing: your **Step 08 job record**, the job you did and checked on your own. It tells you how close you are to working with AI the way this bootcamp teaches. Read it before you start, so nothing on it is a surprise.
+This sheet scores one thing: your **Step 09 job record**, the job you did and checked on your own. It tells you how close you are to working with AI the way this bootcamp teaches. Read it before you start, so nothing on it is a surprise.
 
 ## How it works
 
-1. **Pairs, two minutes each.** At show-and-tell you present your job record to a partner (the four points in [Step 08](../step-08-final-job/README.md), instruction 7, the last of which is the deliverable itself). Your partner scores your record on this sheet, then you swap.
+1. **Pairs, two minutes each.** At show-and-tell you present your job record to a partner (the four points in [Step 09](../step-09-final-job/README.md), instruction 7, the last of which is the deliverable itself). Your partner scores your record on this sheet, then you swap.
 2. **Helpers check a sample.** A helper re-scores at least one record in five, and every record scored between 60 and 80. Where the helper and the partner disagree, the helper's score stands.
 3. **The record counts, not the talk.** The score is for what your job record shows, not for how well you presented.
 

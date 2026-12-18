@@ -4,7 +4,7 @@ A correct answer in a chat isn't finished work. You turn the checked November su
 
 > 🖋️ **Inkwell's ask:** Mariam wants the November results as a one-page memo she can print and file, and Faraz needs a short list of customers to chase for payment. Both must say the same numbers.
 
-> ⏱️ **About 90 minutes. Main app: Claude**, in your *Inkwell* Project: Claude Docs, plus one of Sheets, Slides, Whiteboards or Design. ChatGPT's **canvas** works for the memo if Claude is at its limit. Module 1, the last step.
+> ⏱️ **About 90 minutes. Main app: Claude**, in your *Inkwell* Project: Claude Docs, plus one of Sheets, Slides, Whiteboards or Design. ChatGPT's **canvas** works for the memo if Claude is at its limit. Module 1.
 
 ## The idea
 
@@ -170,7 +170,7 @@ In your notebook, answer in a line or two each:
 
 1. What changed between the chat answer and the finished memo, and did anything true get lost?
 2. What was hard today, and how did I get past it?
-3. Before Module 2, 15 minutes: choose the job you'll bring to Step 08 (Step 08, instruction 1, says what makes a good one).
+3. Which instructions did I give twice today? (In Step 05 you turn them into a skill.)
 
 ## Done when
 
@@ -181,4 +181,4 @@ In your notebook, answer in a line or two each:
 
 ---
 
-[← Step 03: Write a Brief and Run It Again](../step-03-write-a-brief/README.md) · [Roadmap](../README.md#the-two-modules) · [Step 05: Check Before You Trust →](../step-05-check-before-you-trust/README.md)
+[← Step 03: Write a Brief and Run It Again](../step-03-write-a-brief/README.md) · [Roadmap](../README.md#the-two-modules) · [Step 05: Teach Claude a Skill and Connect It to a Source →](../step-05-skills-and-connectors/README.md)

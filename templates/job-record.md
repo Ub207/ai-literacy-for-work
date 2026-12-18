@@ -1,6 +1,6 @@
 # Job record
 
-One page per job. It shows someone else (and you, next month) what was asked, what was checked and what you decided. Your final job in Step 08 ends with one, scored on the [final job assessment](../docs/final-job-assessment.md). See an [example](../docs/example-job-record.md).
+One page per job. It shows someone else (and you, next month) what was asked, what was checked and what you decided. Your final job in Step 09 ends with one, scored on the [final job assessment](../docs/final-job-assessment.md). See an [example](../docs/example-job-record.md).
 
 ```text
 JOB:            [what, for whom, by when]

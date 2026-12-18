@@ -155,6 +155,43 @@ Q['04']=[
  D2+" (Hallucination Detection and Verification)"),
 ]
 Q['05']=[
+("B","Your skill inkwell-monthly-memo never loads when someone asks \"Can you do this month's report for Mariam?\" What is the most likely cause?",
+ "Its description doesn't match the words people use when they ask for this job.",
+ "Claude reads each skill's description to decide when to load it; a description that only says \"memo\" may never match a request for a \"report\".",
+ [("Free plans only load a new skill after it has been switched on for at least one full day.","a skill can be used as soon as it is uploaded and switched on"),
+  ("The instructions are too short, so Claude decided they weren't worth reading this time.","Claude chooses a skill by its description, not by the length of its instructions"),
+  ("Skills only work inside a Claude Project, and this one isn't in one.","skills work in any chat, inside a Project or not")],
+ D5+" (Persistent-Instruction Design)"),
+("D","Why might you put the memo format in a skill rather than in your Inkwell Project's instructions?",
+ "It's available in every chat, loading only when the job in front of Claude is a monthly memo.",
+ "Project instructions apply only inside one Project, to every chat there; a skill is available everywhere and loads when its description matches the job.",
+ [("A skill makes the numbers in the memo correct, so the Step 04 compare check is no longer needed.","a skill makes a format repeatable, not the numbers right"),
+  ("Project instructions are deleted after a week on the free plan, but skills are kept for good.","nothing deletes Project instructions after a week"),
+  ("Claude can ignore Project instructions, but it has to follow every line of a skill exactly.","a skill is instructions too, and can be missed; that's why you test it")],
+ D5+" (Project Configuration)"),
+("A","A colleague wants to connect Claude to their Gmail. What should they find out before connecting it?",
+ "Exactly what the connector would be able to read and do inside that account.",
+ "A connector reaches real data, so the first questions are what it can read, what it can do there (draft, send, delete) and whose account it is.",
+ [("Whether its logo is shown among the featured connectors in Claude this month.","being featured says nothing about what it can reach"),
+  ("How much faster it finds an email than searching the inbox by hand would.","speed matters less than what it can read and do"),
+  ("Whether other people in the office have already connected their own inboxes to it.","what others did doesn't tell you what it can do in your account")],
+ D6+" (Data Protection in Practice)"),
+("C","A connector can send emails. Claude asks your permission to use its send tool for a reply it has drafted. What is the best choice?",
+ "Allow it once, after reading the reply it is about to send for you.",
+ "Sending can't be undone, so it stays ask first: read what will be sent, then allow that one use.",
+ [("Allow always, so Claude stops asking.","allow always turns an ask-first action into a may-do one"),
+  ("Refuse, and remove the connector too, since a tool that can send shouldn't be connected.","a send tool can be fine when each send is approved; the limit is ask first"),
+  ("Allow always, but only on the days when you plan to read your sent folder that evening.","reading the sent folder later can't stop an email that has already gone")],
+ D4+" (Delegation and Workflow Redesign)"),
+("D","A connector to official documentation gives you numbered steps, each with a link to the page it came from. What makes it safe to follow them?",
+ "Opening a cited page yourself and finding each of the steps written there.",
+ "A link is a claim about a source; tracing it is the check.",
+ [("The links prove each step is right, because the connector only reads official pages.","an answer can cite a real page and still say something the page doesn't"),
+  ("It came through a connector, so nothing in it is invented.","the model still writes the answer, and can still fill gaps"),
+  ("Asking Claude to confirm that each step was copied exactly from the page it links.","asking the source of the answer to judge itself isn't a check")],
+ D2+" (Hallucination Detection and Verification)"),
+]
+Q['06']=[
 ("D","Why write the checks before you read the AI's result?",
  "So the result can't steer what you check.",
  "Checks written first stay independent of the result, so it can't steer you away from its own weak points.",
@@ -191,7 +228,7 @@ Q['05']=[
   ("Ask the AI to run the whole job again, as many times as it takes for every check to pass.","hands the decision back to the AI")],
  D2+" (Review Depth and Escalation)"),
 ]
-Q['06']=[
+Q['07']=[
 ("C","In Hina's OpenCode desk, opencode.jsonc denies edits to shop-policy.md, and AGENTS.md says \"Never offer a discount over 10 percent.\" Which statement is right?",
  "The app blocks a policy edit whatever the model wants, but the discount rule works only if the model follows it, so you still check discounts.",
  "A permission is enforced by the app on an action; a written rule about judgement is a request the model can miss.",
@@ -228,7 +265,7 @@ Q['06']=[
   ("The AI would quietly change the lists later, whenever it learned more about the shop.","Project instructions change only when a person edits them")],
  D6+" (Policy, Ethics, and Diligence)"),
 ]
-Q['07']=[
+Q['08']=[
 ("B","An AI's replies keep promising refunds the policy doesn't allow. The policy was never given to it. Where does the failure live?",
  "The sources.",
  "The policy the replies depend on was missing, so the failure lives in the sources.",
@@ -265,7 +302,7 @@ Q['07']=[
   ("It didn't say which app to use, so the replies changed style from one app to the other.","the app wasn't the cause; the goal had no limits")],
  D1+" (Prompt Construction)"),
 ]
-Q['08']=[
+Q['09']=[
 ("A","Which of these is the best final job for a free plan?",
  "Comparing three public price lists, with totals you can recompute.",
  "It's small, safe and checkable.",

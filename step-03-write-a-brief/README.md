@@ -27,7 +27,7 @@ Two habits make a brief work better:
 - **Put the definitions in.** "Sales" meant different things to you and to the AI in Step 02. The brief says what it means.
 - **Plan first.** Ask the AI to list the steps it will take, and wait for your go-ahead. A plan is the cheapest moment in any job: a wrong step is easy to fix before it runs, and expensive after.
 
-A good brief makes a good result **likely**. It doesn't make it certain. You still check, and Step 05 shows you how.
+A good brief makes a good result **likely**. It doesn't make it certain. You still check, and Step 06 shows you how.
 
 ## What you will make
 

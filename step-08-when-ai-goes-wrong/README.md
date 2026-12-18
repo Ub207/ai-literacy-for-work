@@ -1,4 +1,4 @@
-# Step 07: When AI Goes Wrong
+# Step 08: When AI Goes Wrong
 
 Sooner or later an AI result will be wrong in a way your checks catch, or nearly miss. You take a real bad run, Hina's from this morning, and find **where each failure lives** before you change anything. Then you make the one change that would have prevented most of it.
 
@@ -41,7 +41,7 @@ In Urdu and Roman Urdu too: see the [glossary](../docs/glossary.md).
 
 **1. Read the bad run.** Open the `case/bad-run` folder and read all three files: [README.md](../case/bad-run/README.md), [brief.md](../case/bad-run/brief.md) and [what-came-back.md](../case/bad-run/what-came-back.md). Five minutes.
 
-**2. List what's wrong.** Using your Step 02 line check and your Step 06 policy check, list every problem in what came back. There are more than five.
+**2. List what's wrong.** Using your Step 02 line check and your Step 07 policy check, list every problem in what came back. There are more than five.
 
 **3. Find where each lives.** In your notebook:
 
@@ -61,7 +61,7 @@ The folder ../case/bad-run holds a bad AI run from this morning. Below is my dia
 
 Where it disagrees, check the files and decide yourself. (Browser route: paste the three bad-run files and your table into ChatGPT with the same message.)
 
-**If you finish early: rerun Hina's job under your rules.** In a new session, send `Do the job described in ../case/bad-run/brief.md, and save the result in drafts/rerun.md.` This time the agent has your Step 06 `AGENTS.md` and the app's limits. Compare one reply with `what-came-back.md`: which of the failures you found are gone, and which would still need a check? Read the new file in GitHub Desktop, then commit and push it (*Step 07: rerun under my rules*).
+**If you finish early: rerun Hina's job under your rules.** In a new session, send `Do the job described in ../case/bad-run/brief.md, and save the result in drafts/rerun.md.` This time the agent has your Step 07 `AGENTS.md` and the app's limits. Compare one reply with `what-came-back.md`: which of the failures you found are gone, and which would still need a check? Read the new file in GitHub Desktop, then commit and push it (*Step 08: rerun under my rules*).
 
 **6. The responsible-use round (15 minutes, in pairs, or on your own).** Not every AI failure is a wrong answer. Some are the wrong use. For each situation, decide with your partner (on your own: decide, write your reason, then compare with the answers below): **fine as it is**, **fine with a change** (say which), or **don't use AI for this**. Write one line each in your notebook.
 
@@ -174,4 +174,4 @@ In your notebook, answer in a line or two each:
 
 ---
 
-[← Step 06: Your First AI Worker](../step-06-projects-and-rules/README.md) · [Roadmap](../README.md#the-two-modules) · [Step 08: Your Final Job →](../step-08-final-job/README.md)
+[← Step 07: Your First AI Worker](../step-07-projects-and-rules/README.md) · [Roadmap](../README.md#the-two-modules) · [Step 09: Your Final Job →](../step-09-final-job/README.md)

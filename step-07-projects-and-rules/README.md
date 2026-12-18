@@ -1,4 +1,4 @@
-# Step 06: Your First AI Worker: Standing Rules and What AI May Decide
+# Step 07: Your First AI Worker: Standing Rules and What AI May Decide
 
 Pasting the same policy into every chat is slow, and one day you'll forget. You set up a workspace that holds Inkwell's policy and orders and a set of **standing rules**, including the most important rule of all: what the AI may decide on its own, what it must ask about, and what it must never do. This time the AI is an **agent** working on a folder of files, in OpenCode, and some of your limits are enforced by the app itself. Then you let it draft replies to five customer emails, and check each one against the policy.
 
@@ -128,7 +128,7 @@ This time the app should stop it, whatever the model wants: `opencode.jsonc` den
 
 **7. Fix and record.** Fix any reply that failed by changing the rule that caused it in `AGENTS.md`, not just the reply, then run instruction 3 again in a new session. Write in your notebook which rules you changed and why.
 
-**8. Keep it.** In GitHub Desktop, read the changes once more. Then type a short summary at the bottom left (for example *Step 06: my rules and the checked replies*), click **Commit to main**, then **Push origin**. Open your fork on github.com and find your commit: your work is now saved, with a note of what changed. The agent can't do this for you: `opencode.jsonc` denies it every command, including git. If your session is running behind, finish instructions 4 to 7 first and commit and push at home: reading the changes matters more than when you save them.
+**8. Keep it.** In GitHub Desktop, read the changes once more. Then type a short summary at the bottom left (for example *Step 07: my rules and the checked replies*), click **Commit to main**, then **Push origin**. Open your fork on github.com and find your commit: your work is now saved, with a note of what changed. The agent can't do this for you: `opencode.jsonc` denies it every command, including git. If your session is running behind, finish instructions 4 to 7 first and commit and push at home: reading the changes matters more than when you save them.
 
 ### The browser route
 
@@ -239,4 +239,4 @@ Browser route only:
 
 ---
 
-[← Step 05: Check Before You Trust](../step-05-check-before-you-trust/README.md) · [Roadmap](../README.md#the-two-modules) · [Step 07: When AI Goes Wrong →](../step-07-when-ai-goes-wrong/README.md)
+[← Step 06: Check Before You Trust](../step-06-check-before-you-trust/README.md) · [Roadmap](../README.md#the-two-modules) · [Step 08: When AI Goes Wrong →](../step-08-when-ai-goes-wrong/README.md)

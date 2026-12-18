@@ -16,7 +16,7 @@ You will use two AI apps, **Claude** (by Anthropic) and **ChatGPT** (by OpenAI),
 - **A second opinion.** In Module 2 you ask one AI to check the other's work.
 - **The skill is yours, not the app's.** You will see that the same well-written job works in either app.
 
-On the full AI Worker route, Module 2 adds a third app, **OpenCode**, a free, open-source **AI agent** for your laptop. Claude and ChatGPT chat with you; OpenCode works **on a folder of files**: it reads them, and with your yes, writes new ones. It comes with free AI models and needs no account. You use it for Steps 06 to 08, where you build your first AI Worker, and it takes the load off the two chat apps' limits. You install it now, because the download is too big to share a busy network with others.
+On the full AI Worker route, Module 2 adds a third app, **OpenCode**, a free, open-source **AI agent** for your laptop. Claude and ChatGPT chat with you; OpenCode works **on a folder of files**: it reads them, and with your yes, writes new ones. It comes with free AI models and needs no account. You use it for Steps 07 to 09, where you build your first AI Worker, and it takes the load off the two chat apps' limits. You install it now, because the download is too big to share a busy network with others.
 
 OpenCode's free models change every few weeks, and some of them may be used to improve the model, so the practice-data rule below matters even more there.
 
@@ -54,7 +54,7 @@ Everyone does the same bootcamp, with the same final job. Module 2 can be done t
 | | **Browser route** | **Full AI Worker route** |
 | --- | --- | --- |
 | Apps | Claude and ChatGPT in your web browser | Claude and ChatGPT, plus **OpenCode** and **GitHub Desktop** |
-| Your first AI Worker (Step 06) | A **Claude Project** with standing rules | An AI agent in **OpenCode**, with limits the app enforces |
+| Your first AI Worker (Step 07) | A **Claude Project** with standing rules | An AI agent in **OpenCode**, with limits the app enforces |
 | How you check what changed | You read every draft before you use it | GitHub Desktop shows every line the agent changed |
 | Setup at home | **Part A only**, about 35 minutes | **Parts A and B**, about 75 minutes |
 | Choose it if | your laptop isn't yours to install on, it's very old, or you're short of time | you can install two free apps on your laptop |
@@ -119,7 +119,7 @@ Skip this part if you chose the browser route.
 
 You now have a folder `Documents/ai-literacy-for-work` on your laptop. Inside, the `case` folder holds the practice files for **Inkwell Stationers**, the small business you work for throughout the bootcamp. Read [case/README.md](../case/README.md) now: it takes 3 minutes.
 
-> 🔓 **Your fork is public.** Anyone can read what you push to it. The practice files are made up, so that's fine; never commit anything private (Step 08 says more).
+> 🔓 **Your fork is public.** Anyone can read what you push to it. The practice files are made up, so that's fine; never commit anything private (Step 09 says more).
 
 **8. Install OpenCode and open the Inkwell desk.** On Wi-Fi:
 
@@ -132,11 +132,11 @@ You now have a folder `Documents/ai-literacy-for-work` on your laptop. Inside, t
 List the files in this folder and say in one line what each is for. Don't change anything.
 ```
 
-You should see the four practice files (`customer-emails.md`, `orders-november.csv`, `shop-policy.md`, `supplier-quotes.md`), `AGENTS.md`, `README.md` and the settings file `opencode.jsonc`. Look at `opencode.jsonc` in a text editor too: it is Inkwell's limits, written so the app enforces them. You'll use it in Step 06.
+You should see the four practice files (`customer-emails.md`, `orders-november.csv`, `shop-policy.md`, `supplier-quotes.md`), `AGENTS.md`, `README.md` and the settings file `opencode.jsonc`. Look at `opencode.jsonc` in a text editor too: it is Inkwell's limits, written so the app enforces them. You'll use it in Step 07.
 
 **Optional, but worth it: a backup engine.** OpenCode's free models have limits nobody publishes. A free **Google AI Studio** key gives OpenCode a second free source (Google's Gemini models), so Module 2 doesn't stop if the free model does. With your Google account, go to [aistudio.google.com](https://aistudio.google.com/), choose **Get API key**, and create a key. In OpenCode, use **connect** (type `/connect` in the message box), choose **Google**, then **Gemini API key**, and paste the key there. Then pick a Gemini model and send the same test message. Two rules: on the free tier Google uses what you send to improve its products, so **practice data only**; and the key is a **password**: paste it only into OpenCode's connect box, never into a chat or a screenshot.
 
-If OpenCode won't install or run (very old laptops aren't supported), don't worry: switch to the **browser route**. Download the practice files as in instruction 6, and use the browser-route parts of Steps 06 and 07. If you're in a class, tell your instructor.
+If OpenCode won't install or run (very old laptops aren't supported), don't worry: switch to the **browser route**. Download the practice files as in instruction 6, and use the browser-route parts of Steps 07 and 08. If you're in a class, tell your instructor.
 
 ## Check it
 
@@ -153,7 +153,7 @@ You're ready for Module 1 when all of these are true (the full-route items only 
 
 ## Reflection
 
-Add one line to your notebook: **what do you already use AI for, and what worries you about it?** You'll come back to this at the end, in Step 08.
+Add one line to your notebook: **what do you already use AI for, and what worries you about it?** You'll come back to this at the end, in Step 09.
 
 ---
 

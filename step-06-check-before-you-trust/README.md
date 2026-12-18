@@ -1,4 +1,4 @@
-# Step 05: Check Before You Trust
+# Step 06: Check Before You Trust
 
 This is the step the whole bootcamp turns on. You write your checks **before** the AI's work comes back, run four kinds of check on it, ask the other AI for a second opinion, and decide: accept, correct or reject. The job is choosing December's paper supplier from three quotes, where a wrong answer costs real money.
 
@@ -72,7 +72,7 @@ Compare its findings with your own. Where it disagrees with you, go back to the 
 
 **9. Decide.** Choose **accept**, **correct** or **reject**, with one line of reason. If you corrected or rejected, fix the brief or the result and run your checks again on the new result.
 
-**10. Write your job record.** Copy [templates/job-record.md](../templates/job-record.md) into your notebook and fill it in: the brief, your checks, what each check found with its evidence, what you changed, your decision, and who decides next (Mariam). This is the kind of record you'll show at show-and-tell in Step 08.
+**10. Write your job record.** Copy [templates/job-record.md](../templates/job-record.md) into your notebook and fill it in: the brief, your checks, what each check found with its evidence, what you changed, your decision, and who decides next (Mariam). This is the kind of record you'll show at show-and-tell in Step 09.
 
 ## Check it
 
@@ -165,4 +165,4 @@ In your notebook, answer in a line or two each:
 
 ---
 
-[← Step 04: Turn the Result into a Finished Document](../step-04-finished-document/README.md) · [Roadmap](../README.md#the-two-modules) · [Step 06: Your First AI Worker →](../step-06-projects-and-rules/README.md)
+[← Step 05: Teach Claude a Skill and Connect It to a Source](../step-05-skills-and-connectors/README.md) · [Roadmap](../README.md#the-two-modules) · [Step 07: Your First AI Worker →](../step-07-projects-and-rules/README.md)

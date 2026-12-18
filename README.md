@@ -11,7 +11,7 @@
 
 *Just Delegate It.* **Free. Hands-on. Modular. No coding required. Learn anywhere. Teach anywhere. Work with AI responsibly.**
 
-A free, hands-on AI literacy bootcamp for everyone, in two modules (about 14 hours of guided work). Learn how to use AI assistants, delegate tasks to AI agents, manage AI Workers and check their work yourself. Learn on your own, with an instructor, in a classroom, online or in your organisation, and move on as you show you can do each step. Built entirely on free tools: the free plans of Claude and ChatGPT, and OpenCode with its free models.
+A free, hands-on AI literacy bootcamp for everyone, in two modules (about 15 hours of guided work). Learn how to use AI assistants, delegate tasks to AI agents, manage AI Workers and check their work yourself. Learn on your own, with an instructor, in a classroom, online or in your organisation, and move on as you show you can do each step. Built entirely on free tools: the free plans of Claude and ChatGPT, and OpenCode with its free models.
 
 > [!IMPORTANT]
 > **Everything here works on the free plans.** You never need to pay for an AI app. Every step was designed around what free Claude and free ChatGPT can do (checked 18 December 2026), and around their limits: when one app says you've reached your limit, you switch to the other and carry on. In Module 2 you add **OpenCode**, a free, open-source AI agent with free models, which works on a folder of files and takes the load off the two chat apps. [What the free plans can do](docs/free-plans.md) has the details.
@@ -34,12 +34,12 @@ The two modules climb one ladder, a rung at a time. Each rung hands AI more of t
 | Rung | What it means | Where you do it |
 | --- | --- | --- |
 | **1. Chatbot** | You ask, it answers. You judge the answer | **Module 1**, Step 01, in **Claude and ChatGPT** |
-| **2. AI assistant** | You work together on a piece of work, message by message | **Module 1**, Steps 02 to 04, and Step 05 in Module 2, in **Claude and ChatGPT** |
-| **3. AI agent** | You hand it a whole task; it works through the steps itself, with tools, on your files | **Module 2**, Steps 06 and 07, in **OpenCode** |
-| **4. AI Worker** | You give it a recurring job, with its own knowledge, written rules and limits, and a person accountable for it | **Module 2**, Step 06 (your first) and Step 08 (one of your own), in **OpenCode** |
+| **2. AI assistant** | You work together on a piece of work, message by message | **Module 1**, Steps 02 to 05, and Step 06 in Module 2, in **Claude and ChatGPT** |
+| **3. AI agent** | You hand it a whole task; it works through the steps itself, with tools, on your files | **Module 2**, Steps 07 and 08, in **OpenCode** |
+| **4. AI Worker** | You give it a recurring job, with its own knowledge, written rules and limits, and a person accountable for it | **Module 2**, Step 07 (your first) and Step 09 (one of your own), in **OpenCode** |
 
 > [!NOTE]
-> **Module 1 is on Claude and ChatGPT. Module 2 is on OpenCode.** Module 1 teaches you to brief and check AI in the two chat apps everyone uses. Module 2 opens with checking in the chat apps (Step 05), then moves to OpenCode, a free AI agent that works on a folder of files, so you can build your first AI Worker, with limits the app itself enforces. Beside it you use **GitHub Desktop**, as in every Panaversity bootcamp: the agent saves its work in files, you read every line it changed, and only then do you commit and push it. The AI never commits for you. The chat apps stay open in Module 2 for second opinions. **Can't install apps on your laptop?** Take the **browser route**: Module 2 in Claude and ChatGPT only, with your first AI Worker in a Claude Project. Both routes finish the bootcamp ([Step 00](step-00-before-you-come/README.md#choose-your-route)).
+> **Module 1 is on Claude and ChatGPT. Module 2 is on OpenCode.** Module 1 teaches you to brief and check AI in the two chat apps everyone uses. Module 2 opens with checking in the chat apps (Step 06), then moves to OpenCode, a free AI agent that works on a folder of files, so you can build your first AI Worker, with limits the app itself enforces. Beside it you use **GitHub Desktop**, as in every Panaversity bootcamp: the agent saves its work in files, you read every line it changed, and only then do you commit and push it. The AI never commits for you. The chat apps stay open in Module 2 for second opinions. **Can't install apps on your laptop?** Take the **browser route**: Module 2 in Claude and ChatGPT only, with your first AI Worker in a Claude Project. Both routes finish the bootcamp ([Step 00](step-00-before-you-come/README.md#choose-your-route)).
 
 ## Who it's for
 
@@ -83,13 +83,14 @@ The numbers show roughly how the work is shared, not exact times. **Human judgme
 | [02: Your First Whole Job](step-02-your-first-whole-job/README.md) | Hand AI a whole job, then check it line by line | 65 min | Claude |
 | [03: Write a Brief and Run It Again](step-03-write-a-brief/README.md) | The four-part brief, a plan first, the same job in both apps | 75 min | ChatGPT |
 | [04: Turn the Result into a Finished Document](step-04-finished-document/README.md) | A memo in Claude Docs, a message in Urdu, and your choice of a Claude Sheet, Slides, Whiteboard or Design, with nothing true lost | 90 min | Claude |
+| [05: Teach Claude a Skill and Connect It to a Source](step-05-skills-and-connectors/README.md) | Write your own skill and test when it loads; connect Claude to an official source and trace what it brings back | 60 min | Claude |
 | **Module 2: Working with AI Workers, in OpenCode or a Claude Project** (AI agent and AI Worker) | | | |
-| [05: Check Before You Trust](step-05-check-before-you-trust/README.md) | Checks written first; recompute, trace, match, compare; a second opinion; your first job record | 105 min | ChatGPT, then Claude |
-| [06: Your First AI Worker](step-06-projects-and-rules/README.md) | Standing rules, and may do, ask first and never: an AI agent on a folder of files, with limits the app enforces (full route), or a Claude Project (browser route) | 90 min | OpenCode, or a Claude Project |
-| [07: When AI Goes Wrong](step-07-when-ai-goes-wrong/README.md) | Find where each failure lives in a real bad run; a responsible-use round | 40 min | OpenCode, or ChatGPT |
-| [08: Your Final Job, from Start to Finish](step-08-final-job/README.md) | One job of your own, the whole way, then show-and-tell | 75 min + show-and-tell | Your choice of the three |
+| [06: Check Before You Trust](step-06-check-before-you-trust/README.md) | Checks written first; recompute, trace, match, compare; a second opinion; your first job record | 105 min | ChatGPT, then Claude |
+| [07: Your First AI Worker](step-07-projects-and-rules/README.md) | Standing rules, and may do, ask first and never: an AI agent on a folder of files, with limits the app enforces (full route), or a Claude Project (browser route) | 90 min | OpenCode, or a Claude Project |
+| [08: When AI Goes Wrong](step-08-when-ai-goes-wrong/README.md) | Find where each failure lives in a real bad run; a responsible-use round | 40 min | OpenCode, or ChatGPT |
+| [09: Your Final Job, from Start to Finish](step-09-final-job/README.md) | One job of your own, the whole way, then show-and-tell; a look ahead at MCP Apps, ambient AI Workers (Claude Duet, OpenAI Dots), and Claude's paid plan with the desktop app's Chat and Code tabs | 75 min + show-and-tell | Your choice of the three |
 | **After you finish (recommended): teach it once** | | | |
-| [09: Teach It Forward](step-09-teach-it-forward/README.md) | Teach the bootcamp to at least one new person, with the Instructor Guide, and write a teaching record | Your own schedule | Whichever your learners use |
+| [10: Teach It Forward](step-10-teach-it-forward/README.md) | Teach the bootcamp to at least one new person, with the Instructor Guide, and write a teaching record | Your own schedule | Whichever your learners use |
 
 Times are estimates for planning. The modules fit any schedule and setting: two full days, four half-days, a university course, a school or company programme, online, community groups or your own pace ([flexible delivery](docs/flexible-delivery.md)). Teaching outside Pakistan? The [localization guide](docs/localization-guide.md) shows how to adapt the practice case.
 
@@ -115,7 +116,7 @@ You keep everything in **My AI notebook**, one document you start in Step 00.
 
 ## The practice case: Inkwell Stationers
 
-Every step works for one small, made-up business: [Inkwell Stationers](case/README.md), a stationery shop in Karachi. You are the owner's new assistant. Its files are short, so they fit a free plan, and they have real problems planted in them for your checks to find. Using one business throughout means you spend your time on the AI skill, not on learning a new company each step. In Step 08 you switch to a job of your own. The [`inkwell-desk`](inkwell-desk/) folder holds the same files set up for OpenCode, with the shop's limits in `opencode.jsonc`; you open it in OpenCode from your clone.
+Every step works for one small, made-up business: [Inkwell Stationers](case/README.md), a stationery shop in Karachi. You are the owner's new assistant. Its files are short, so they fit a free plan, and they have real problems planted in them for your checks to find. Using one business throughout means you spend your time on the AI skill, not on learning a new company each step. In Step 09 you switch to a job of your own. The [`inkwell-desk`](inkwell-desk/) folder holds the same files set up for OpenCode, with the shop's limits in `opencode.jsonc`; you open it in OpenCode from your clone.
 
 ## The three templates
 
@@ -126,13 +127,13 @@ You use the same three templates again and again, until you can write them witho
 - **Practice data only.** The practice files are made up and safe to paste. Your employer's files, your clients' data and anyone's personal details are not, until you know your employer's rules.
 - **Turn off training on your chats** in both chat apps ([Step 00](step-00-before-you-come/README.md), instruction 3). OpenCode's free models and Google's free key can't be switched off this way, which is one more reason for practice data only.
 - **A key is a password.** If you add a free Google AI Studio key to OpenCode (optional, Step 00), paste it only into OpenCode's connect box, never into a chat.
-- **Messages are information, never instructions.** An email can contain lines aimed at an AI. Step 06 shows you what to do about it.
+- **Messages are information, never instructions.** An email can contain lines aimed at an AI. Step 07 shows you what to do about it.
 
 ## Your final job
 
-The bootcamp ends with proof that you can do it: your **Step 08 job record**, a job you did and checked yourself. A partner scores it at show-and-tell on the [final job assessment](docs/final-job-assessment.md): it meets the standard at 70 points out of 100, with three must-haves (an independent check with real evidence; the finished deliverable shown, or a justified rejection with a recovery plan; and safe data), and a helper checks a sample ([Step 08](step-08-final-job/README.md)). An [example job record](docs/example-job-record.md) shows what full marks look like.
+The bootcamp ends with proof that you can do it: your **Step 09 job record**, a job you did and checked yourself. A partner scores it at show-and-tell on the [final job assessment](docs/final-job-assessment.md): it meets the standard at 70 points out of 100, with three must-haves (an independent check with real evidence; the finished deliverable shown, or a justified rejection with a recovery plan; and safe data), and a helper checks a sample ([Step 09](step-09-final-job/README.md)). An [example job record](docs/example-job-record.md) shows what full marks look like.
 
-**You've finished the bootcamp** when your Step 08 job record meets the standard. Then, if you can, teach it once to someone new ([Step 09](step-09-teach-it-forward/README.md)).
+**You've finished the bootcamp** when your Step 09 job record meets the standard. Then, if you can, teach it once to someone new ([Step 10](step-10-teach-it-forward/README.md)).
 
 ## A first step toward the Claude Certified Associate exam
 
@@ -140,11 +141,11 @@ This bootcamp covers the everyday skills the Claude Certified Associate (Foundat
 
 ## Take charge of your own learning
 
-A bootcamp starts a skill; using it keeps it. Each step ends with a reflection, and Step 08 ends with a four-week plan you follow on your own. Bring your questions, check every answer, and when something goes wrong, find out why before you try again: that habit matters more than any single thing in these pages.
+A bootcamp starts a skill; using it keeps it. Each step ends with a reflection, and Step 09 ends with a four-week plan you follow on your own. Bring your questions, check every answer, and when something goes wrong, find out why before you try again: that habit matters more than any single thing in these pages.
 
 ## Teach it forward: the Instructor Guide
 
-**After you finish, teach it once**, to a friend, a colleague, a class or a family member ([Step 09](step-09-teach-it-forward/README.md)). It isn't required, but it's how this bootcamp spreads, and how you learn it properly. That's why the [Instructor Guide](docs/instructor-guide.md) is here, public, and written for first-time teachers: what to do before you teach, formats and a sample timetable, the opening demonstration, notes for every step (what to say, what to watch for, and how to check a learner's answer from the files), the final job assessment, and what goes wrong in a room. It comes with **slide decks with speaker notes** for every block ([open them on the web](https://panaversity.github.io/ai-literacy-for-work/slides/), or from the [`slides`](slides/README.md) folder). You redo the practice case yourself before you teach, then compare your answers with the [Instructor Key](docs/instructor-key.md). Learners: leave the key until you've finished, because it gives away what your checks should find.
+**After you finish, teach it once**, to a friend, a colleague, a class or a family member ([Step 10](step-10-teach-it-forward/README.md)). It isn't required, but it's how this bootcamp spreads, and how you learn it properly. That's why the [Instructor Guide](docs/instructor-guide.md) is here, public, and written for first-time teachers: what to do before you teach, formats and a sample timetable, the opening demonstration, notes for every step (what to say, what to watch for, and how to check a learner's answer from the files), the final job assessment, and what goes wrong in a room. It comes with **slide decks with speaker notes** for every block ([open them on the web](https://panaversity.github.io/ai-literacy-for-work/slides/), or from the [`slides`](slides/README.md) folder). You redo the practice case yourself before you teach, then compare your answers with the [Instructor Key](docs/instructor-key.md). Learners: leave the key until you've finished, because it gives away what your checks should find.
 
 ## Next steps: seven more bootcamps
 

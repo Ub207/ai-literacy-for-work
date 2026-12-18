@@ -50,9 +50,9 @@ The bootcamp's title promises AI Workers. Here is the ladder you'll climb, one r
 | Level | Your relationship with AI | Where you do it |
 | --- | --- | --- |
 | **Chatbot** | You ask questions; it answers | Module 1: this step, in Claude and ChatGPT |
-| **AI assistant** | You work on something together, message by message | Module 1: Steps 02 to 04, and Step 05 in Module 2, in Claude and ChatGPT |
-| **AI agent** | You delegate a whole task; it plans and works through the steps itself, using tools on your files | Module 2: Steps 06 and 07, in OpenCode |
-| **AI Worker** | You give it a recurring responsibility, with its own knowledge, written rules and a person accountable for it | Module 2: Step 06 (your first) and Step 08 (one of your own), in OpenCode |
+| **AI assistant** | You work on something together, message by message | Module 1: Steps 02 to 05, and Step 06 in Module 2, in Claude and ChatGPT |
+| **AI agent** | You delegate a whole task; it plans and works through the steps itself, using tools on your files | Module 2: Steps 07 and 08, in OpenCode |
+| **AI Worker** | You give it a recurring responsibility, with its own knowledge, written rules and a person accountable for it | Module 2: Step 07 (your first) and Step 09 (one of your own), in OpenCode |
 
 A free plan can't run a full AI Worker on its own while you're away. What you learn is the part that never changes: **how to direct AI work, check it and stay accountable for it.**
 
@@ -60,7 +60,7 @@ A free plan can't run a full AI Worker on its own while you're away. What you le
 
 Claude's free plan does far more than chat. Here is everything it includes (checked on [Claude's plans page](https://claude.com/pricing), 18 December 2026), and where you use each part in Module 1. ChatGPT Free has its own version of most of them; [What the free plans can do](../docs/free-plans.md) compares the two.
 
-You don't need to master all of it. You **practise** the core five, **watch** a few in a demonstration, and **explore** the rest when you're ready:
+You don't need to master all of it. You **practise** the core ones, **watch** a few in a demonstration, and **explore** the rest when you're ready:
 
 | On Claude Free | What it does | How | Where |
 | --- | --- | --- | --- |
@@ -73,9 +73,9 @@ You don't need to master all of it. You **practise** the core five, **watch** a 
 | **Memory and your preferences** | Notes Claude keeps across chats, and lines you write about yourself | Watch, then set up | Step 00 |
 | **Voice mode** | Talk to Claude and hear it answer | Watch, or try | Step 01, instruction 7 |
 | **Claude Sheets** and **Slides** | A spreadsheet or a short deck, built beside the chat | Watch, or choose one | Step 04, instruction 3b |
-| **Skills** | Ready-made know-how Claude loads when a job needs it, such as making a Word or PDF file | Watch | Step 04, instruction 6 |
+| **Skills** | Know-how Claude loads when a job needs it: ready-made ones, such as making a Word or PDF file, and your own | Practise | Step 04, instruction 6 (ready-made); Step 05 (your own) |
 | **Claude Whiteboards** and **Design** | A diagram, or a designed page | Explore, or choose one | Step 04, instruction 3b |
-| **Connectors** | Link Claude to apps such as Google Drive, so it can read and act in them | Explore later | Your instructor shows one; you wait until you know your employer's rules, because a connector reaches your **real** accounts |
+| **Connectors** | Link Claude to other apps and sources, so it can look things up, and sometimes act, there | Practise, then watch | Step 05: you connect a public documentation source that needs no account. Your instructor may show one that reaches a real account; you wait until you know your employer's rules before connecting yours |
 
 Every one of them produces work that still needs checking. A sheet with a formula, a slide with a chart, a voice answer read aloud: the rule from this step applies to all of them.
 

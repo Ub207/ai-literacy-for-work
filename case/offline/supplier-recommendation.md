@@ -1,6 +1,6 @@
 # Offline sample: a paper-quote recommendation
 
-*Use this in Step 05 when the network is down. It is the kind of result an AI might return for the job "compare the three quotes for 100 reams delivered by Friday 11 December, and recommend one to Mariam". Write your checks first, as Step 05 says, then run them on this, by hand, against `case/supplier-quotes.md`. It has problems planted in it.*
+*Use this in Step 06 when the network is down. It is the kind of result an AI might return for the job "compare the three quotes for 100 reams delivered by Friday 11 December, and recommend one to Mariam". Write your checks first, as Step 06 says, then run them on this, by hand, against `case/supplier-quotes.md`. It has problems planted in it.*
 
 ---
 
