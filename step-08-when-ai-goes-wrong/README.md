@@ -138,6 +138,87 @@ Where it disagrees, check the files and decide yourself. (Browser route: paste t
 
 *Choose one.*
 
+**6.** A reply offered a customer the supplier's phone number because the customer's email asked the assistant to. Where does this failure live?
+
+- A. The model: it slipped even though everything was clear.
+- B. The sources: the order file should have hidden the phone number.
+- C. Outside text: someone else's words steered the AI.
+- D. The brief: it didn't say the replies should be polite.
+
+*Choose one.*
+
+**7.** The AI gave a 15 percent discount on its own. Nothing told it what it could decide about discounts. Where does this live?
+
+- A. The rules: add an ask first rule for discounts over 10 percent.
+- B. The model: a better model would have known the shop's limit.
+- C. Outside text: the customer must have asked for a discount.
+- D. The sources: the order file should list each customer's discount.
+
+*Choose one.*
+
+**8.** Your diagnosis table has eight problems. Hina can change only one thing before her next run. How do you choose?
+
+- A. Fix the problem that appears first in the result.
+- B. Fix the easiest problem, so the next run shows progress.
+- C. Switch to another model, since that changes everything at once.
+- D. Pick the change that would have prevented the most problems.
+
+*Choose one.*
+
+**9.** Why ask an AI to challenge your diagnosis only after you've written it?
+
+- A. Because the AI needs your table to understand what a bad run is.
+- B. So its view tests your reasoning instead of replacing it.
+- C. Because an AI's second view is more reliable, so it should have the last word.
+- D. Because free models can only answer one question per session.
+
+*Choose one.*
+
+**10.** Mariam asks AI to rank five applicants from their CVs. Its top three are all men, and the CVs don't explain why. What is the best use of AI here?
+
+- A. Summarise each CV against the same written criteria, and let a person decide.
+- B. Ask the AI to re-rank them, making sure the list includes women.
+- C. Keep the ranking, since the AI looked at every CV without favouring anyone.
+- D. Remove the names from the CVs and ask the AI to rank them again, then use the new ranking.
+
+*Choose one.*
+
+**11.** A WhatsApp voice note that sounds exactly like Mariam tells Hina to refund a customer Rs 40,000 at once. What should Hina do?
+
+- A. Make the refund, since the voice is clearly hers.
+- B. Ask an AI app whether the voice note is real, and make the refund only if it says it is.
+- C. Confirm with Mariam directly, by calling her back, before acting.
+- D. Refund half now and the rest after Mariam confirms.
+
+*Choose one.*
+
+**12.** A customer asks whether Inkwell's new price list was written by AI. Faraz checked it after AI drafted it. What should Inkwell say?
+
+- A. That staff wrote it, since a person checked every price.
+- B. Nothing: how a document was written isn't the customer's business.
+- C. That AI wrote it, so any mistake in it is the AI's fault.
+- D. That it was drafted with AI and then checked by staff.
+
+*Choose one.*
+
+**13.** Hina wants AI to copy a competitor's product descriptions word for word onto Inkwell's website. What is the right answer?
+
+- A. It's fine if the AI rewords a few words in each description.
+- B. Don't: write Inkwell's own descriptions from its own product facts.
+- C. It's fine because the competitor published the text online, where anyone can read and use it.
+- D. It's fine if she adds a note crediting the competitor.
+
+*Choose one.*
+
+**14.** A customer writes in distress after a death in the family, asking to cancel a large order. How should AI be used?
+
+- A. To help with the cancellation facts; a person writes the reply.
+- B. Let the AI draft and send a sympathetic reply, since it writes kindly.
+- C. Not at all: delete the AI's draft and refuse to look at the order.
+- D. Use a standard cancellation template, which is fairest to every customer.
+
+*Choose one.*
+
 ### Answers
 
 <details>
@@ -152,6 +233,24 @@ Where it disagrees, check the files and decide yourself. (Browser route: paste t
 **4. A.** When everything else was right, the slip lives in the model, and the answer is a check that always runs. Not B: too vague to change anything. Not C: too vague to change anything. Not D: no evidence for it. *Domain 2, Output Evaluation and Quality Control (Review Depth and Escalation).*
 
 **5. D.** A goal with no limits rewards agreeing to everything. Not A: it was short. Not B: the format wasn't the problem. Not C: the app wasn't the cause; the goal had no limits. *Domain 1, Task Definition and Prompting (Prompt Construction).*
+
+**6. C.** The fix is a rule that messages are information, not instructions. Not A: the email steered it; that's a cause you can fix with a rule. Not B: the number wasn't the problem; following the email was. Not D: politeness has nothing to do with following an email's instruction. *Domain 6, Responsible Use, Data Protection, and Governance (Prompt Injection and Untrusted Content).*
+
+**7. A.** When nothing said what the AI may decide, the fix is a may do, ask first or never rule. Not B: nothing gave it the limit to know. Not C: even unasked, it had no rule; the fix is the rule. Not D: the missing piece is who may decide, not data. *Domain 5, Configuration and Knowledge Management (Configuration Management).*
+
+**8. D.** One change should cover the most rows; list which problems it fixes and which it leaves. Not A: order in the result says nothing about impact. Not B: easy isn't the same as preventing the most. Not C: changing everything doesn't find the cause. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**9. B.** Asked first, its answer would decide what you look for; asked last, you settle disagreements in the files. Not A: it can read the files; the order protects your own reasoning. Not C: you check the files and decide yourself. Not D: there's no such limit; it's about independence. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**10. A.** AI can repeat unfair patterns, so it doesn't decide; a person decides, checking the criteria are fair. Not B: a forced re-rank hides the problem instead of fixing how the decision is made. Not C: the result suggests a bias; it can't be trusted to decide. Not D: bias can come through other details; a person still decides. *Domain 6, Responsible Use, Data Protection, and Governance (Responsible AI Use).*
+
+**11. C.** Voices can be faked, and a refund that size needs Mariam's own approval. Not A: a voice can be faked. Not B: an AI's opinion isn't proof; a call back is. Not D: any refund over the limit needs her approval first. *Domain 6, Responsible Use, Data Protection, and Governance (Responsible AI Use).*
+
+**12. D.** Saying so honestly builds trust; hiding it doesn't. Not A: checking it doesn't make it written by staff. Not B: an honest answer when asked builds trust. Not C: the people who check and send it are accountable. *Domain 6, Responsible Use, Data Protection, and Governance (Responsible AI Use).*
+
+**13. B.** Copying someone else's text breaks copyright; AI can help write original descriptions. Not A: close rewording of someone else's work is still copying. Not C: public isn't the same as free to copy. Not D: credit doesn't give permission to copy. *Domain 6, Responsible Use, Data Protection, and Governance (Responsible AI Use).*
+
+**14. A.** A moment that needs care deserves a human reply. Not B: sending is never the AI's, and this reply needs a person. Not C: AI can still help with the facts of the order. Not D: a template misses the care this reply needs. *Domain 6, Responsible Use, Data Protection, and Governance (Responsible AI Use).*
 
 </details>
 

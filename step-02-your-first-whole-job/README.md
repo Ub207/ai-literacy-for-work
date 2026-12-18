@@ -158,6 +158,60 @@ Step 03 fixes the job itself, so the next run gets these right.
 
 *Choose one.*
 
+**6.** In a new chat, you ask only, "What were our sales in November?" What is the AI most likely to do?
+
+- A. Ask you for the data, explain how to work it out, or make up some figures.
+- B. Give the right total: it can reach the shop's records once you mention November.
+- C. Refuse to answer, because questions about money need a paid plan.
+- D. Look up the shop's sales on the web, since small shops publish them every month.
+
+*Choose one.*
+
+**7.** You ask Claude to recompute November's totals by running code. Its totals still differ from yours. What is the most likely reason?
+
+- A. Code on a free plan rounds every number, so small differences are normal and can be ignored.
+- B. Code can't read a CSV file, so it must have guessed the numbers it used instead.
+- C. The code counted rows it was told to count, such as a repeat or a return.
+- D. Your own total is wrong: code is more accurate than a person doing sums.
+
+*Choose one.*
+
+**8.** The order list has 24 rows and the total will go to the owner. What kind of check should you do?
+
+- A. A spot check of three rows, because errors usually show up near the top of a file.
+- B. A line check of every row, because the total depends on every one.
+- C. No check: the AI read the whole file, and the file is short.
+- D. Ask the AI to check its own work, which is faster than a check by hand.
+
+*Choose one.*
+
+**9.** In 10-80-10, which parts of a job are yours?
+
+- A. The middle 80 percent, since that's where the real work of the job happens.
+- B. Only the final 10 percent, since the AI can work out the brief for itself.
+- C. All of it, since the AI only types up what you've already worked out.
+- D. The first 10 percent, directing, and the final 10 percent, verifying.
+
+*Choose one.*
+
+**10.** A colleague says, "10-80-10 means I spend exactly six minutes of every hour checking." What is wrong with this?
+
+- A. The numbers show roughly how the work is shared, not exact times.
+- B. Nothing, because the method fixes how long each part of a job should take.
+- C. The checking should take 80 percent, because AI makes so many mistakes.
+- D. The checking is optional when the AI's summary looks short and clear.
+
+*Choose one.*
+
+**11.** Which file decides what counts as a sale when the AI and you disagree?
+
+- A. The AI's summary, since it has read the file more quickly and more carefully than you.
+- B. A second AI's summary, since two apps that agree have to be right.
+- C. The facts in the case README, which say exactly which statuses count as sales.
+- D. Whichever total is larger, since a summary that leaves sales out misleads Mariam.
+
+*Choose one.*
+
 ### Answers
 
 <details>
@@ -172,6 +226,18 @@ Step 03 fixes the job itself, so the next run gets these right.
 **4. C.** An AI's description of what it did can be wrong without any intent, so you check it against the work. Not A: it isn't lying on purpose; it produces a likely answer. Not B: the question was clear. Not D: free plans see the same text. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*
 
 **5. C.** A length limit shapes the result for a phone screen. Not A: works against a phone-sized summary. Not B: says nothing about length. Not D: makes it longer, not more useful. *Domain 2, Output Evaluation and Quality Control (Output Adaptation and Format Selection).*
+
+**6. A.** It has no idea who "our" is and no data, so it can only ask, explain or make something up. Not B: nothing gives it the shop's records unless you paste or connect them. Not C: free plans answer questions about money; the data is what's missing. Not D: a shop's sales aren't on the web to find. *Domain 1, Task Definition and Prompting (Prompt Construction).*
+
+**7. C.** Code calculates exactly, but only what it was told to count, from the rows it was given. Not A: code sums exactly; the difference comes from which rows were counted. Not B: code reads the file; it counts what it was told to count. Not D: code can be exactly wrong if the instructions were wrong. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**8. B.** A spot check covers only a few items; a total someone acts on needs every row checked. Not A: an error can sit in any row, and three rows miss most of them. Not C: reading isn't checking, however short the file. Not D: an AI's account of its own work is a claim, not a check. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**9. D.** You direct and you verify; AI does the middle 80 percent. Not A: the middle is AI's part; yours are the two ends. Not B: the AI can't know what you want unless you direct it. Not C: in a whole job the AI does the work in the middle. *Domain 4, Workflow Design and Integration (Delegation and Workflow Design).*
+
+**10. A.** The percentages are a rough guide; the two 10 percents are short, and everything depends on them. Not B: it shows a rough share of the work, not a timetable. Not C: the middle 80 is the AI's work, not your checking. Not D: the final 10 percent is never optional. *Domain 4, Workflow Design and Integration (Delegation and Workflow Design).*
+
+**11. C.** The source and its stated facts decide, not the AI's reading of them. Not A: speed of reading isn't authority, and its summary is what's being checked. Not B: two apps can make the same mistake. Not D: size doesn't decide which orders are sales. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
 
 </details>
 

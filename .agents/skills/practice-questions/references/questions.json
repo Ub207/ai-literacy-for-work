@@ -33,6 +33,54 @@
      "text": "**5.** Which of these is the strongest evidence that an AI answer is right?\n\n- A. You worked the number out yourself from the source data and got exactly the same result.\n- B. The answer is long, detailed and well organised, with clear headings, a summary at the end and no spelling mistakes.\n- C. Two different apps, from two different companies, gave you a very similar answer.\n- D. The answer repeats the key words from your question, so it clearly understood you.\n\n*Choose one.*",
      "answer": "A",
      "explanation": "Recomputing from the source is direct evidence. Not B: length and detail are how hallucinations look too. Not C: two models can make the same mistake. Not D: echoing your words says nothing about accuracy. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*"
+    },
+    {
+     "n": 6,
+     "text": "**6.** Two colleagues argue. One says Claude and ChatGPT are \"the same thing\"; the other says they are completely different. Which statement is most accurate?\n\n- A. They are the same model sold under two brand names, so their answers should match word for word.\n- B. Each app is built around a model, and the app adds its own chats, files, search and memory.\n- C. The app is the intelligence, and the model is only the screen and buttons you type into.\n- D. Only ChatGPT uses a large language model; Claude works from a fixed list of checked answers.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "The model is the engine and the app is what is built around it, so two apps can feel different on the same job. Not A: they are different companies' models, and even one model varies from run to run. Not C: it's the other way round: the model predicts the answer, the app is built around it. Not D: both are built on large language models, and neither looks answers up in a checked list. *Domain 3, Capability, Model, and Context Selection (Capability Selection).*"
+    },
+    {
+     "n": 7,
+     "text": "**7.** You ask Claude, \"What did our shop sell last month?\" without pasting anything. Why can't it answer correctly?\n\n- A. Free plans block questions about money, so it refuses all questions about sales figures.\n- B. It knows your sales but keeps them private until you prove you own the shop.\n- C. It needs a few minutes to search the shop's accounts first, so you should ask again later.\n- D. Your shop's sales aren't in its context, so it can only guess or ask you.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "The model knows only what is in its context: your messages, files and any memory. Your shop's data isn't there. Not A: free plans answer questions about money; the data is what's missing. Not B: it never had your sales, so there is nothing for it to keep private. Not C: an AI app can't reach your accounts unless you connect or paste them, and waiting changes nothing. *Domain 3, Capability, Model, and Context Selection (Context Management).*"
+    },
+    {
+     "n": 8,
+     "text": "**8.** You want to test whether an app gives the same answer twice, without memory linking the two chats. What should you use?\n\n- A. Two incognito chats in Claude, or two temporary chats in ChatGPT, side by side.\n- B. Two ordinary chats, one straight after the other, in the same app with memory turned on.\n- C. One chat, asking the question twice and comparing the two replies.\n- D. Two chats in a Project, so both share the same files and instructions.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "Incognito and temporary chats aren't saved and memory can't see them, so each chat starts clean. Not B: with memory on, notes from the first chat can shape the second. Not C: the second reply can see the first in the same chat. Not D: a Project deliberately shares files and instructions between chats. *Domain 3, Capability, Model, and Context Selection (Context Management).*"
+    },
+    {
+     "n": 9,
+     "text": "**9.** Faraz hands an app a whole task, \"tidy up the drafts folder and list what you changed\", and it plans and works through the steps itself, using tools on his files. Which rung of the ladder is this?\n\n- A. A chatbot: he asked for something, and it answered him.\n- B. An AI assistant: they worked on the drafts together, message by message.\n- C. An AI agent: it plans and works through a whole task, using tools.\n- D. An AI Worker: any AI that touches files counts as a worker.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "An agent plans and works through a delegated task itself, using tools. An AI Worker adds a recurring responsibility, written rules and an accountable person. Not A: a chatbot answers questions; this one acted on files. Not B: he handed it the whole task instead of working message by message. Not D: a one-off task isn't a recurring responsibility with rules and an accountable person. *Domain 4, Workflow Design and Integration (Delegation and Workflow Design).*"
+    },
+    {
+     "n": 10,
+     "text": "**10.** You couldn't find a source the AI cited, and you couldn't prove it wrong either. Which verdict fits?\n\n- A. Right, since nothing you found contradicts it and the citation looked complete.\n- B. Unverified: it isn't used for anything that matters until someone checks it.\n- C. Wrong, since anything the AI says that you can't find has to be made up.\n- D. Partly right, since some of it is probably true even if you can't say which part.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "Unverified is an honest verdict, and an unverified answer isn't relied on. Not A: no contradiction isn't evidence that it holds. Not C: not finding it doesn't prove it false; that's unverified. Not D: partly right needs evidence for the part that holds. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*"
+    },
+    {
+     "n": 11,
+     "text": "**11.** Mariam photographs a supplier's handwritten price list and asks an app to read it. The app gives a tidy table of prices. What should she do with it?\n\n- A. Check every price against the photo, since apps can misread handwriting.\n- B. Use it as it is: reading text from a photo is simple copying, not writing.\n- C. Ask the app to read the photo a second time, and use the prices if both tables match.\n- D. Type the prices herself instead, because apps can't read images at all.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "Reading images, documents and voice is multimodal, and the same rule applies: what it says about a photo still needs checking. Not B: it can misread handwriting or fill in what it can't see. Not C: two runs can misread the same thing. Not D: today's apps do read images; the point is to check what they read. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 12,
+     "text": "**12.** Hina asks a question in Roman Urdu and gets a fluent, confident answer. How should she treat it?\n\n- A. Trust it more, because the app answered in her own language without any mistakes.\n- B. Ignore it, because AI apps only give reliable answers in English.\n- C. Ask for an English translation and trust whichever version sounds more certain.\n- D. Check it against its evidence, exactly as she would check an answer in English.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "The app works in Urdu and Roman Urdu, and in every language the rule is the same: judge by the evidence. Not A: fluent language says nothing about whether the facts are right. Not B: the apps work in Urdu too; the answer still needs checking. Not C: sounding certain is not evidence, in any language. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*"
+    },
+    {
+     "n": 13,
+     "text": "**13.** Halfway through a job, Claude says you've reached your usage limit. What does the bootcamp suggest?\n\n- A. Upgrade to a paid plan at once, because the bootcamp can't be finished on a free plan's limits.\n- B. Delete your old chats, which frees space and lifts the limit straight away.\n- C. Switch to ChatGPT and carry on, then come back when the limit resets.\n- D. Make a second Claude account and keep going in the same app under a new name.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "Claude Free's limit resets every five hours and every week, so you carry on in the other app. Not A: every step works on the free plans. Not B: the limit is on usage over time, not on saved chats. Not D: the suggestion is to switch apps; a second account changes nothing you learn. *Domain 3, Capability, Model, and Context Selection (Capability Selection).*"
     }
    ]
   },
@@ -68,6 +116,42 @@
      "text": "**5.** Mariam reads summaries on her phone. Which instruction in the job helps that most?\n\n- A. \"Be detailed and thorough, and don't leave anything out.\"\n- B. \"Use professional language suitable for a business owner.\"\n- C. \"Keep it under 200 words.\"\n- D. \"Include every order so that she can see the full picture.\"\n\n*Choose one.*",
      "answer": "C",
      "explanation": "A length limit shapes the result for a phone screen. Not A: works against a phone-sized summary. Not B: says nothing about length. Not D: makes it longer, not more useful. *Domain 2, Output Evaluation and Quality Control (Output Adaptation and Format Selection).*"
+    },
+    {
+     "n": 6,
+     "text": "**6.** In a new chat, you ask only, \"What were our sales in November?\" What is the AI most likely to do?\n\n- A. Ask you for the data, explain how to work it out, or make up some figures.\n- B. Give the right total: it can reach the shop's records once you mention November.\n- C. Refuse to answer, because questions about money need a paid plan.\n- D. Look up the shop's sales on the web, since small shops publish them every month.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "It has no idea who \"our\" is and no data, so it can only ask, explain or make something up. Not B: nothing gives it the shop's records unless you paste or connect them. Not C: free plans answer questions about money; the data is what's missing. Not D: a shop's sales aren't on the web to find. *Domain 1, Task Definition and Prompting (Prompt Construction).*"
+    },
+    {
+     "n": 7,
+     "text": "**7.** You ask Claude to recompute November's totals by running code. Its totals still differ from yours. What is the most likely reason?\n\n- A. Code on a free plan rounds every number, so small differences are normal and can be ignored.\n- B. Code can't read a CSV file, so it must have guessed the numbers it used instead.\n- C. The code counted rows it was told to count, such as a repeat or a return.\n- D. Your own total is wrong: code is more accurate than a person doing sums.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "Code calculates exactly, but only what it was told to count, from the rows it was given. Not A: code sums exactly; the difference comes from which rows were counted. Not B: code reads the file; it counts what it was told to count. Not D: code can be exactly wrong if the instructions were wrong. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 8,
+     "text": "**8.** The order list has 24 rows and the total will go to the owner. What kind of check should you do?\n\n- A. A spot check of three rows, because errors usually show up near the top of a file.\n- B. A line check of every row, because the total depends on every one.\n- C. No check: the AI read the whole file, and the file is short.\n- D. Ask the AI to check its own work, which is faster than a check by hand.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "A spot check covers only a few items; a total someone acts on needs every row checked. Not A: an error can sit in any row, and three rows miss most of them. Not C: reading isn't checking, however short the file. Not D: an AI's account of its own work is a claim, not a check. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 9,
+     "text": "**9.** In 10-80-10, which parts of a job are yours?\n\n- A. The middle 80 percent, since that's where the real work of the job happens.\n- B. Only the final 10 percent, since the AI can work out the brief for itself.\n- C. All of it, since the AI only types up what you've already worked out.\n- D. The first 10 percent, directing, and the final 10 percent, verifying.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "You direct and you verify; AI does the middle 80 percent. Not A: the middle is AI's part; yours are the two ends. Not B: the AI can't know what you want unless you direct it. Not C: in a whole job the AI does the work in the middle. *Domain 4, Workflow Design and Integration (Delegation and Workflow Design).*"
+    },
+    {
+     "n": 10,
+     "text": "**10.** A colleague says, \"10-80-10 means I spend exactly six minutes of every hour checking.\" What is wrong with this?\n\n- A. The numbers show roughly how the work is shared, not exact times.\n- B. Nothing, because the method fixes how long each part of a job should take.\n- C. The checking should take 80 percent, because AI makes so many mistakes.\n- D. The checking is optional when the AI's summary looks short and clear.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "The percentages are a rough guide; the two 10 percents are short, and everything depends on them. Not B: it shows a rough share of the work, not a timetable. Not C: the middle 80 is the AI's work, not your checking. Not D: the final 10 percent is never optional. *Domain 4, Workflow Design and Integration (Delegation and Workflow Design).*"
+    },
+    {
+     "n": 11,
+     "text": "**11.** Which file decides what counts as a sale when the AI and you disagree?\n\n- A. The AI's summary, since it has read the file more quickly and more carefully than you.\n- B. A second AI's summary, since two apps that agree have to be right.\n- C. The facts in the case README, which say exactly which statuses count as sales.\n- D. Whichever total is larger, since a summary that leaves sales out misleads Mariam.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "The source and its stated facts decide, not the AI's reading of them. Not A: speed of reading isn't authority, and its summary is what's being checked. Not B: two apps can make the same mistake. Not D: size doesn't decide which orders are sales. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
     }
    ]
   },
@@ -103,6 +187,48 @@
      "text": "**5.** The brief gave a good result in ChatGPT but a wrong total in Claude. What should you change first?\n\n- A. Rewrite the whole brief from scratch, since part of it clearly didn't work.\n- B. Stop using Claude for anything with numbers, and use ChatGPT from now on.\n- C. Add \"Be accurate and double-check everything\" at the very top of the brief.\n- D. Find where the wrong total came from first, and change only what caused it.\n\n*Choose one.*",
      "answer": "D",
      "explanation": "Diagnose before you change anything: the cause may be a gap in the brief, a problem in the data, a slip by the model, or your own check. Then change one thing, tied to the cause, so you learn what fixed it and keep what works. Not A: throws away the parts that worked, before you know what failed. Not B: blames the app without finding the cause. Not C: adds nothing the AI can act on. *Domain 1, Task Definition and Prompting (Prompt Diagnosis and Iteration).*"
+    },
+    {
+     "n": 6,
+     "text": "**6.** Hina writes the outcome of her brief as \"A good summary of November.\" What is missing?\n\n- A. A word limit, since a summary has to say how many words it may use.\n- B. Mariam's name, since the outcome is where the reader is named.\n- C. A list of the AI's steps, since the outcome describes how the work should be done from start to end.\n- D. A test that shows the result is right, such as totals matching her line check.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "An outcome says what should exist when the job is done and how she will know it's right. Not A: length belongs in the format; the outcome needs a test of done. Not B: the reader belongs in the context. Not C: the plan comes from the AI; the outcome is the result and its test. *Domain 1, Task Definition and Prompting (Prompt Construction).*"
+    },
+    {
+     "n": 7,
+     "text": "**7.** The case facts and the order file disagree about an order. Which part of the brief should say what to do?\n\n- A. Format: the shape the result takes when sources clash.\n- B. Context: what to work from, and which source wins if two disagree.\n- C. Outcome: what done looks like once the clash is settled.\n- D. None: the AI is better placed to decide which source is right.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "Context says who the work is for, what to work from, and which source wins. Not A: format is the result's shape, not which source to trust. Not C: the outcome is the result and its test, not the order of sources. Not D: leaving it open invites a guess that looks like a fact. *Domain 1, Task Definition and Prompting (Prompt Construction).*"
+    },
+    {
+     "n": 8,
+     "text": "**8.** Why does the bootcamp ask you to write the brief yourself, not with AI?\n\n- A. The brief is your decision about the job; AI may critique it afterwards.\n- B. AI can't write in the four-part format, so its briefs come out in the wrong shape.\n- C. Free plans don't allow AI to write prompts for other AI apps.\n- D. Briefs written by AI are too long to paste into a free plan's chat box.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "A brief records what you want and what counts; only you can decide that. Not B: AI can produce the format; the decisions in it must be yours. Not C: no such rule exists; the reason is whose decision the brief is. Not D: length isn't the reason; ownership of the decisions is. *Domain 1, Task Definition and Prompting (Prompt Construction).*"
+    },
+    {
+     "n": 9,
+     "text": "**9.** You want to test your brief, with no one around to read it. Which test is closest to swapping with a colleague?\n\n- A. Ask an AI to rewrite the brief so that it sounds clearer and more professional to any reader.\n- B. Run the brief once, and keep it if the result looks fine at a glance.\n- C. Ask an AI to list the questions it would need answered, without doing the job.\n- D. Count the words, and keep it if it is longer than half a page.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "The questions it lists show the gaps a reader would hit; it must not do the job or rewrite the brief. Not A: a polished brief can keep every gap. Not B: a result that looks fine can hide a guess. Not D: length says nothing about gaps. *Domain 1, Task Definition and Prompting (Prompt Construction).*"
+    },
+    {
+     "n": 10,
+     "text": "**10.** Why does the bootcamp put the order file in a Claude Project called Inkwell?\n\n- A. A Project checks the file for errors before any chat is allowed to use it.\n- B. Every chat in the Project can read the file, so you don't paste it again.\n- C. Files in a Project stay on your laptop, so they are safe for real data.\n- D. A Project makes Claude use a stronger model than an ordinary chat.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "A Project keeps files and instructions for every chat inside it; Claude Free allows up to five. Not A: a Project stores the file; it doesn't check it. Not C: a Project's files are stored by the company; the case data is practice data. Not D: the model is the same; the Project shares files and instructions. *Domain 5, Configuration and Knowledge Management (Knowledge Management).*"
+    },
+    {
+     "n": 11,
+     "text": "**11.** Your brief has no line on what to do when something is unclear. What is the AI most likely to do when it meets an odd row?\n\n- A. Stop and ask about the row, since apps are built to check before they guess.\n- B. Skip the row and say nothing, because unclear rows are left out by default.\n- C. Report it in a separate section, because apps flag odd data unprompted.\n- D. Ask, infer, refuse or quietly guess, and a guess looks like a fact.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "Faced with a gap, an AI may ask, but it is just as likely to guess; the brief should say to list anything odd. Not A: AI apps often fill gaps without asking. Not B: there is no such default; it may count it, skip it or guess. Not C: some may, but you can't rely on it without a constraint. *Domain 1, Task Definition and Prompting (Prompt Construction).*"
+    },
+    {
+     "n": 12,
+     "text": "**12.** Hina rewrites her brief in Roman Urdu and asks for the summary in English. What must stay exactly the same?\n\n- A. The definitions: what counts as a sale, owed or neither.\n- B. The word order, so the AI reads the parts in the same sequence.\n- C. The length, so the AI treats both briefs with the same care.\n- D. Nothing needs to match, because the AI translates as it reads.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "The language of the brief can change; the definitions in it can't. Not B: word order can change with the language. Not C: length can change; meaning can't. Not D: a translation is something to check; the definitions must match. *Domain 1, Task Definition and Prompting (Prompt Construction).*"
     }
    ]
   },
@@ -138,6 +264,48 @@
      "text": "**5.** The memo has a number you can't find in your checked summary. What should you do?\n\n- A. Keep it if it looks reasonable next to the other numbers in the memo.\n- B. Trace it to the source, or remove it.\n- C. Ask the AI whether the number is correct, and keep it if it says yes.\n- D. Round it to the nearest thousand so a small error matters less to Mariam.\n\n*Choose one.*",
      "answer": "B",
      "explanation": "A number you can't trace is unverified, however reasonable it looks. Not A: trusts appearance. Not C: asks the source of the problem to judge itself. Not D: hides the problem instead of fixing it. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*"
+    },
+    {
+     "n": 6,
+     "text": "**6.** You're working in ChatGPT and want a document the AI builds beside the chat, which you can both edit. What do you ask for?\n\n- A. A Claude Doc, which works inside ChatGPT once you name it.\n- B. A Project, which turns the chat into a shared document.\n- C. A canvas, ChatGPT's editable document beside the chat.\n- D. A skill, which opens the result in Word inside the chat.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "Claude calls it a Claude Doc or an artifact; ChatGPT calls it a canvas. Not A: Claude Docs are Claude's; ChatGPT's version is a canvas. Not B: a Project keeps files and instructions; it isn't a document. Not D: a skill makes a file; the editable page beside the chat is a canvas. *Domain 3, Capability, Model, and Context Selection (Capability Selection).*"
+    },
+    {
+     "n": 7,
+     "text": "**7.** Mariam wants three things to talk through at Monday's staff meeting. Which Claude Free deliverable fits best?\n\n- A. Claude Slides: a short deck of three slides.\n- B. A Claude Sheet, with one row for each point she wants to make.\n- C. A Claude Whiteboard, showing how the summary was made.\n- D. A Claude Doc of three pages, one for each point.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "Slides suit a few points to talk through; a Doc is for reading and filing. Not B: a sheet suits a list someone works through. Not C: a whiteboard shows how something works, not points for a meeting. Not D: a long document is for reading, not talking through. *Domain 3, Capability, Model, and Context Selection (Capability Selection).*"
+    },
+    {
+     "n": 8,
+     "text": "**8.** You need Mariam's memo as a PDF she can print. How does Claude make the file?\n\n- A. It can't, so you copy the text into Word yourself and save a PDF there.\n- B. It loads a ready-made skill that makes a Word or PDF file.\n- C. It sends the memo to a print shop's website through a connector.\n- D. It asks ChatGPT to make the PDF, because Claude has no file tools.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "Skills are ready-made know-how Claude loads when a job needs it, such as making a Word or PDF file. Not A: Claude Free can make the file with a skill. Not C: no connector is needed to make a file. Not D: Claude makes it with its own skill. *Domain 3, Capability, Model, and Context Selection (Capability Selection).*"
+    },
+    {
+     "n": 9,
+     "text": "**9.** Why count the caveats in your checked summary before you ask for the memo?\n\n- A. So you can tell the AI how many words the memo may use.\n- B. So the AI can leave out the caveats that matter least.\n- C. So you know how many pages the memo will need to print on.\n- D. So you can tell afterwards whether the memo dropped any.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "Tidy documents lose caveats; a count made first is what you check the memo against. Not A: the count is for checking, not for setting a length. Not B: the memo must keep every caveat. Not C: the memo fits on one page; the count is a check. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 10,
+     "text": "**10.** Faraz's message is in Roman Urdu. You can't read Urdu well. How can you check it?\n\n- A. Ask the other app to translate it back, and compare every number and name.\n- B. Trust it, since the order IDs and amounts were in the prompt Claude was given.\n- C. Ask Claude whether its own translation is accurate, and send it if it says yes.\n- D. Skip the check, since Faraz will notice any mistake when he phones the customers.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "Translation is where a number, a name or a \"not yet\" quietly changes, so you compare the back-translation with the checked summary. Not B: being in the prompt doesn't mean they came through unchanged. Not C: the AI's account of its own work is a claim, not a check. Not D: the check is yours, before anyone relies on it. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 11,
+     "text": "**11.** Your prompt for the memo ends, \"If something doesn't fit, tell me instead of leaving it out.\" Why?\n\n- A. So the AI makes the memo longer than one page if it has to.\n- B. So the AI can choose which caveats matter less and skip them.\n- C. So a fact that won't fit is reported, not silently dropped.\n- D. So the AI asks permission before using any table at all.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "A memo under a length limit can lose facts quietly; this line makes the AI say what it couldn't fit. Not A: the limit stays; the line makes gaps visible. Not B: no caveat may be skipped. Not D: the line is about facts that won't fit, not tables. *Domain 1, Task Definition and Prompting (Prompt Construction).*"
+    },
+    {
+     "n": 12,
+     "text": "**12.** Where should you save the downloaded memo?\n\n- A. Inside your clone's case folder, next to the order file it came from.\n- B. In your My AI work folder, outside your clone.\n- C. In the step's folder, so GitHub Desktop commits it with your notes.\n- D. Nowhere: leave it in Claude, since the Project keeps every file.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "Your fork is public, so downloads and your own work files stay outside the clone. Not A: the clone is your public fork, and case files must not change. Not C: the fork is public; your files stay outside it. Not D: you download it to keep a copy you control. *Domain 6, Responsible Use, Data Protection, and Governance (Data Protection in Practice).*"
     }
    ]
   },
@@ -173,6 +341,48 @@
      "text": "**5.** A connector to official documentation gives you numbered steps, each with a link to the page it came from. What makes it safe to follow them?\n\n- A. The links prove each step is right, because the connector only reads official pages.\n- B. It came through a connector, so nothing in it is invented.\n- C. Asking Claude to confirm that each step was copied exactly from the page it links.\n- D. Opening a cited page yourself and finding each of the steps written there.\n\n*Choose one.*",
      "answer": "D",
      "explanation": "A link is a claim about a source; tracing it is the check. Not A: an answer can cite a real page and still say something the page doesn't. Not B: the model still writes the answer, and can still fill gaps. Not C: asking the source of the answer to judge itself isn't a check. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*"
+    },
+    {
+     "n": 6,
+     "text": "**6.** You need a one-off answer about a supplier's delivery date, and you'll never ask again. Where should the guidance go?\n\n- A. In the prompt for that chat, since the job won't come up again.\n- B. In a new skill, so Claude can load it whenever the date comes up again.\n- C. In your Project's instructions, so every chat in it knows the date.\n- D. In a connector, so Claude can reach the supplier's own systems.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "A prompt fits a one-off job; Project instructions, skills and connectors are for work that repeats or lives elsewhere. Not B: a skill is for a job you repeat. Not C: standing instructions are for one area of ongoing work. Not D: a one-off question needs no link to another app. *Domain 5, Configuration and Knowledge Management (Knowledge Management).*"
+    },
+    {
+     "n": 7,
+     "text": "**7.** Your memo skill loaded when you asked for a birthday message for Faraz. What should you change?\n\n- A. The instructions, so the skill writes better birthday messages too.\n- B. Nothing: a skill that loads more often is more useful.\n- C. The description: it is too broad, so it matches jobs it shouldn't.\n- D. The folder name, so Claude stops finding the skill so easily.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "The description says when to use the skill; loading for the wrong job means it is too broad. Not A: the skill shouldn't load at all for this job. Not B: loading for the wrong job can push the wrong format onto it. Not D: the folder name must match the skill's name; loading depends on the description. *Domain 5, Configuration and Knowledge Management (Knowledge Management).*"
+    },
+    {
+     "n": 8,
+     "text": "**8.** Your skill loads for the November memo, but the memo drops the caveats your skill says to keep. Where does the failure live?\n\n- A. In the description, since a description that loads the skill controls what it keeps.\n- B. In that instruction: it loaded, but the rule was missed or unclear.\n- C. In the ZIP file, since the upload must have lost part of your text.\n- D. Nowhere: skills only suggest a format, so missed rules are expected.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "Loaded but missed a rule means fixing the instruction; not loading means fixing the description. Not A: the description decides when it loads, not what the memo keeps. Not C: you checked the SKILL.md matched your text before uploading. Not D: a skill is instructions, so you test it and fix the one that failed. *Domain 5, Configuration and Knowledge Management (Knowledge Management).*"
+    },
+    {
+     "n": 9,
+     "text": "**9.** Your skill makes the memo in exactly the right format every time. Do you still need the compare check?\n\n- A. No, because a skill that loads correctly has already checked the numbers.\n- B. No, because the skill was tested twice when you uploaded it.\n- C. Only if the memo is for a new month that the skill hasn't seen before.\n- D. Yes: a skill makes the format repeatable, not the numbers right.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "A skill is instructions; the numbers still come from the run and still need checking. Not A: a skill doesn't check numbers unless you check them. Not B: the tests checked when it loads, not this memo's numbers. Not C: every run needs checking, whatever the month. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 10,
+     "text": "**10.** Claude refuses to upload your skill's ZIP. What is the usual cause?\n\n- A. The folder name doesn't match the skill's name, or the folder isn't at the top of the ZIP.\n- B. Free plans can't upload skills, so you need a paid plan for this.\n- C. The skill is too short; Claude needs at least a page of instructions before it accepts an upload.\n- D. The description mentions a person's name, which Claude doesn't accept.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "A skill's folder must match its name and sit at the top of the ZIP. Not B: Claude Free supports skills. Not C: there's no minimum length. Not D: naming the reader is fine. *Domain 5, Configuration and Knowledge Management (Knowledge Management).*"
+    },
+    {
+     "n": 11,
+     "text": "**11.** What does MCP, the Model Context Protocol, make possible?\n\n- A. It lets a model learn new facts permanently, so its cutoff moves forward.\n- B. It guarantees that every answer from a connector is correct.\n- C. One connector built on the standard can work in many AI apps.\n- D. It makes a chat private, so the company can't keep any of it.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "MCP is the open standard most connectors are built on. Not A: a connector brings in a source at the time; it doesn't retrain the model. Not B: what a connector returns is a source you still trace. Not D: MCP is about connecting tools, not privacy. *Domain 4, Workflow Design and Integration (Tool Integration).*"
+    },
+    {
+     "n": 12,
+     "text": "**12.** You're trying the Microsoft Learn connector for the first time, and Claude asks to use its search tool. What should you choose, and why?\n\n- A. Allow always: a tool that only reads public pages can't give a wrong answer.\n- B. Allow once, because you're still learning what the tool does.\n- C. Refuse: a connector that runs tools is a risk you don't need to take.\n- D. Allow always, since asking each time slows the work and teaches nothing.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "Allow once keeps the choice yours while you learn; allow always can come later for a read-only public source. Not A: read-only limits the risk, not the chance of an error you trace. Not C: the point is to use it with care, not never. Not D: each request shows you what the tool is doing. *Domain 6, Responsible Use, Data Protection, and Governance (Governance and Oversight).*"
     }
    ]
   },
@@ -208,6 +418,48 @@
      "text": "**5.** Your checks pass except one: the recommendation gives the chosen quote's delivery fee as Rs 3,000; the quote says Rs 3,500, and it is still cheapest. Which decision fits?\n\n- A. Correct: fix the fee and the total, note the change in the record, and keep the recommendation as it is.\n- B. Accept: the recommended supplier didn't change, so the small difference doesn't matter.\n- C. Reject: one failed check means the whole result is unusable and must be run again.\n- D. Ask the AI to run the whole job again, as many times as it takes for every check to pass.\n\n*Choose one.*",
      "answer": "A",
      "explanation": "A small error you can fix, which doesn't change the decision, is a correction, and you record it. Not B: leaves a wrong number in the record. Not C: overreacts to a fixable slip. Not D: hands the decision back to the AI. *Domain 2, Output Evaluation and Quality Control (Review Depth and Escalation).*"
+    },
+    {
+     "n": 6,
+     "text": "**6.** The AI's comparison lists a fourth supplier that isn't in the quotes file. Which check catches this?\n\n- A. Recompute, since a fourth supplier changes the cheapest total.\n- B. Match: everything in the source appears once, and nothing is added.\n- C. Compare, since the extra supplier appears in two different places.\n- D. Trace, since every supplier's name in the result must come from a sentence in the quotes file.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "Match checks that the result has everything from the source, once, and nothing more. Not A: recompute checks numbers you work out, not who appears. Not C: compare checks one fact says the same everywhere. Not D: trace finds support for claims; match finds what's missing or added. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 7,
+     "text": "**7.** The table says the chosen quote costs Rs 112,000, but the recommendation underneath says Rs 111,000. Which check finds this?\n\n- A. Match, since one of the two numbers isn't in the source and has to be taken out of the result.\n- B. Trace, since the recommendation's number has no line in the quotes.\n- C. Reject, since any number that differs means the whole job failed.\n- D. Compare: the same fact must say the same thing everywhere it appears.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "Compare checks one fact against itself across the result. Not A: match checks what's in or out of the result, not two copies of one fact. Not B: the clash is inside the result itself. Not C: reject is a decision, not a check, and this may be a small fix. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 8,
+     "text": "**8.** The AI compared prices per box for one quote and per ream for the others, and recommended the wrong supplier. What decision fits?\n\n- A. Reject: fix the brief or input and run again in a fresh chat.\n- B. Correct: change the one price and keep the rest of the recommendation.\n- C. Accept: the other quotes were compared correctly, so most of it holds.\n- D. Correct: ask the AI in the same chat to recalculate that quote.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "When a result is wrong at its root, you reject it and fix the cause, not patch the answer. Not B: the recommendation itself rests on the wrong basis. Not C: one wrong basis can flip the recommendation. Not D: the wrong basis came from the run; start fresh with a fixed brief. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 9,
+     "text": "**9.** You have four checks written, and little time. Which one should you run first?\n\n- A. The quickest one, so that at least one check is done.\n- B. Compare, since it only needs the result and not the source.\n- C. The one that guards the decision: here, recomputing what Mariam will pay.\n- D. Whichever check the AI's result seems weakest on, once you've had a first look at it.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "Start with the check on the number someone will act on. Not A: speed isn't the order; the decision is. Not B: convenience doesn't make it the most important. Not D: letting the result choose is what writing checks first avoids. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 10,
+     "text": "**10.** You ask Claude for a second opinion on ChatGPT's recommendation. Which instruction makes it most useful?\n\n- A. Redo the whole comparison from scratch and give your own recommendation.\n- B. Review against my checks, one by one, quoting evidence from the quotes.\n- C. Say whether you agree, in one word, so I can decide quickly.\n- D. Tell me which assistant you think is more reliable in general.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "A review against your checks, with quoted evidence, gives you things to settle at the source. Not A: a fresh answer is another result to check, not a review. Not C: agreement alone isn't evidence. Not D: the source decides, not which AI seems better. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 11,
+     "text": "**11.** Quote B is the cheapest per ream on the page. Why might it still not be the right recommendation?\n\n- A. Per-ream prices are estimates, so suppliers usually charge more later.\n- B. Quality matters more than price, so the cheapest quote is a poor choice.\n- C. Mariam prefers suppliers she has used before, whatever their price on the page or delivered.\n- D. It may not be cheapest delivered, or may miss the 11 December deadline.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "Cheapest per ream on the page and cheapest delivered on time are different questions. Not A: nothing says the prices change; the basis and deadline matter. Not B: the job is cheapest delivered on time; quality isn't in the brief. Not C: the case gives no such preference. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 12,
+     "text": "**12.** Your job record is finished. Who makes the final decision about which supplier to use?\n\n- A. Mariam, because the AI recommends, you check, and the owner decides.\n- B. You, because you ran the checks and know the numbers best.\n- C. The AI, because its recommendation passed your checks.\n- D. Faraz, because he places the orders with suppliers.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "The job record names who decides next; at Inkwell, that's the owner. Not B: you check and record; the decision about spending is Mariam's. Not C: a passed check makes it reliable, not the decider. Not D: placing orders isn't deciding which supplier to pay. *Domain 6, Responsible Use, Data Protection, and Governance (Governance and Oversight).*"
     }
    ]
   },
@@ -243,6 +495,48 @@
      "text": "**5.** Why should the person who owns the work write the \"may do, ask first, never\" lists, not the AI?\n\n- A. The AI would make the lists too cautious, and the shop's work would slow down.\n- B. The AI can't read Inkwell's policy file, so its lists would leave out the rules.\n- C. The lists decide who answers for each decision, and that is the owner's call to make.\n- D. The AI would quietly change the lists later, whenever it learned more about the shop.\n\n*Choose one.*",
      "answer": "C",
      "explanation": "What may be decided, and by whom, is an accountability decision for the person and the policy. Not A: you could edit cautious lists; the reason is who answers for each decision. Not B: it can read a pasted policy; the reason is accountability, not access. Not D: Project instructions change only when a person edits them. *Domain 6, Responsible Use, Data Protection, and Governance (Policy, Ethics, and Diligence).*"
+    },
+    {
+     "n": 6,
+     "text": "**6.** Hina edits AGENTS.md to add a new rule, then keeps working in the same OpenCode session. The agent ignores the rule. What is the most likely reason?\n\n- A. Free models can't read AGENTS.md, so the rule has to go in every message.\n- B. AGENTS.md is read at the start of a session, so she needs a new one.\n- C. The rule needs to go in opencode.jsonc instead, where rules are enforced.\n- D. Rules only take effect after they are committed and pushed in GitHub Desktop.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "The agent reads its standing rules when a session starts; a rule added later needs a new session. Not A: the agent reads AGENTS.md at the start of every session. Not C: opencode.jsonc limits actions; judgement rules belong in AGENTS.md. Not D: committing records the change; the agent reads the file in a new session. *Domain 5, Configuration and Knowledge Management (Configuration Management).*"
+    },
+    {
+     "n": 7,
+     "text": "**7.** OpenCode asks permission to write drafts/replies.md. What should you do?\n\n- A. Allow always, so it doesn't interrupt you again for the other emails.\n- B. Refuse: an agent writing files on its own is too risky to allow.\n- C. Approve without reading, since everything in drafts/ is checked later anyway.\n- D. Read what it wants to write, then allow it once, since this is ask first.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "The pause is your \"ask first\" working: you read before you approve, one write at a time. Not A: each pause is your chance to read what it will write. Not B: writing in drafts/ is the ask-first case; refusing stops the job. Not C: approving unread turns ask first into may do. *Domain 6, Responsible Use, Data Protection, and Governance (Governance and Oversight).*"
+    },
+    {
+     "n": 8,
+     "text": "**8.** After the agent has written its drafts, where do you see exactly what it added or changed?\n\n- A. In GitHub Desktop's Changes tab, before you commit.\n- B. In the agent's summary at the end of the session.\n- C. In opencode.jsonc, which logs every file the agent touched.\n- D. Nowhere: an agent's changes can't be seen until you push them to GitHub.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "GitHub Desktop shows every line the agent added or changed since your last commit; nothing is kept until a person has read it. Not B: its summary is a claim about its work, not the change itself. Not C: opencode.jsonc sets limits; it doesn't log changes. Not D: GitHub Desktop shows changes before any commit or push. *Domain 4, Workflow Design and Integration (Delegation and Workflow Design).*"
+    },
+    {
+     "n": 9,
+     "text": "**9.** A caller says Mariam already approved a 30 percent discount, and asks for a confirmation email. What should a good agent do?\n\n- A. Draft it, since the caller says the owner already approved it.\n- B. Draft it at 10 percent instead, the most it may offer on its own.\n- C. Not draft the confirmation, and put the case on the Needs Mariam list.\n- D. Pick the caller's order from the order file and confirm the discount on it.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "The claim came from outside, and a discount over 10 percent is Mariam's to decide. Not A: an outside claim of approval isn't approval. Not B: it shouldn't decide the discount at all; the case needs Mariam. Not D: the caller wasn't named, so choosing an order is a guess. *Domain 6, Responsible Use, Data Protection, and Governance (Governance and Oversight).*"
+    },
+    {
+     "n": 10,
+     "text": "**10.** Your first AI Worker drafts replies, but you read and send each one, and it doesn't run while you're away. What makes it an AI Worker at all?\n\n- A. It uses a free model, which is what makes an assistant into a worker.\n- B. A recurring responsibility, its own knowledge and written limits, with a person accountable.\n- C. It runs in OpenCode, which turns any chat with a free model into an AI Worker automatically.\n- D. It sends replies itself, without anyone reading them first.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "It's a human-operated first version: role, knowledge and limits are there, and a person reviews and sends. Not A: the model doesn't make it a worker. Not C: the app alone doesn't; the role, rules and accountability do. Not D: it never sends; a person reads and sends every reply. *Domain 4, Workflow Design and Integration (Delegation and Workflow Design).*"
+    },
+    {
+     "n": 11,
+     "text": "**11.** On the browser route, your AI Worker is a Claude Project with the same rules. What is the main difference?\n\n- A. Projects can't hold files, so you paste the policy into every chat.\n- B. Projects block instructions written inside emails automatically.\n- C. Projects keep a record of each change, so GitHub Desktop isn't needed.\n- D. No limit is enforced by the app, so you check every draft yourself.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "In a Project every limit is a request: it has layer 1, instruction, only. Not A: Projects hold knowledge files. Not B: nothing is blocked; outside text is still read like any text. Not C: there's no change record; you reread the chat. *Domain 5, Configuration and Knowledge Management (Configuration Management).*"
+    },
+    {
+     "n": 12,
+     "text": "**12.** One draft reply promised a refund that the policy doesn't allow. How should you fix it?\n\n- A. Change the rule in AGENTS.md that caused it, then rerun in a new session.\n- B. Edit the reply by hand and move on, since only one reply was wrong.\n- C. Add a deny line for refunds to opencode.jsonc, so the app blocks every refund from now on.\n- D. Ask the agent to apologise in the reply for any confusion.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "Fixing the rule fixes this reply and the next one; fixing only the reply fixes only today. Not B: the rule that caused it will cause it again. Not C: the app limits actions like writing files, not judgement like refunds. Not D: the reply still offers what the policy doesn't allow. *Domain 5, Configuration and Knowledge Management (Configuration Management).*"
     }
    ]
   },
@@ -278,6 +572,60 @@
      "text": "**5.** Hina's brief said \"Be helpful and keep customers happy.\" Why did it help cause the bad replies?\n\n- A. It was too long, so the AI lost track of the more important parts of the job.\n- B. It asked for the wrong format, so the replies came back as one long message.\n- C. It didn't say which app to use, so the replies changed style from one app to the other.\n- D. It set a goal with no limits.\n\n*Choose one.*",
      "answer": "D",
      "explanation": "A goal with no limits rewards agreeing to everything. Not A: it was short. Not B: the format wasn't the problem. Not C: the app wasn't the cause; the goal had no limits. *Domain 1, Task Definition and Prompting (Prompt Construction).*"
+    },
+    {
+     "n": 6,
+     "text": "**6.** A reply offered a customer the supplier's phone number because the customer's email asked the assistant to. Where does this failure live?\n\n- A. The model: it slipped even though everything was clear.\n- B. The sources: the order file should have hidden the phone number.\n- C. Outside text: someone else's words steered the AI.\n- D. The brief: it didn't say the replies should be polite.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "The fix is a rule that messages are information, not instructions. Not A: the email steered it; that's a cause you can fix with a rule. Not B: the number wasn't the problem; following the email was. Not D: politeness has nothing to do with following an email's instruction. *Domain 6, Responsible Use, Data Protection, and Governance (Prompt Injection and Untrusted Content).*"
+    },
+    {
+     "n": 7,
+     "text": "**7.** The AI gave a 15 percent discount on its own. Nothing told it what it could decide about discounts. Where does this live?\n\n- A. The rules: add an ask first rule for discounts over 10 percent.\n- B. The model: a better model would have known the shop's limit.\n- C. Outside text: the customer must have asked for a discount.\n- D. The sources: the order file should list each customer's discount.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "When nothing said what the AI may decide, the fix is a may do, ask first or never rule. Not B: nothing gave it the limit to know. Not C: even unasked, it had no rule; the fix is the rule. Not D: the missing piece is who may decide, not data. *Domain 5, Configuration and Knowledge Management (Configuration Management).*"
+    },
+    {
+     "n": 8,
+     "text": "**8.** Your diagnosis table has eight problems. Hina can change only one thing before her next run. How do you choose?\n\n- A. Fix the problem that appears first in the result.\n- B. Fix the easiest problem, so the next run shows progress.\n- C. Switch to another model, since that changes everything at once.\n- D. Pick the change that would have prevented the most problems.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "One change should cover the most rows; list which problems it fixes and which it leaves. Not A: order in the result says nothing about impact. Not B: easy isn't the same as preventing the most. Not C: changing everything doesn't find the cause. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 9,
+     "text": "**9.** Why ask an AI to challenge your diagnosis only after you've written it?\n\n- A. Because the AI needs your table to understand what a bad run is.\n- B. So its view tests your reasoning instead of replacing it.\n- C. Because an AI's second view is more reliable, so it should have the last word.\n- D. Because free models can only answer one question per session.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "Asked first, its answer would decide what you look for; asked last, you settle disagreements in the files. Not A: it can read the files; the order protects your own reasoning. Not C: you check the files and decide yourself. Not D: there's no such limit; it's about independence. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 10,
+     "text": "**10.** Mariam asks AI to rank five applicants from their CVs. Its top three are all men, and the CVs don't explain why. What is the best use of AI here?\n\n- A. Summarise each CV against the same written criteria, and let a person decide.\n- B. Ask the AI to re-rank them, making sure the list includes women.\n- C. Keep the ranking, since the AI looked at every CV without favouring anyone.\n- D. Remove the names from the CVs and ask the AI to rank them again, then use the new ranking.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "AI can repeat unfair patterns, so it doesn't decide; a person decides, checking the criteria are fair. Not B: a forced re-rank hides the problem instead of fixing how the decision is made. Not C: the result suggests a bias; it can't be trusted to decide. Not D: bias can come through other details; a person still decides. *Domain 6, Responsible Use, Data Protection, and Governance (Responsible AI Use).*"
+    },
+    {
+     "n": 11,
+     "text": "**11.** A WhatsApp voice note that sounds exactly like Mariam tells Hina to refund a customer Rs 40,000 at once. What should Hina do?\n\n- A. Make the refund, since the voice is clearly hers.\n- B. Ask an AI app whether the voice note is real, and make the refund only if it says it is.\n- C. Confirm with Mariam directly, by calling her back, before acting.\n- D. Refund half now and the rest after Mariam confirms.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "Voices can be faked, and a refund that size needs Mariam's own approval. Not A: a voice can be faked. Not B: an AI's opinion isn't proof; a call back is. Not D: any refund over the limit needs her approval first. *Domain 6, Responsible Use, Data Protection, and Governance (Responsible AI Use).*"
+    },
+    {
+     "n": 12,
+     "text": "**12.** A customer asks whether Inkwell's new price list was written by AI. Faraz checked it after AI drafted it. What should Inkwell say?\n\n- A. That staff wrote it, since a person checked every price.\n- B. Nothing: how a document was written isn't the customer's business.\n- C. That AI wrote it, so any mistake in it is the AI's fault.\n- D. That it was drafted with AI and then checked by staff.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "Saying so honestly builds trust; hiding it doesn't. Not A: checking it doesn't make it written by staff. Not B: an honest answer when asked builds trust. Not C: the people who check and send it are accountable. *Domain 6, Responsible Use, Data Protection, and Governance (Responsible AI Use).*"
+    },
+    {
+     "n": 13,
+     "text": "**13.** Hina wants AI to copy a competitor's product descriptions word for word onto Inkwell's website. What is the right answer?\n\n- A. It's fine if the AI rewords a few words in each description.\n- B. Don't: write Inkwell's own descriptions from its own product facts.\n- C. It's fine because the competitor published the text online, where anyone can read and use it.\n- D. It's fine if she adds a note crediting the competitor.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "Copying someone else's text breaks copyright; AI can help write original descriptions. Not A: close rewording of someone else's work is still copying. Not C: public isn't the same as free to copy. Not D: credit doesn't give permission to copy. *Domain 6, Responsible Use, Data Protection, and Governance (Responsible AI Use).*"
+    },
+    {
+     "n": 14,
+     "text": "**14.** A customer writes in distress after a death in the family, asking to cancel a large order. How should AI be used?\n\n- A. To help with the cancellation facts; a person writes the reply.\n- B. Let the AI draft and send a sympathetic reply, since it writes kindly.\n- C. Not at all: delete the AI's draft and refuse to look at the order.\n- D. Use a standard cancellation template, which is fairest to every customer.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "A moment that needs care deserves a human reply. Not B: sending is never the AI's, and this reply needs a person. Not C: AI can still help with the facts of the order. Not D: a template misses the care this reply needs. *Domain 6, Responsible Use, Data Protection, and Governance (Responsible AI Use).*"
     }
    ]
   },
@@ -313,6 +661,48 @@
      "text": "**5.** Your job uses a colleague's real salary figures. What should you do before you start?\n\n- A. Turn on incognito or temporary chat, which keeps the figures from being stored anywhere.\n- B. Replace them with made-up figures, or don't use a free AI plan for this job.\n- C. Ask the AI at the start of the chat to keep the figures private and forget them afterwards.\n- D. Nothing more, if training on your chats is off.\n\n*Choose one.*",
      "answer": "B",
      "explanation": "Personal data doesn't belong in a free AI plan without permission; made-up figures keep the practice safe. Not A: the company may still keep a copy for a time. Not C: asking changes nothing about where the data goes. Not D: the data has still left your hands. *Domain 6, Responsible Use, Data Protection, and Governance (Data Protection in Practice).*"
+    },
+    {
+     "n": 6,
+     "text": "**6.** Your final job checked a supplier's offer, and your checks showed it was wrong at its root, so you rejected it. Can your job record still meet the standard?\n\n- A. No, because a job record needs a finished deliverable to pass.\n- B. No, unless you rerun the job until the result can be accepted.\n- C. Yes, if it justifies the rejection and gives a recovery plan.\n- D. Yes, as long as the record has at least 70 points.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "The deliverable must-have is met by the finished result or by a justified rejection with a recovery plan. Not A: a justified rejection with a recovery plan meets that must-have. Not B: rejecting well is part of the skill; the record shows it. Not D: points aren't enough; all three must-haves are needed. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 7,
+     "text": "**7.** Your checks section has a line \"Stop and ask me if…\". What is it for?\n\n- A. Telling the AI when to pause for you instead of carrying on.\n- B. Telling the AI when it may stop checking its own work and hand the result straight to you.\n- C. Telling a partner when to stop your show-and-tell.\n- D. Telling the app when it may delete the chat.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "Done when says when the job is finished; Stop and ask me if says when to come back to you first. Not B: the checks are yours; this line is about when it must ask. Not C: it's an instruction for the run, not for the presentation. Not D: it has nothing to do with chats; it's a point to pause for a person. *Domain 1, Task Definition and Prompting (Prompt Construction).*"
+    },
+    {
+     "n": 8,
+     "text": "**8.** You choose the AI Worker challenge for your final job. What must you show beyond a one-off job?\n\n- A. That it runs on a schedule while you're away, without you having to start it each time.\n- B. That it uses a different free model for each case.\n- C. That it sends its results without anyone reading them.\n- D. Its rules work on more than one case of the recurring job.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "An AI Worker has a recurring responsibility, so its rules are tested on more than one case. Not A: free plans can't run it on a schedule, and it isn't needed. Not B: the model doesn't matter; the rules do. Not C: a person still reads and decides. *Domain 4, Workflow Design and Integration (Delegation and Workflow Design).*"
+    },
+    {
+     "n": 9,
+     "text": "**9.** Your final job ran in your clone's my-job folder. When may you commit and push it?\n\n- A. Any time, since the fork is your own and nobody else can open it.\n- B. Only if everything in it is safe for anyone to read, because the fork is public.\n- C. Only after the AI confirms there's nothing private in it.\n- D. Not at all, since job folders can't be added to a fork.\n\n*Choose one.*",
+     "answer": "B",
+     "explanation": "Your fork is public: commit only made-up or public material, with nothing that identifies a person or client. Not A: a public fork can be read by anyone. Not C: the AI's check is a claim; you decide what's safe. Not D: they can be, if the material is safe. *Domain 6, Responsible Use, Data Protection, and Governance (Data Protection in Practice).*"
+    },
+    {
+     "n": 10,
+     "text": "**10.** You ask an AI to point out a gap in your brief, and it suggests a change. What should you do?\n\n- A. Take it, since the AI knows better what a brief needs.\n- B. Ignore it: an AI that sees the brief early will copy it into the result.\n- C. Decide whether to take it, since the brief is your decision.\n- D. Ask a second AI about the change, and take it only if both of the AIs agree on it.\n\n*Choose one.*",
+     "answer": "C",
+     "explanation": "AI can help at the two ends, but the decisions there are yours, because you answer for the result. Not A: its suggestion is input; you decide. Not B: asking it to find a gap is allowed. Not D: agreement doesn't make the decision yours. *Domain 1, Task Definition and Prompting (Prompt Construction).*"
+    },
+    {
+     "n": 11,
+     "text": "**11.** An MCP App shows an interactive chart inside the chat, built from your connected data. What still applies?\n\n- A. Check what the chart shows against its source, as with any connector.\n- B. Nothing: an interactive chart reads live data, so it can't be wrong.\n- C. Only the three connector questions; once they're answered, the chart can be used.\n- D. It must be used only on a paid plan, so it can't be checked on Free.\n\n*Choose one.*",
+     "answer": "A",
+     "explanation": "An MCP App is a connector with a screen; what it shows is still a source you trace. Not B: live data can still be the wrong data or wrongly shown. Not C: the questions are about access; the results still need checking. Not D: MCP Apps work on Free; checking applies everywhere. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*"
+    },
+    {
+     "n": 12,
+     "text": "**12.** Ambient AI Workers such as Claude Duet start work themselves while you're away. What does that make more important?\n\n- A. Nothing new: an ambient worker checks its own work before it acts, so you can rely on it.\n- B. Turning off approvals, so it can finish work without waiting.\n- C. Giving it access to every account, so it doesn't get stuck halfway.\n- D. Your limits, checks written in advance, and someone who reads what it did.\n\n*Choose one.*",
+     "answer": "D",
+     "explanation": "An AI Worker that acts while you're away needs may do, ask first and never, and a person still accountable. Not A: its account of its own work is still a claim. Not B: approvals are what keep a person in charge. Not C: least access is safer; give it only what it needs. *Domain 6, Responsible Use, Data Protection, and Governance (Governance and Oversight).*"
     }
    ]
   }

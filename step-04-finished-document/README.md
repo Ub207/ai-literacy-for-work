@@ -147,6 +147,69 @@ Every number must be the same everywhere it appears. Every caveat from instructi
 
 *Choose one.*
 
+**6.** You're working in ChatGPT and want a document the AI builds beside the chat, which you can both edit. What do you ask for?
+
+- A. A Claude Doc, which works inside ChatGPT once you name it.
+- B. A Project, which turns the chat into a shared document.
+- C. A canvas, ChatGPT's editable document beside the chat.
+- D. A skill, which opens the result in Word inside the chat.
+
+*Choose one.*
+
+**7.** Mariam wants three things to talk through at Monday's staff meeting. Which Claude Free deliverable fits best?
+
+- A. Claude Slides: a short deck of three slides.
+- B. A Claude Sheet, with one row for each point she wants to make.
+- C. A Claude Whiteboard, showing how the summary was made.
+- D. A Claude Doc of three pages, one for each point.
+
+*Choose one.*
+
+**8.** You need Mariam's memo as a PDF she can print. How does Claude make the file?
+
+- A. It can't, so you copy the text into Word yourself and save a PDF there.
+- B. It loads a ready-made skill that makes a Word or PDF file.
+- C. It sends the memo to a print shop's website through a connector.
+- D. It asks ChatGPT to make the PDF, because Claude has no file tools.
+
+*Choose one.*
+
+**9.** Why count the caveats in your checked summary before you ask for the memo?
+
+- A. So you can tell the AI how many words the memo may use.
+- B. So the AI can leave out the caveats that matter least.
+- C. So you know how many pages the memo will need to print on.
+- D. So you can tell afterwards whether the memo dropped any.
+
+*Choose one.*
+
+**10.** Faraz's message is in Roman Urdu. You can't read Urdu well. How can you check it?
+
+- A. Ask the other app to translate it back, and compare every number and name.
+- B. Trust it, since the order IDs and amounts were in the prompt Claude was given.
+- C. Ask Claude whether its own translation is accurate, and send it if it says yes.
+- D. Skip the check, since Faraz will notice any mistake when he phones the customers.
+
+*Choose one.*
+
+**11.** Your prompt for the memo ends, "If something doesn't fit, tell me instead of leaving it out." Why?
+
+- A. So the AI makes the memo longer than one page if it has to.
+- B. So the AI can choose which caveats matter less and skip them.
+- C. So a fact that won't fit is reported, not silently dropped.
+- D. So the AI asks permission before using any table at all.
+
+*Choose one.*
+
+**12.** Where should you save the downloaded memo?
+
+- A. Inside your clone's case folder, next to the order file it came from.
+- B. In your My AI work folder, outside your clone.
+- C. In the step's folder, so GitHub Desktop commits it with your notes.
+- D. Nowhere: leave it in Claude, since the Project keeps every file.
+
+*Choose one.*
+
 ### Answers
 
 <details>
@@ -161,6 +224,20 @@ Every number must be the same everywhere it appears. Every caveat from instructi
 **4. C.** Building from checked numbers, and forbidding new ones, keeps the deliverable as reliable as the check. Not A: pasted text doesn't count as an upload. Not B: that isn't the reason. Not D: the practice file has no real people's data. *Domain 4, Workflow Design and Integration (End-to-End Deliverable Workflows).*
 
 **5. B.** A number you can't trace is unverified, however reasonable it looks. Not A: trusts appearance. Not C: asks the source of the problem to judge itself. Not D: hides the problem instead of fixing it. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*
+
+**6. C.** Claude calls it a Claude Doc or an artifact; ChatGPT calls it a canvas. Not A: Claude Docs are Claude's; ChatGPT's version is a canvas. Not B: a Project keeps files and instructions; it isn't a document. Not D: a skill makes a file; the editable page beside the chat is a canvas. *Domain 3, Capability, Model, and Context Selection (Capability Selection).*
+
+**7. A.** Slides suit a few points to talk through; a Doc is for reading and filing. Not B: a sheet suits a list someone works through. Not C: a whiteboard shows how something works, not points for a meeting. Not D: a long document is for reading, not talking through. *Domain 3, Capability, Model, and Context Selection (Capability Selection).*
+
+**8. B.** Skills are ready-made know-how Claude loads when a job needs it, such as making a Word or PDF file. Not A: Claude Free can make the file with a skill. Not C: no connector is needed to make a file. Not D: Claude makes it with its own skill. *Domain 3, Capability, Model, and Context Selection (Capability Selection).*
+
+**9. D.** Tidy documents lose caveats; a count made first is what you check the memo against. Not A: the count is for checking, not for setting a length. Not B: the memo must keep every caveat. Not C: the memo fits on one page; the count is a check. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**10. A.** Translation is where a number, a name or a "not yet" quietly changes, so you compare the back-translation with the checked summary. Not B: being in the prompt doesn't mean they came through unchanged. Not C: the AI's account of its own work is a claim, not a check. Not D: the check is yours, before anyone relies on it. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**11. C.** A memo under a length limit can lose facts quietly; this line makes the AI say what it couldn't fit. Not A: the limit stays; the line makes gaps visible. Not B: no caveat may be skipped. Not D: the line is about facts that won't fit, not tables. *Domain 1, Task Definition and Prompting (Prompt Construction).*
+
+**12. B.** Your fork is public, so downloads and your own work files stay outside the clone. Not A: the clone is your public fork, and case files must not change. Not C: the fork is public; your files stay outside it. Not D: you download it to keep a copy you control. *Domain 6, Responsible Use, Data Protection, and Governance (Data Protection in Practice).*
 
 </details>
 

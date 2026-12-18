@@ -185,6 +185,69 @@ When Claude asks permission to use the connector's tool, choose **allow once**, 
 
 *Choose one.*
 
+**6.** You need a one-off answer about a supplier's delivery date, and you'll never ask again. Where should the guidance go?
+
+- A. In the prompt for that chat, since the job won't come up again.
+- B. In a new skill, so Claude can load it whenever the date comes up again.
+- C. In your Project's instructions, so every chat in it knows the date.
+- D. In a connector, so Claude can reach the supplier's own systems.
+
+*Choose one.*
+
+**7.** Your memo skill loaded when you asked for a birthday message for Faraz. What should you change?
+
+- A. The instructions, so the skill writes better birthday messages too.
+- B. Nothing: a skill that loads more often is more useful.
+- C. The description: it is too broad, so it matches jobs it shouldn't.
+- D. The folder name, so Claude stops finding the skill so easily.
+
+*Choose one.*
+
+**8.** Your skill loads for the November memo, but the memo drops the caveats your skill says to keep. Where does the failure live?
+
+- A. In the description, since a description that loads the skill controls what it keeps.
+- B. In that instruction: it loaded, but the rule was missed or unclear.
+- C. In the ZIP file, since the upload must have lost part of your text.
+- D. Nowhere: skills only suggest a format, so missed rules are expected.
+
+*Choose one.*
+
+**9.** Your skill makes the memo in exactly the right format every time. Do you still need the compare check?
+
+- A. No, because a skill that loads correctly has already checked the numbers.
+- B. No, because the skill was tested twice when you uploaded it.
+- C. Only if the memo is for a new month that the skill hasn't seen before.
+- D. Yes: a skill makes the format repeatable, not the numbers right.
+
+*Choose one.*
+
+**10.** Claude refuses to upload your skill's ZIP. What is the usual cause?
+
+- A. The folder name doesn't match the skill's name, or the folder isn't at the top of the ZIP.
+- B. Free plans can't upload skills, so you need a paid plan for this.
+- C. The skill is too short; Claude needs at least a page of instructions before it accepts an upload.
+- D. The description mentions a person's name, which Claude doesn't accept.
+
+*Choose one.*
+
+**11.** What does MCP, the Model Context Protocol, make possible?
+
+- A. It lets a model learn new facts permanently, so its cutoff moves forward.
+- B. It guarantees that every answer from a connector is correct.
+- C. One connector built on the standard can work in many AI apps.
+- D. It makes a chat private, so the company can't keep any of it.
+
+*Choose one.*
+
+**12.** You're trying the Microsoft Learn connector for the first time, and Claude asks to use its search tool. What should you choose, and why?
+
+- A. Allow always: a tool that only reads public pages can't give a wrong answer.
+- B. Allow once, because you're still learning what the tool does.
+- C. Refuse: a connector that runs tools is a risk you don't need to take.
+- D. Allow always, since asking each time slows the work and teaches nothing.
+
+*Choose one.*
+
 ### Answers
 
 <details>
@@ -199,6 +262,20 @@ When Claude asks permission to use the connector's tool, choose **allow once**, 
 **4. C.** Sending can't be undone, so it stays ask first: read what will be sent, then allow that one use. Not A: allow always turns an ask-first action into a may-do one. Not B: a send tool can be fine when each send is approved; the limit is ask first. Not D: reading the sent folder later can't stop an email that has already gone. *Domain 4, Workflow Design and Integration (Delegation and Workflow Redesign).*
 
 **5. D.** A link is a claim about a source; tracing it is the check. Not A: an answer can cite a real page and still say something the page doesn't. Not B: the model still writes the answer, and can still fill gaps. Not C: asking the source of the answer to judge itself isn't a check. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*
+
+**6. A.** A prompt fits a one-off job; Project instructions, skills and connectors are for work that repeats or lives elsewhere. Not B: a skill is for a job you repeat. Not C: standing instructions are for one area of ongoing work. Not D: a one-off question needs no link to another app. *Domain 5, Configuration and Knowledge Management (Knowledge Management).*
+
+**7. C.** The description says when to use the skill; loading for the wrong job means it is too broad. Not A: the skill shouldn't load at all for this job. Not B: loading for the wrong job can push the wrong format onto it. Not D: the folder name must match the skill's name; loading depends on the description. *Domain 5, Configuration and Knowledge Management (Knowledge Management).*
+
+**8. B.** Loaded but missed a rule means fixing the instruction; not loading means fixing the description. Not A: the description decides when it loads, not what the memo keeps. Not C: you checked the SKILL.md matched your text before uploading. Not D: a skill is instructions, so you test it and fix the one that failed. *Domain 5, Configuration and Knowledge Management (Knowledge Management).*
+
+**9. D.** A skill is instructions; the numbers still come from the run and still need checking. Not A: a skill doesn't check numbers unless you check them. Not B: the tests checked when it loads, not this memo's numbers. Not C: every run needs checking, whatever the month. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**10. A.** A skill's folder must match its name and sit at the top of the ZIP. Not B: Claude Free supports skills. Not C: there's no minimum length. Not D: naming the reader is fine. *Domain 5, Configuration and Knowledge Management (Knowledge Management).*
+
+**11. C.** MCP is the open standard most connectors are built on. Not A: a connector brings in a source at the time; it doesn't retrain the model. Not B: what a connector returns is a source you still trace. Not D: MCP is about connecting tools, not privacy. *Domain 4, Workflow Design and Integration (Tool Integration).*
+
+**12. B.** Allow once keeps the choice yours while you learn; allow always can come later for a read-only public source. Not A: read-only limits the risk, not the chance of an error you trace. Not C: the point is to use it with care, not never. Not D: each request shows you what the tool is doing. *Domain 6, Responsible Use, Data Protection, and Governance (Governance and Oversight).*
 
 </details>
 

@@ -127,6 +127,69 @@ Compare its findings with your own. Where it disagrees with you, go back to the 
 
 *Choose one.*
 
+**6.** The AI's comparison lists a fourth supplier that isn't in the quotes file. Which check catches this?
+
+- A. Recompute, since a fourth supplier changes the cheapest total.
+- B. Match: everything in the source appears once, and nothing is added.
+- C. Compare, since the extra supplier appears in two different places.
+- D. Trace, since every supplier's name in the result must come from a sentence in the quotes file.
+
+*Choose one.*
+
+**7.** The table says the chosen quote costs Rs 112,000, but the recommendation underneath says Rs 111,000. Which check finds this?
+
+- A. Match, since one of the two numbers isn't in the source and has to be taken out of the result.
+- B. Trace, since the recommendation's number has no line in the quotes.
+- C. Reject, since any number that differs means the whole job failed.
+- D. Compare: the same fact must say the same thing everywhere it appears.
+
+*Choose one.*
+
+**8.** The AI compared prices per box for one quote and per ream for the others, and recommended the wrong supplier. What decision fits?
+
+- A. Reject: fix the brief or input and run again in a fresh chat.
+- B. Correct: change the one price and keep the rest of the recommendation.
+- C. Accept: the other quotes were compared correctly, so most of it holds.
+- D. Correct: ask the AI in the same chat to recalculate that quote.
+
+*Choose one.*
+
+**9.** You have four checks written, and little time. Which one should you run first?
+
+- A. The quickest one, so that at least one check is done.
+- B. Compare, since it only needs the result and not the source.
+- C. The one that guards the decision: here, recomputing what Mariam will pay.
+- D. Whichever check the AI's result seems weakest on, once you've had a first look at it.
+
+*Choose one.*
+
+**10.** You ask Claude for a second opinion on ChatGPT's recommendation. Which instruction makes it most useful?
+
+- A. Redo the whole comparison from scratch and give your own recommendation.
+- B. Review against my checks, one by one, quoting evidence from the quotes.
+- C. Say whether you agree, in one word, so I can decide quickly.
+- D. Tell me which assistant you think is more reliable in general.
+
+*Choose one.*
+
+**11.** Quote B is the cheapest per ream on the page. Why might it still not be the right recommendation?
+
+- A. Per-ream prices are estimates, so suppliers usually charge more later.
+- B. Quality matters more than price, so the cheapest quote is a poor choice.
+- C. Mariam prefers suppliers she has used before, whatever their price on the page or delivered.
+- D. It may not be cheapest delivered, or may miss the 11 December deadline.
+
+*Choose one.*
+
+**12.** Your job record is finished. Who makes the final decision about which supplier to use?
+
+- A. Mariam, because the AI recommends, you check, and the owner decides.
+- B. You, because you ran the checks and know the numbers best.
+- C. The AI, because its recommendation passed your checks.
+- D. Faraz, because he places the orders with suppliers.
+
+*Choose one.*
+
 ### Answers
 
 <details>
@@ -141,6 +204,20 @@ Compare its findings with your own. Where it disagrees with you, go back to the 
 **4. B.** Tracing means finding each claim in the source it came from. Not A: asks the AI to vouch for itself. Not C: checks something else entirely. Not D: tests consistency, not truth, and "all month" isn't what the quote says. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*
 
 **5. A.** A small error you can fix, which doesn't change the decision, is a correction, and you record it. Not B: leaves a wrong number in the record. Not C: overreacts to a fixable slip. Not D: hands the decision back to the AI. *Domain 2, Output Evaluation and Quality Control (Review Depth and Escalation).*
+
+**6. B.** Match checks that the result has everything from the source, once, and nothing more. Not A: recompute checks numbers you work out, not who appears. Not C: compare checks one fact says the same everywhere. Not D: trace finds support for claims; match finds what's missing or added. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**7. D.** Compare checks one fact against itself across the result. Not A: match checks what's in or out of the result, not two copies of one fact. Not B: the clash is inside the result itself. Not C: reject is a decision, not a check, and this may be a small fix. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**8. A.** When a result is wrong at its root, you reject it and fix the cause, not patch the answer. Not B: the recommendation itself rests on the wrong basis. Not C: one wrong basis can flip the recommendation. Not D: the wrong basis came from the run; start fresh with a fixed brief. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**9. C.** Start with the check on the number someone will act on. Not A: speed isn't the order; the decision is. Not B: convenience doesn't make it the most important. Not D: letting the result choose is what writing checks first avoids. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**10. B.** A review against your checks, with quoted evidence, gives you things to settle at the source. Not A: a fresh answer is another result to check, not a review. Not C: agreement alone isn't evidence. Not D: the source decides, not which AI seems better. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**11. D.** Cheapest per ream on the page and cheapest delivered on time are different questions. Not A: nothing says the prices change; the basis and deadline matter. Not B: the job is cheapest delivered on time; quality isn't in the brief. Not C: the case gives no such preference. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**12. A.** The job record names who decides next; at Inkwell, that's the owner. Not B: you check and record; the decision about spending is Mariam's. Not C: a passed check makes it reliable, not the decider. Not D: placing orders isn't deciding which supplier to pay. *Domain 6, Responsible Use, Data Protection, and Governance (Governance and Oversight).*
 
 </details>
 

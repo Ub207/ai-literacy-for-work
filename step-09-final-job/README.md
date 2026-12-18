@@ -155,6 +155,69 @@ Your partner scores your job record on the [final job assessment](../docs/final-
 
 *Choose one.*
 
+**6.** Your final job checked a supplier's offer, and your checks showed it was wrong at its root, so you rejected it. Can your job record still meet the standard?
+
+- A. No, because a job record needs a finished deliverable to pass.
+- B. No, unless you rerun the job until the result can be accepted.
+- C. Yes, if it justifies the rejection and gives a recovery plan.
+- D. Yes, as long as the record has at least 70 points.
+
+*Choose one.*
+
+**7.** Your checks section has a line "Stop and ask me if…". What is it for?
+
+- A. Telling the AI when to pause for you instead of carrying on.
+- B. Telling the AI when it may stop checking its own work and hand the result straight to you.
+- C. Telling a partner when to stop your show-and-tell.
+- D. Telling the app when it may delete the chat.
+
+*Choose one.*
+
+**8.** You choose the AI Worker challenge for your final job. What must you show beyond a one-off job?
+
+- A. That it runs on a schedule while you're away, without you having to start it each time.
+- B. That it uses a different free model for each case.
+- C. That it sends its results without anyone reading them.
+- D. Its rules work on more than one case of the recurring job.
+
+*Choose one.*
+
+**9.** Your final job ran in your clone's my-job folder. When may you commit and push it?
+
+- A. Any time, since the fork is your own and nobody else can open it.
+- B. Only if everything in it is safe for anyone to read, because the fork is public.
+- C. Only after the AI confirms there's nothing private in it.
+- D. Not at all, since job folders can't be added to a fork.
+
+*Choose one.*
+
+**10.** You ask an AI to point out a gap in your brief, and it suggests a change. What should you do?
+
+- A. Take it, since the AI knows better what a brief needs.
+- B. Ignore it: an AI that sees the brief early will copy it into the result.
+- C. Decide whether to take it, since the brief is your decision.
+- D. Ask a second AI about the change, and take it only if both of the AIs agree on it.
+
+*Choose one.*
+
+**11.** An MCP App shows an interactive chart inside the chat, built from your connected data. What still applies?
+
+- A. Check what the chart shows against its source, as with any connector.
+- B. Nothing: an interactive chart reads live data, so it can't be wrong.
+- C. Only the three connector questions; once they're answered, the chart can be used.
+- D. It must be used only on a paid plan, so it can't be checked on Free.
+
+*Choose one.*
+
+**12.** Ambient AI Workers such as Claude Duet start work themselves while you're away. What does that make more important?
+
+- A. Nothing new: an ambient worker checks its own work before it acts, so you can rely on it.
+- B. Turning off approvals, so it can finish work without waiting.
+- C. Giving it access to every account, so it doesn't get stuck halfway.
+- D. Your limits, checks written in advance, and someone who reads what it did.
+
+*Choose one.*
+
 ### Answers
 
 <details>
@@ -169,6 +232,20 @@ Your partner scores your job record on the [final job assessment](../docs/final-
 **4. D.** It names a check, its evidence and what it found. Not A: describes confidence, not evidence. Not B: describes agreement, not evidence. Not C: describes the AI's own claim, not evidence. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*
 
 **5. B.** Personal data doesn't belong in a free AI plan without permission; made-up figures keep the practice safe. Not A: the company may still keep a copy for a time. Not C: asking changes nothing about where the data goes. Not D: the data has still left your hands. *Domain 6, Responsible Use, Data Protection, and Governance (Data Protection in Practice).*
+
+**6. C.** The deliverable must-have is met by the finished result or by a justified rejection with a recovery plan. Not A: a justified rejection with a recovery plan meets that must-have. Not B: rejecting well is part of the skill; the record shows it. Not D: points aren't enough; all three must-haves are needed. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**7. A.** Done when says when the job is finished; Stop and ask me if says when to come back to you first. Not B: the checks are yours; this line is about when it must ask. Not C: it's an instruction for the run, not for the presentation. Not D: it has nothing to do with chats; it's a point to pause for a person. *Domain 1, Task Definition and Prompting (Prompt Construction).*
+
+**8. D.** An AI Worker has a recurring responsibility, so its rules are tested on more than one case. Not A: free plans can't run it on a schedule, and it isn't needed. Not B: the model doesn't matter; the rules do. Not C: a person still reads and decides. *Domain 4, Workflow Design and Integration (Delegation and Workflow Design).*
+
+**9. B.** Your fork is public: commit only made-up or public material, with nothing that identifies a person or client. Not A: a public fork can be read by anyone. Not C: the AI's check is a claim; you decide what's safe. Not D: they can be, if the material is safe. *Domain 6, Responsible Use, Data Protection, and Governance (Data Protection in Practice).*
+
+**10. C.** AI can help at the two ends, but the decisions there are yours, because you answer for the result. Not A: its suggestion is input; you decide. Not B: asking it to find a gap is allowed. Not D: agreement doesn't make the decision yours. *Domain 1, Task Definition and Prompting (Prompt Construction).*
+
+**11. A.** An MCP App is a connector with a screen; what it shows is still a source you trace. Not B: live data can still be the wrong data or wrongly shown. Not C: the questions are about access; the results still need checking. Not D: MCP Apps work on Free; checking applies everywhere. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**12. D.** An AI Worker that acts while you're away needs may do, ask first and never, and a person still accountable. Not A: its account of its own work is still a claim. Not B: approvals are what keep a person in charge. Not C: least access is safer; give it only what it needs. *Domain 6, Responsible Use, Data Protection, and Governance (Governance and Oversight).*
 
 </details>
 

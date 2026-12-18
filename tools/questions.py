@@ -339,3 +339,8 @@ Q['09']=[
   ("Nothing more, as long as training on your chats is turned off in the app's settings.","the data has still left your hands")],
  D6+" (Data Protection in Practice)"),
 ]
+
+# Extra questions, so every step covers what it teaches (Zia, 18 Dec 2026)
+from questions_more import M as _M
+for _s, _qs in _M.items():
+    Q[_s] = Q[_s] + _qs

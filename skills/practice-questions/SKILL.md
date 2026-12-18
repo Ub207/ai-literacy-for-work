@@ -20,7 +20,7 @@ Learners are beginners, many reading English as a second language. Use short sen
 ## Before you start
 
 1. The first time in a chat, run `python3 scripts/practice.py selftest` (from this skill's folder). If anything fails, tell the learner not to trust the quiz until it's fixed, and stop.
-2. Find the step from the learner's words with `which` ("step 3", "3"). Steps 01 to 09 have five questions each; Steps 00 and 10 have none. If they give no step, ask "Which step?".
+2. Find the step from the learner's words with `which` ("step 3", "3"). Steps 01 to 09 have 11 to 14 questions each; Steps 00 and 10 have none. If they give no step, ask "Which step?".
 3. Run `count`, tell them how many questions there are, and ask whether to start at question 1 or carry on from a number.
 
 ## Each question

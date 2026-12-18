@@ -140,6 +140,69 @@ Run it in a new chat with the order file. Are the totals the same as your Englis
 
 *Choose one.*
 
+**6.** Hina writes the outcome of her brief as "A good summary of November." What is missing?
+
+- A. A word limit, since a summary has to say how many words it may use.
+- B. Mariam's name, since the outcome is where the reader is named.
+- C. A list of the AI's steps, since the outcome describes how the work should be done from start to end.
+- D. A test that shows the result is right, such as totals matching her line check.
+
+*Choose one.*
+
+**7.** The case facts and the order file disagree about an order. Which part of the brief should say what to do?
+
+- A. Format: the shape the result takes when sources clash.
+- B. Context: what to work from, and which source wins if two disagree.
+- C. Outcome: what done looks like once the clash is settled.
+- D. None: the AI is better placed to decide which source is right.
+
+*Choose one.*
+
+**8.** Why does the bootcamp ask you to write the brief yourself, not with AI?
+
+- A. The brief is your decision about the job; AI may critique it afterwards.
+- B. AI can't write in the four-part format, so its briefs come out in the wrong shape.
+- C. Free plans don't allow AI to write prompts for other AI apps.
+- D. Briefs written by AI are too long to paste into a free plan's chat box.
+
+*Choose one.*
+
+**9.** You want to test your brief, with no one around to read it. Which test is closest to swapping with a colleague?
+
+- A. Ask an AI to rewrite the brief so that it sounds clearer and more professional to any reader.
+- B. Run the brief once, and keep it if the result looks fine at a glance.
+- C. Ask an AI to list the questions it would need answered, without doing the job.
+- D. Count the words, and keep it if it is longer than half a page.
+
+*Choose one.*
+
+**10.** Why does the bootcamp put the order file in a Claude Project called Inkwell?
+
+- A. A Project checks the file for errors before any chat is allowed to use it.
+- B. Every chat in the Project can read the file, so you don't paste it again.
+- C. Files in a Project stay on your laptop, so they are safe for real data.
+- D. A Project makes Claude use a stronger model than an ordinary chat.
+
+*Choose one.*
+
+**11.** Your brief has no line on what to do when something is unclear. What is the AI most likely to do when it meets an odd row?
+
+- A. Stop and ask about the row, since apps are built to check before they guess.
+- B. Skip the row and say nothing, because unclear rows are left out by default.
+- C. Report it in a separate section, because apps flag odd data unprompted.
+- D. Ask, infer, refuse or quietly guess, and a guess looks like a fact.
+
+*Choose one.*
+
+**12.** Hina rewrites her brief in Roman Urdu and asks for the summary in English. What must stay exactly the same?
+
+- A. The definitions: what counts as a sale, owed or neither.
+- B. The word order, so the AI reads the parts in the same sequence.
+- C. The length, so the AI treats both briefs with the same care.
+- D. Nothing needs to match, because the AI translates as it reads.
+
+*Choose one.*
+
 ### Answers
 
 <details>
@@ -154,6 +217,20 @@ Run it in a new chat with the order file. Are the totals the same as your Englis
 **4. C.** Rules the work must keep to are constraints. Not A: this is context, the reader. Not B: this is format. Not D: this is the outcome's test. *Domain 1, Task Definition and Prompting (Prompt Construction).*
 
 **5. D.** Diagnose before you change anything: the cause may be a gap in the brief, a problem in the data, a slip by the model, or your own check. Then change one thing, tied to the cause, so you learn what fixed it and keep what works. Not A: throws away the parts that worked, before you know what failed. Not B: blames the app without finding the cause. Not C: adds nothing the AI can act on. *Domain 1, Task Definition and Prompting (Prompt Diagnosis and Iteration).*
+
+**6. D.** An outcome says what should exist when the job is done and how she will know it's right. Not A: length belongs in the format; the outcome needs a test of done. Not B: the reader belongs in the context. Not C: the plan comes from the AI; the outcome is the result and its test. *Domain 1, Task Definition and Prompting (Prompt Construction).*
+
+**7. B.** Context says who the work is for, what to work from, and which source wins. Not A: format is the result's shape, not which source to trust. Not C: the outcome is the result and its test, not the order of sources. Not D: leaving it open invites a guess that looks like a fact. *Domain 1, Task Definition and Prompting (Prompt Construction).*
+
+**8. A.** A brief records what you want and what counts; only you can decide that. Not B: AI can produce the format; the decisions in it must be yours. Not C: no such rule exists; the reason is whose decision the brief is. Not D: length isn't the reason; ownership of the decisions is. *Domain 1, Task Definition and Prompting (Prompt Construction).*
+
+**9. C.** The questions it lists show the gaps a reader would hit; it must not do the job or rewrite the brief. Not A: a polished brief can keep every gap. Not B: a result that looks fine can hide a guess. Not D: length says nothing about gaps. *Domain 1, Task Definition and Prompting (Prompt Construction).*
+
+**10. B.** A Project keeps files and instructions for every chat inside it; Claude Free allows up to five. Not A: a Project stores the file; it doesn't check it. Not C: a Project's files are stored by the company; the case data is practice data. Not D: the model is the same; the Project shares files and instructions. *Domain 5, Configuration and Knowledge Management (Knowledge Management).*
+
+**11. D.** Faced with a gap, an AI may ask, but it is just as likely to guess; the brief should say to list anything odd. Not A: AI apps often fill gaps without asking. Not B: there is no such default; it may count it, skip it or guess. Not C: some may, but you can't rely on it without a constraint. *Domain 1, Task Definition and Prompting (Prompt Construction).*
+
+**12. A.** The language of the brief can change; the definitions in it can't. Not B: word order can change with the language. Not C: length can change; meaning can't. Not D: a translation is something to check; the definitions must match. *Domain 1, Task Definition and Prompting (Prompt Construction).*
 
 </details>
 

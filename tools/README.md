@@ -5,7 +5,7 @@ These scripts built the order file and the practice questions. Learners never ne
 | Script | What it builds | How to run it (from the repo root) |
 | --- | --- | --- |
 | `orders.py` | The order data behind `case/orders-november.csv`, with its planted problems | `python3 tools/orders.py` |
-| `questions.py` + `patch.py` | The five practice questions in Steps 01 to 09 (`patch.py` holds later rewordings) | read by `build_q.py` |
+| `questions.py` + `patch.py` + `questions_more.py` | The practice questions in Steps 01 to 09: the first five (`patch.py` holds later rewordings), then the extra ones that cover the rest of each step | read by `build_q.py` |
 | `build_q.py` | Writes the **Practice questions** section into each step README | `python3 tools/build_q.py .` |
 | `build_skills.py` | The two skills in `skills/`: the practice-questions bank (from the steps), the job-record checker's copy of the standard, and both upload-ready ZIPs. Run it after changing practice questions or the final job assessment | `python3 tools/build_skills.py` |
 | `qcheck.py` | Checks the questions: right answers spread across A to D, and the right answer not usually the longest or shortest option | `python3 tools/qcheck.py .` |

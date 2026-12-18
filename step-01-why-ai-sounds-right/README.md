@@ -205,6 +205,78 @@ Your rule from instruction 8 should mention **evidence**: a source you opened, a
 
 *Choose one.*
 
+**6.** Two colleagues argue. One says Claude and ChatGPT are "the same thing"; the other says they are completely different. Which statement is most accurate?
+
+- A. They are the same model sold under two brand names, so their answers should match word for word.
+- B. Each app is built around a model, and the app adds its own chats, files, search and memory.
+- C. The app is the intelligence, and the model is only the screen and buttons you type into.
+- D. Only ChatGPT uses a large language model; Claude works from a fixed list of checked answers.
+
+*Choose one.*
+
+**7.** You ask Claude, "What did our shop sell last month?" without pasting anything. Why can't it answer correctly?
+
+- A. Free plans block questions about money, so it refuses all questions about sales figures.
+- B. It knows your sales but keeps them private until you prove you own the shop.
+- C. It needs a few minutes to search the shop's accounts first, so you should ask again later.
+- D. Your shop's sales aren't in its context, so it can only guess or ask you.
+
+*Choose one.*
+
+**8.** You want to test whether an app gives the same answer twice, without memory linking the two chats. What should you use?
+
+- A. Two incognito chats in Claude, or two temporary chats in ChatGPT, side by side.
+- B. Two ordinary chats, one straight after the other, in the same app with memory turned on.
+- C. One chat, asking the question twice and comparing the two replies.
+- D. Two chats in a Project, so both share the same files and instructions.
+
+*Choose one.*
+
+**9.** Faraz hands an app a whole task, "tidy up the drafts folder and list what you changed", and it plans and works through the steps itself, using tools on his files. Which rung of the ladder is this?
+
+- A. A chatbot: he asked for something, and it answered him.
+- B. An AI assistant: they worked on the drafts together, message by message.
+- C. An AI agent: it plans and works through a whole task, using tools.
+- D. An AI Worker: any AI that touches files counts as a worker.
+
+*Choose one.*
+
+**10.** You couldn't find a source the AI cited, and you couldn't prove it wrong either. Which verdict fits?
+
+- A. Right, since nothing you found contradicts it and the citation looked complete.
+- B. Unverified: it isn't used for anything that matters until someone checks it.
+- C. Wrong, since anything the AI says that you can't find has to be made up.
+- D. Partly right, since some of it is probably true even if you can't say which part.
+
+*Choose one.*
+
+**11.** Mariam photographs a supplier's handwritten price list and asks an app to read it. The app gives a tidy table of prices. What should she do with it?
+
+- A. Check every price against the photo, since apps can misread handwriting.
+- B. Use it as it is: reading text from a photo is simple copying, not writing.
+- C. Ask the app to read the photo a second time, and use the prices if both tables match.
+- D. Type the prices herself instead, because apps can't read images at all.
+
+*Choose one.*
+
+**12.** Hina asks a question in Roman Urdu and gets a fluent, confident answer. How should she treat it?
+
+- A. Trust it more, because the app answered in her own language without any mistakes.
+- B. Ignore it, because AI apps only give reliable answers in English.
+- C. Ask for an English translation and trust whichever version sounds more certain.
+- D. Check it against its evidence, exactly as she would check an answer in English.
+
+*Choose one.*
+
+**13.** Halfway through a job, Claude says you've reached your usage limit. What does the bootcamp suggest?
+
+- A. Upgrade to a paid plan at once, because the bootcamp can't be finished on a free plan's limits.
+- B. Delete your old chats, which frees space and lifts the limit straight away.
+- C. Switch to ChatGPT and carry on, then come back when the limit resets.
+- D. Make a second Claude account and keep going in the same app under a new name.
+
+*Choose one.*
+
 ### Answers
 
 <details>
@@ -219,6 +291,22 @@ Your rule from instruction 8 should mention **evidence**: a source you opened, a
 **4. B.** The model predicts likely text, so without a source it can produce a plausible name. Not A: if it had searched, the answer would show the page, and this happens without search too. Not C: chat answers aren't paid placements. Not D: a language model has no built-in directory of companies to look up; it writes from patterns. *Domain 3, Capability, Model, and Context Selection (Capability Selection).*
 
 **5. A.** Recomputing from the source is direct evidence. Not B: length and detail are how hallucinations look too. Not C: two models can make the same mistake. Not D: echoing your words says nothing about accuracy. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*
+
+**6. B.** The model is the engine and the app is what is built around it, so two apps can feel different on the same job. Not A: they are different companies' models, and even one model varies from run to run. Not C: it's the other way round: the model predicts the answer, the app is built around it. Not D: both are built on large language models, and neither looks answers up in a checked list. *Domain 3, Capability, Model, and Context Selection (Capability Selection).*
+
+**7. D.** The model knows only what is in its context: your messages, files and any memory. Your shop's data isn't there. Not A: free plans answer questions about money; the data is what's missing. Not B: it never had your sales, so there is nothing for it to keep private. Not C: an AI app can't reach your accounts unless you connect or paste them, and waiting changes nothing. *Domain 3, Capability, Model, and Context Selection (Context Management).*
+
+**8. A.** Incognito and temporary chats aren't saved and memory can't see them, so each chat starts clean. Not B: with memory on, notes from the first chat can shape the second. Not C: the second reply can see the first in the same chat. Not D: a Project deliberately shares files and instructions between chats. *Domain 3, Capability, Model, and Context Selection (Context Management).*
+
+**9. C.** An agent plans and works through a delegated task itself, using tools. An AI Worker adds a recurring responsibility, written rules and an accountable person. Not A: a chatbot answers questions; this one acted on files. Not B: he handed it the whole task instead of working message by message. Not D: a one-off task isn't a recurring responsibility with rules and an accountable person. *Domain 4, Workflow Design and Integration (Delegation and Workflow Design).*
+
+**10. B.** Unverified is an honest verdict, and an unverified answer isn't relied on. Not A: no contradiction isn't evidence that it holds. Not C: not finding it doesn't prove it false; that's unverified. Not D: partly right needs evidence for the part that holds. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*
+
+**11. A.** Reading images, documents and voice is multimodal, and the same rule applies: what it says about a photo still needs checking. Not B: it can misread handwriting or fill in what it can't see. Not C: two runs can misread the same thing. Not D: today's apps do read images; the point is to check what they read. *Domain 2, Output Evaluation and Quality Control (Output Evaluation and Fitness for Purpose).*
+
+**12. D.** The app works in Urdu and Roman Urdu, and in every language the rule is the same: judge by the evidence. Not A: fluent language says nothing about whether the facts are right. Not B: the apps work in Urdu too; the answer still needs checking. Not C: sounding certain is not evidence, in any language. *Domain 2, Output Evaluation and Quality Control (Hallucination Detection and Verification).*
+
+**13. C.** Claude Free's limit resets every five hours and every week, so you carry on in the other app. Not A: every step works on the free plans. Not B: the limit is on usage over time, not on saved chats. Not D: the suggestion is to switch apps; a second account changes nothing you learn. *Domain 3, Capability, Model, and Context Selection (Capability Selection).*
 
 </details>
 

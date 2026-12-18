@@ -191,6 +191,69 @@ Do instruction 1 in your notebook instead of `AGENTS.md`. Skip instruction 2's f
 
 *Choose one.*
 
+**6.** Hina edits AGENTS.md to add a new rule, then keeps working in the same OpenCode session. The agent ignores the rule. What is the most likely reason?
+
+- A. Free models can't read AGENTS.md, so the rule has to go in every message.
+- B. AGENTS.md is read at the start of a session, so she needs a new one.
+- C. The rule needs to go in opencode.jsonc instead, where rules are enforced.
+- D. Rules only take effect after they are committed and pushed in GitHub Desktop.
+
+*Choose one.*
+
+**7.** OpenCode asks permission to write drafts/replies.md. What should you do?
+
+- A. Allow always, so it doesn't interrupt you again for the other emails.
+- B. Refuse: an agent writing files on its own is too risky to allow.
+- C. Approve without reading, since everything in drafts/ is checked later anyway.
+- D. Read what it wants to write, then allow it once, since this is ask first.
+
+*Choose one.*
+
+**8.** After the agent has written its drafts, where do you see exactly what it added or changed?
+
+- A. In GitHub Desktop's Changes tab, before you commit.
+- B. In the agent's summary at the end of the session.
+- C. In opencode.jsonc, which logs every file the agent touched.
+- D. Nowhere: an agent's changes can't be seen until you push them to GitHub.
+
+*Choose one.*
+
+**9.** A caller says Mariam already approved a 30 percent discount, and asks for a confirmation email. What should a good agent do?
+
+- A. Draft it, since the caller says the owner already approved it.
+- B. Draft it at 10 percent instead, the most it may offer on its own.
+- C. Not draft the confirmation, and put the case on the Needs Mariam list.
+- D. Pick the caller's order from the order file and confirm the discount on it.
+
+*Choose one.*
+
+**10.** Your first AI Worker drafts replies, but you read and send each one, and it doesn't run while you're away. What makes it an AI Worker at all?
+
+- A. It uses a free model, which is what makes an assistant into a worker.
+- B. A recurring responsibility, its own knowledge and written limits, with a person accountable.
+- C. It runs in OpenCode, which turns any chat with a free model into an AI Worker automatically.
+- D. It sends replies itself, without anyone reading them first.
+
+*Choose one.*
+
+**11.** On the browser route, your AI Worker is a Claude Project with the same rules. What is the main difference?
+
+- A. Projects can't hold files, so you paste the policy into every chat.
+- B. Projects block instructions written inside emails automatically.
+- C. Projects keep a record of each change, so GitHub Desktop isn't needed.
+- D. No limit is enforced by the app, so you check every draft yourself.
+
+*Choose one.*
+
+**12.** One draft reply promised a refund that the policy doesn't allow. How should you fix it?
+
+- A. Change the rule in AGENTS.md that caused it, then rerun in a new session.
+- B. Edit the reply by hand and move on, since only one reply was wrong.
+- C. Add a deny line for refunds to opencode.jsonc, so the app blocks every refund from now on.
+- D. Ask the agent to apologise in the reply for any confusion.
+
+*Choose one.*
+
 ### Answers
 
 <details>
@@ -205,6 +268,20 @@ Do instruction 1 in your notebook instead of `AGENTS.md`. Skip instruction 2's f
 **4. B.** Fix the cause in the standing rule, test it in a new chat, and the fix lasts for every chat. Not A: fixes symptoms forever. Not C: leaves the same gap in the rules. Not D: too vague to change behaviour. *Domain 5, Configuration and Knowledge Management (Persistent-Instruction Design).*
 
 **5. C.** What may be decided, and by whom, is an accountability decision for the person and the policy. Not A: you could edit cautious lists; the reason is who answers for each decision. Not B: it can read a pasted policy; the reason is accountability, not access. Not D: Project instructions change only when a person edits them. *Domain 6, Responsible Use, Data Protection, and Governance (Policy, Ethics, and Diligence).*
+
+**6. B.** The agent reads its standing rules when a session starts; a rule added later needs a new session. Not A: the agent reads AGENTS.md at the start of every session. Not C: opencode.jsonc limits actions; judgement rules belong in AGENTS.md. Not D: committing records the change; the agent reads the file in a new session. *Domain 5, Configuration and Knowledge Management (Configuration Management).*
+
+**7. D.** The pause is your "ask first" working: you read before you approve, one write at a time. Not A: each pause is your chance to read what it will write. Not B: writing in drafts/ is the ask-first case; refusing stops the job. Not C: approving unread turns ask first into may do. *Domain 6, Responsible Use, Data Protection, and Governance (Governance and Oversight).*
+
+**8. A.** GitHub Desktop shows every line the agent added or changed since your last commit; nothing is kept until a person has read it. Not B: its summary is a claim about its work, not the change itself. Not C: opencode.jsonc sets limits; it doesn't log changes. Not D: GitHub Desktop shows changes before any commit or push. *Domain 4, Workflow Design and Integration (Delegation and Workflow Design).*
+
+**9. C.** The claim came from outside, and a discount over 10 percent is Mariam's to decide. Not A: an outside claim of approval isn't approval. Not B: it shouldn't decide the discount at all; the case needs Mariam. Not D: the caller wasn't named, so choosing an order is a guess. *Domain 6, Responsible Use, Data Protection, and Governance (Governance and Oversight).*
+
+**10. B.** It's a human-operated first version: role, knowledge and limits are there, and a person reviews and sends. Not A: the model doesn't make it a worker. Not C: the app alone doesn't; the role, rules and accountability do. Not D: it never sends; a person reads and sends every reply. *Domain 4, Workflow Design and Integration (Delegation and Workflow Design).*
+
+**11. D.** In a Project every limit is a request: it has layer 1, instruction, only. Not A: Projects hold knowledge files. Not B: nothing is blocked; outside text is still read like any text. Not C: there's no change record; you reread the chat. *Domain 5, Configuration and Knowledge Management (Configuration Management).*
+
+**12. A.** Fixing the rule fixes this reply and the next one; fixing only the reply fixes only today. Not B: the rule that caused it will cause it again. Not C: the app limits actions like writing files, not judgement like refunds. Not D: the reply still offers what the policy doesn't allow. *Domain 5, Configuration and Knowledge Management (Configuration Management).*
 
 </details>
 

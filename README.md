@@ -110,7 +110,7 @@ Every step has the same parts, so you always know where you are:
 - **The idea:** the concept, in a few minutes of reading. Your instructor talks it through.
 - **Do it:** numbered instructions, with prompts in boxes you copy and paste.
 - **Check it:** what a good result looks like, and what to look for when it isn't.
-- **Practice questions:** five questions in the style of the Claude Certified Associate exam, for home. Answer on your own, without AI, then open the answers.
+- **Practice questions:** 11 to 14 questions, enough to cover what the step teaches, in the style of the Claude Certified Associate exam, for home. Answer on your own, without AI, then open the answers.
 - **Reflection:** what you learned, what was hard and how you got past it, and what you'll do next on your own.
 - **Done when:** the boxes to tick before you move on.
 
