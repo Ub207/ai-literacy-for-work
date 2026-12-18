@@ -89,7 +89,7 @@ Every number must be the same everywhere it appears. Every caveat from instructi
 
 **5. Fix what was lost.** If a caveat went missing or a number changed, tell Claude exactly what to restore, and check again. Write in your notebook what was lost, if anything.
 
-**6. Download it.** Ask Claude to turn the memo into a Word document or a PDF (it uses a skill to make the file), then download it and save it in your practice folder as `november-memo`. Download your extra deliverable too, if it offers a download. Copy Faraz's message into your notebook.
+**6. Download it.** Ask Claude to turn the memo into a Word document or a PDF (it uses a skill to make the file), then download it and save it in your **My AI work** folder (not inside your clone) as `november-memo`. Download your extra deliverable too, if it offers a download. Copy Faraz's message into your notebook.
 
 ## Check it
 

@@ -80,7 +80,7 @@ The slides follow the steps, and the step is always the source: if they ever dis
 
 ## Choose a format
 
-The steps carry no days or times, so you can run them in any format: [Flexible delivery](flexible-delivery.md) covers university courses, schools, companies, online, self-paced and community groups, and the [localization guide](localization-guide.md) explains how to adapt the practice case to your country and language. Keep the order of the steps, and keep each step in one sitting where you can (Step 07 splits cleanly after instruction 2).
+The steps carry no calendar (only estimated lengths), so you can run them in any format: [Flexible delivery](flexible-delivery.md) covers university courses, schools, companies, online, self-paced and community groups, and the [localization guide](localization-guide.md) explains how to adapt the practice case to your country and language. Keep the order of the steps, and keep each step in one sitting where you can (Step 07 splits cleanly after instruction 2).
 
 | Format | How to split it |
 | --- | --- |
@@ -199,8 +199,9 @@ For each step: the **say it** line to open with, what to **watch for** as you wa
 - **Say it:** "A skill is instructions you write once, so any chat can do the job your way. A connector brings in a source. You still test the one and trace the other."
 - **Watch for:** skills written by AI (the instructions are the learner's own, from Steps 03 and 04), a ZIP whose folder name doesn't match the skill's `name` (the usual upload error), and tests run inside the *Inkwell* Project, where the Project's instructions can carry the format instead of the skill. For the connector: learners who choose **allow always**, and who skip the three questions or copy them from a neighbour.
 - **How to check:** there is no single right skill. Ask the learner to show you their `SKILL.md` (it must be their text), the two tests in the notebook (it loaded for the memo, not for the birthday message), and the memo's compare check against their checked summary: same numbers, every caveat kept. For the connector, ask them to open the page one step came from and show you the step on it. Their real-account decision should keep sending as **ask first** at the least, and they connected no real account.
+- **The two bootcamp skills:** point learners to [skills/README.md](../skills/README.md) after instruction 7: practice-questions (a quiz on any step's questions) and job-record-checker (what a partner will look for, without a score). Optional; most learners add them at home. Try both yourself first.
 - **The connector demonstration (optional, 5 minutes):** if you want to show a connector that reaches a real account, connect a practice Google account or calendar on your own laptop, show Claude reading it and asking permission before it acts, then disconnect. Learners don't connect real accounts in the bootcamp.
-- **If Claude is at its limit:** the learner pairs with a neighbour for the tests and writes their own skill and three answers; or does instructions 1 to 7 at home.
+- **If Claude is at its limit, or the account can't add skills or connectors:** the learner takes the step's **manual route** (skill pasted into a fresh chat, answer checked against Microsoft's own page), which finishes the step; or pairs with a neighbour for the tests.
 
 ### Step 06: Check Before You Trust (Module 2 starts)
 

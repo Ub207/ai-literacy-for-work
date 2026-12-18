@@ -20,6 +20,17 @@ Most AI courses teach you to ask AI questions. This bootcamp teaches the next st
 
 You learn by doing. Every step is a real job for a small business, done in Claude, ChatGPT and OpenCode, and checked by you. You don't read about checking AI; you catch it being wrong.
 
+**You'll learn to:**
+
+- understand how generative AI works, and why it can sound right and be wrong
+- evaluate AI-generated information against evidence
+- delegate a whole job with a structured brief
+- turn checked results into professional deliverables
+- write reusable AI skills, and connect AI to trusted sources
+- set up and supervise an AI Worker, with permissions and approval limits
+- find where an AI failure lives, and fix that
+- verify results, and stay accountable for them
+
 **New here?** Read the [Student Guide](docs/student-guide.md) first: what you need, how the work goes, and what finishing means, in five minutes. **Learning on your own?** See [Learning on your own](docs/independent-learning.md). **Teaching it?** Start with the [Instructor Guide](docs/instructor-guide.md) and the [slide decks](https://panaversity.github.io/ai-literacy-for-work/slides/), which open in any browser.
 
 ## The path: from chatbot to AI Worker

@@ -6,7 +6,7 @@ One page per job. It shows someone else (and you, next month) what was asked, wh
 JOB:            [what, for whom, by when]
 DATE:           [today]
 APP AND MODEL:  [for example, Claude (free); ChatGPT (free)]
-DATA USED:      [practice, made up, or names removed; nothing private]
+DATA USED:      [practice, made up, public, or authorised; nothing private]
 
 THE BRIEF
 [paste your four-part brief, or link to the chat]

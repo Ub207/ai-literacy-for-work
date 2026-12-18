@@ -52,7 +52,7 @@ What were our sales in November?
 
 Read the answer. The AI has no idea who "our" is, and no data. Note in your notebook what it did instead: did it ask for the data, explain how to work it out, or invent something?
 
-**2. Open the source.** Open `case/orders-november.csv` from your practice folder (it opens in Excel, Numbers, Google Sheets or any text editor). Read it for two minutes. How many rows are there? What do the columns mean? Read the **Facts you can rely on** in [case/README.md](../case/README.md#facts-you-can-rely-on) again.
+**2. Open the source.** Open `case/orders-november.csv` from your practice files (it opens in Excel, Numbers, Google Sheets or any text editor). Read it for two minutes. How many rows are there? What do the columns mean? Read the **Facts you can rely on** in [case/README.md](../case/README.md#facts-you-can-rely-on) again.
 
 **3. Hand over the whole job.** Start a **new chat** in Claude. Paste this, then open `orders-november.csv` in a text editor (or the GitHub page), copy all of it, and paste it on the line below:
 

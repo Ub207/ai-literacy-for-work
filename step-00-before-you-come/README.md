@@ -88,7 +88,7 @@ While you're in Claude's settings, do two more things:
 
 Menu names change from time to time. If you can't find the setting, ask either app: "Where do I turn off training on my chats in your settings?", then check its answer against what you see.
 
-**4. Start your notebook.** Create one document called **My AI notebook** in any app you like: Google Docs, Microsoft Word, Apple Notes or Pages. Each step tells you what to put in it. Write today's date and these three lines at the top:
+**4. Start your notebook, and a folder for your own work.** In your **Documents** folder, create a folder called **My AI work**. Everything you make or download in the bootcamp (memos, the skill you build, your final job's material) goes there, **not** inside the bootcamp folder: the bootcamp folder is for the practice files and, on the full route, the AI Worker's drafts, so GitHub Desktop shows only the changes you mean to commit. Then create one document called **My AI notebook** in any app you like: Google Docs, Microsoft Word, Apple Notes or Pages (if it's a file on your laptop, keep it in **My AI work**). Each step tells you what to put in it. Write today's date and these three lines at the top:
 
 ```text
 My AI notebook
@@ -148,6 +148,7 @@ You're ready for Module 1 when all of these are true (the full-route items only 
 - [ ] **Full route:** GitHub Desktop is signed in and your fork is cloned to `Documents/ai-literacy-for-work`.
 - [ ] **Full route:** OpenCode is installed, `inkwell-desk` (inside your clone) is open in it, and a free model listed its files. Its name is in your notebook.
 - [ ] Optional, full route: a Google AI Studio key is connected in OpenCode, and a Gemini model answered too.
+- [ ] A **My AI work** folder is in your Documents, outside the bootcamp folder.
 - [ ] **My AI notebook** exists, with your name and your goal at the top.
 - [ ] Your laptop, phone and power bank are fully charged.
 

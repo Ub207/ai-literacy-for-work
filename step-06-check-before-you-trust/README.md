@@ -161,7 +161,7 @@ In your notebook, answer in a line or two each:
 - [ ] Your recompute of all three quotes is in your notebook with the working.
 - [ ] Every claim that matters is traced to a line in the quotes.
 - [ ] You have a second opinion, and you settled any disagreement from the source.
-- [ ] Your first job record is complete, with a decision and who decides next.
+- [ ] Your first job record is complete, with a decision and who decides next. (Optional: ask the [job-record-checker skill](../skills/README.md) what your partner would look for.)
 
 ---
 

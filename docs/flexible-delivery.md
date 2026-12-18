@@ -1,6 +1,6 @@
 # Flexible Delivery: Teach It Anywhere
 
-The bootcamp is the curriculum: the steps, the practice case, the templates and the final job standard. How you deliver it (the calendar, the venue, the group size, registration) is yours to decide. The steps carry no days or times so that any school, university, company, government office, community group or single learner can use them as they are.
+The bootcamp is the curriculum: the steps, the practice case, the templates and the final job standard. How you deliver it (the calendar, the venue, the group size, registration) is yours to decide. The steps carry no calendar (no days, dates or clock times, only an estimated length for planning) so that any school, university, company, government office, community group or single learner can use them as they are.
 
 ## Delivery formats
 

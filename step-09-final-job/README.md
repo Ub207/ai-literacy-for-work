@@ -71,7 +71,7 @@ Write its role, its recurring responsibility, its knowledge (the files it works 
 
 **No job of your own?** Use this one (in the case, today is Monday 30 November 2026): *Using `case/orders-november.csv` and `case/shop-policy.md`, prepare a polite payment reminder for each customer who still owes Inkwell money, with the order ID, amount and days since the order, and a summary table for Mariam. The reminders must follow the policy and promise nothing it doesn't allow. Today is Monday 30 November 2026.* If the network is down, check the AI result in [`case/offline/payment-reminders.md`](../case/offline/payment-reminders.md) on paper instead.
 
-Write the job in one line in your notebook, and gather its material.
+Write the job in one line in your notebook, and gather its material in your **My AI work** folder.
 
 Bring the job's material with you. Everything from here is done in the session.
 
@@ -88,6 +88,8 @@ To run it as an agent, the way you did in Step 07: make a new folder for your jo
 **5. Check it.** Run your checks in order and write the evidence for each. Ask the other app for a second opinion if you have time, but settle any disagreement from the source.
 
 **6. Decide and record.** Accept, correct or reject, with a reason. Fill in your [job record](../templates/job-record.md): brief, checks, what each found, what you changed, **the deliverable** (the finished result, or, if you rejected the work, your evidence and recovery plan), your decision, who decides next, and one thing you'd do differently. If your job folder is in your clone and safe to share, save the job record there too, then commit and push it in GitHub Desktop (*Step 09: my final job*).
+
+> 🧰 **Before you present (optional):** if you added the [job-record-checker skill](../skills/README.md) in Step 05, paste your record into a new Claude chat and ask *Check my job record*. It won't score you or fix anything: it shows the gaps your partner is likely to see, with quotes. You decide what to change.
 
 **7. Show-and-tell.** In pairs, two minutes each. Tell your partner (on your own: record yourself saying it, on your phone or laptop, and keep the recording beside your job record):
 
@@ -206,9 +208,9 @@ Nothing about them replaces what you learned here. They make it more important. 
 
 ### Why a paid Claude plan, and Claude Desktop with the Chat and Code tabs
 
-You did this whole bootcamp for free, and the free plans are enough to learn. To use AI **professionally**, every working day, most people need a paid plan. On [Claude's plans page](https://claude.com/pricing), **Pro** costs US$20 a month (US$17 a month paid yearly), and adds:
+You did this whole bootcamp for free. Free tools are enough to finish it, and for many everyday tasks. But when AI becomes part of your **professional** work every day, the free limits and missing tools start to get in the way, and most people who work this way move to a paid plan. Weigh the benefits, the cost and your organisation's rules before you choose one. On [Claude's plans page](https://claude.com/pricing), **Pro** costs US$20 a month (US$17 a month paid yearly), and adds:
 
-- **More use:** at least five times Free's use in each five-hour session, so a job doesn't stop halfway because you hit a limit.
+- **More use:** at least five times Free's use in each five-hour session, so a long job is much less likely to stop halfway. Paid plans have limits too; they're just higher.
 - **Stronger models**, such as Opus, for long and difficult work.
 - **Claude Code**, **Claude Duet**, **Research**, and **Claude in Chrome**, none of which are on Free.
 
@@ -217,7 +219,7 @@ Then work in the **[Claude desktop app](https://claude.com/download)**, which ha
 - **Chat** is what you used in this bootcamp: thinking, writing, Projects, documents, skills and connectors.
 - **Code** lets Claude work directly on **a folder on your computer**: it reads every file in it, edits them and runs commands, asking your permission for anything you haven't allowed. Despite the name, it isn't only for programmers: the folder can hold reports, spreadsheets, policies or a whole Inkwell desk. If you took the full route, you already know the habits it needs from OpenCode: a folder of files, written rules, limits, and reading every change in **GitHub Desktop** before you commit it.
 
-Why this matters for professional work: real work lives in **files**, not in chats. A folder with written rules is something your colleague, or your manager, can read and check; a paid plan keeps the work from stopping at a usage limit; and the agent tools (Code, Duet) are where AI Workers run. Before you put **work** data into any plan, check your employer's AI policy: many organisations require a business plan (such as Claude Team) for company data. ChatGPT's paid plans offer similar tools if your workplace uses them.
+Why this matters for professional work: real work lives in **files**, not in chats. A folder with written rules is something your colleague, or your manager, can read and check; a paid plan gives you far more room before a usage limit; and the agent tools (Code, Duet) are where AI Workers run. Before you put **work** data into any plan, check your employer's AI policy: many organisations require a business plan (such as Claude Team) for company data. ChatGPT's paid plans offer similar tools if your workplace uses them.
 
 ### Decide
 

@@ -16,7 +16,7 @@ A record meets the standard with **70 points or more out of 100**, and **all thr
 
 **Must-have 2: a finished deliverable, or a justified rejection.** Your partner sees the actual result: the memo, table, reply or plan, ready for the person it's for. Or, if your checks showed the AI's work couldn't be trusted, a rejection with the evidence and a written recovery plan (what you'd change and run again). Rejecting unreliable work for a good reason is competence; a record with neither a result nor a recovery plan doesn't meet the standard.
 
-**Must-have 3: safe data.** Nothing private in the record or in what you pasted into the app: no real customer names with phone numbers, CNICs, passwords, bank or card details, or anything your employer or school would not let you share. Practice data, made-up data or data with names removed is fine.
+**Must-have 3: safe data.** Nothing private in the record or in what you pasted into the app: no real customer names with phone numbers, CNICs, passwords, bank or card details, or anything your employer or school would not let you share. Use fictional, public or explicitly authorised data. Never put confidential information, passwords, personal identifiers (such as names with phone numbers or CNICs) or sensitive organisational records into an AI service your organisation hasn't approved. Removing names alone is often not enough: other details can still identify a person or a client.
 
 ## Points
 

@@ -46,6 +46,8 @@ In Urdu and Roman Urdu too: see the [glossary](../docs/glossary.md).
 
 ## Do it
 
+> 🔁 **Can't upload a skill or add a connector?** Some accounts can't: a work account whose organisation turns these off, or a free account whose one custom connector is already in use. Take the **manual route**: write your skill in your notebook (instruction 2), then paste it at the top of a fresh chat as instructions and run both tests (instructions 5 to 7). For the connector, answer the three questions (instruction 8), ask the PivotTable question with web search on, and check the answer against Microsoft's own page, [Create a PivotTable to analyze worksheet data](https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576). In your notebook, write what the skill and the connector would have done for you automatically, and which permissions they would have needed. The manual route finishes the step.
+
 **1. Turn on what skills need.** In Claude, open **Settings**, then **Capabilities**, and make sure **Code execution and file creation** (in newer layouts, **Create and edit files**) is on: skills need it. Then open **Customize**, then **Skills**, and look at the example skills Anthropic provides. Each one shows its name and description. Pick one and read its description: when would Claude load it?
 
 **2. Write your skill yourself.** In your notebook, write your skill from your Step 03 brief and what you learned in Step 04. Use this shape, and fill in the instructions in your own words:
@@ -74,7 +76,7 @@ Write at least one line under each heading. The last three matter most: from Ste
 Package the text above, exactly as written, as an Agent Skill I can upload to Claude: a folder named inkwell-monthly-memo containing SKILL.md, zipped so that the folder sits at the top of the ZIP. Don't change my wording. If anything in it is unclear or breaks the skill format, tell me instead of fixing it.
 ```
 
-Download the ZIP file and save it in your practice folder. Before you upload it, ask Claude to show you the `SKILL.md` inside, and check it's your text, word for word.
+Download the ZIP file and save it in your **My AI work** folder (Step 00), not inside your clone of the bootcamp. Before you upload it, ask Claude to show you the `SKILL.md` inside, and check it's your text, word for word.
 
 **4. Upload it and turn it on.** In **Customize**, then **Skills**, choose **Add** (or **+**), upload your ZIP, and make sure the skill is switched on. If the upload is refused, read the message: the usual cause is the folder name not matching the skill's `name`.
 
@@ -95,6 +97,8 @@ Write a short, friendly message wishing Faraz a happy birthday from the Inkwell 
 Your memo skill should **not** load: a birthday message isn't a monthly memo. If it did, your description is too broad.
 
 **7. Improve it once.** If either test went wrong, find where the failure lives. The skill didn't load when it should have, or loaded when it shouldn't: fix the **description**. It loaded but missed a rule: fix that **instruction**. Change one thing, ask Claude to repackage the ZIP, upload it again (replacing the old one), and repeat the test that failed.
+
+> 🧰 **Two skills made for this bootcamp.** Now that you can upload a skill, you can add two that were written for this bootcamp: **practice-questions** (it quizzes you on any step's practice questions, one at a time) and **job-record-checker** (it shows you what your partner will look for in your job record). Both are optional and free: see [skills/README.md](../skills/README.md). Add them now or at home.
 
 **8. Answer the three questions, then connect a source.** Hina's problem is AI inventing Excel menus. A connector to an official source helps. Microsoft publishes one for its documentation, called **Microsoft Learn**. First, in your notebook, answer the three questions for it:
 
@@ -120,7 +124,7 @@ It needs no sign-in. Claude Free allows **one** custom connector at a time; you 
 Using Microsoft Learn, explain how to make a PivotTable in Excel that totals sales by customer. Give numbered steps, and after each step, the link to the Microsoft page it comes from.
 ```
 
-When Claude asks permission to use the connector's tool, choose **allow once**, not always: you're still learning what it does. When the answer comes back, **open one link** and trace two of the steps to that page. Is each step really there? Then ask the same question in a chat with the connector **off** and web search off. Which answer names menus you could find on the page? Write what you found.
+When Claude asks permission to use the connector's tool, choose **allow once**, not always: you're still learning what it does. When the answer comes back, **open one link** and trace two of the steps to that page. Is each step really there? Then ask the same question in a chat with the connector **off** and web search off. Which answer names menus you could find on the page? Microsoft's own instructions are on [Create a PivotTable to analyze worksheet data](https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576) if you want a third comparison. Write what you found.
 
 **10. Look in ChatGPT, and decide about real accounts.** In ChatGPT, open its settings and look for **skills** and **apps** (its name for connectors). What its free plan offers changes, so just note what you see; if you try one, the same three questions apply first. Then, in your notebook, answer the three questions for one connector that reaches a **real** account, such as Gmail or Google Drive, and write what you'd allow: may it read? draft? send? Don't connect it. Your instructor may demonstrate one.
 
@@ -215,6 +219,7 @@ In your notebook, answer in a line or two each:
 - [ ] The memo from your skill passed the Step 04 compare check.
 - [ ] Your three answers for Microsoft Learn are written, the connector is added, and two steps of its answer are traced to the page cited.
 - [ ] You wrote a decision for one real-account connector, and didn't connect it.
+- [ ] **Manual route instead:** your skill in your notebook, both tests run with it pasted into a fresh chat, two steps of an AI answer checked against Microsoft's page, and a note of what the skill and connector would have automated and the permissions they'd need.
 
 ---
 

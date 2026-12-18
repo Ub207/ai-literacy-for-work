@@ -30,7 +30,7 @@ The modules fit any schedule: two full days, four half-days, weekly sessions, or
 
 ## How each step works
 
-Every step has the same parts: **The idea** (a few minutes of reading), **Do it** (numbered instructions, with prompts in boxes you copy and paste), **Check it** (what a good result looks like), **Practice questions** (for home: answer on your own first, then open the answers), **Reflection** (three lines in your notebook) and **Done when** (the boxes to tick before you move on).
+Every step has the same parts: **The idea** (a few minutes of reading), **Do it** (numbered instructions, with prompts in boxes you copy and paste), **Check it** (what a good result looks like), **Practice questions** (for home: answer on your own first, then open the answers; or let the [practice-questions skill](../skills/README.md) quiz you), **Reflection** (three lines in your notebook) and **Done when** (the boxes to tick before you move on).
 
 Three templates come back again and again, until you can write them without looking: the [four-part brief](../templates/brief.md), the [checks](../templates/checks.md) you write before the work comes back, and the one-page [job record](../templates/job-record.md). New words are in the [glossary](glossary.md), in English, Urdu and Roman Urdu.
 
