@@ -120,9 +120,9 @@ You now have a folder `Documents/ai-literacy-for-work` on your laptop. Inside, t
 
 **8. Install OpenCode and open the Inkwell desk.** On Wi-Fi:
 
-1. Go to [opencode.ai/download](https://opencode.ai/download) and download the **Desktop** app for your laptop (Windows, macOS or Linux). Install it like any other app. If your laptop warns that the app came from the internet, check the download came from opencode.ai, then allow it.
+1. Go to [opencode.ai/desktop](https://opencode.ai/desktop) and download the **Desktop** app for your laptop (Windows, macOS or Linux). Install it like any other app. If your laptop warns that the app came from the internet, check the download came from opencode.ai, then allow it.
 2. Open OpenCode and open the `inkwell-desk` folder **inside** your clone: `Documents/ai-literacy-for-work/inkwell-desk`. Open that folder, not the whole bootcamp folder: its settings file holds the limits.
-3. In the model list, choose a model marked **Free**. Prefer one whose description says your data **isn't used for training**: on 18 December 2026 that included *DeepSeek V4.1 Flash Free* and *Hy4 flash Free*, but the list changes. Write the model's name in your notebook.
+3. Type `/models` to open the model list, and choose a model marked **Free**. Prefer one whose description says your data **isn't used for training**. On 20 December 2026 our pick was *DeepSeek V4.1 Flash 1214 Free* (its provider keeps nothing and doesn't train on it), but the list changes, so any free model that says so will do ([Free plans](../docs/free-plans.md#opencode-and-its-free-models)). Write the model's name in your notebook.
 4. Send:
 
 ```text

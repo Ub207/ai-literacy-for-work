@@ -52,7 +52,18 @@ You won't need any of these. They are listed so you know why the bootcamp doesn'
 | **Limits it enforces** | `opencode.jsonc` in the folder sets what the agent may do (**allow**), must ask you about (**ask**) and may never do (**deny**). Without such a file, OpenCode allows almost everything, including writing anywhere in your clone and running git, which is why the Inkwell desk ships with one that allows writing only in `drafts/` and denies every command |
 | **Old laptops** | It doesn't run on very old processors (for example Intel Core 2). those laptops take the browser route (Step 00), with a Claude Project in Step 07 |
 
-On 18 December 2026 the free models included DeepSeek V4.1 Flash Free and Hy4 flash Free (whose providers don't keep or train on your data), and several others that may. The list will have changed by the time you read this.
+Download it from [opencode.ai/desktop](https://opencode.ai/desktop).
+
+**Files, not live documents.** OpenCode reads and writes the files in its folder. It can make Word, Excel and PowerPoint files that you open yourself, or upload to Google Drive to edit as Docs, Sheets or Slides. It has no artifacts and no documents that update in the chat: Claude's free plan has those (see the table above). So use Claude or ChatGPT when you want to see and edit the result in the chat, and OpenCode when the job is a folder of files.
+
+### Today's free models (20 December 2026)
+
+This changes every few weeks, and we update it when it does.
+
+- **Our pick: DeepSeek V4.1 Flash 1214 Free.** Hosted, free for a limited time, and OpenCode lists it as keeping nothing and not training on it ([OpenCode Zen](https://opencode.ai/docs/zen/)). Choose it with `/models`. Hy4 flash Free has the same data terms. Other free models may keep or train on what you send.
+- **Fully private, on your own laptop: Muse Glimmer 1.5.** Meta's open model runs on your computer through [Ollama](https://ollama.com/download), so nothing you type leaves it, and it works without internet after the download. Install Ollama, run `ollama run muse-glimmer-1.5` in a terminal (about 19 GB; when its chat prompt appears, type `/bye`), then choose `ollama/muse-glimmer-1.5:30b` with `/models` in OpenCode. It needs a strong laptop: Ollama says a 32 GB Mac or a 24 GB graphics card. It is for after the bootcamp, or for work that must stay private, and never installed during a session: the download is too big for mobile data.
+
+**How free compares with paid.** The best paid model, Claude Opus 5.5, costs 4 dollars per million tokens (pieces of words) it reads and 20 dollars per million it writes ([Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)). On its makers' own tests, the free hosted model comes close on much everyday work, and the paid model still leads on long, hard jobs. The local model is weaker and slower than both. Don't trust a table: give a new model a job you've already done, whose right answer you know, and check its work.
 
 ### More free use: your own free keys (optional)
 
