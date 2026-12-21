@@ -46,6 +46,14 @@ The two modules climb one ladder, a rung at a time. Each rung hands AI more of t
 > [!NOTE]
 > **Module 1 is on Claude and ChatGPT. Module 2 is on OpenCode.** Module 1 teaches you to brief and check AI in the two chat apps everyone uses. Module 2 opens with checking in the chat apps (Step 06), then moves to OpenCode, a free AI agent that works on a folder of files, so you can build your first AI Worker, with limits the app itself enforces. Beside it you use **GitHub Desktop**, as in every Panaversity bootcamp: the agent saves its work in files, you read every line it changed, and only then do you commit and push it. The AI never commits for you. The chat apps stay open in Module 2 for second opinions. **Can't install apps on your laptop?** Take the **browser route**: Module 2 in Claude and ChatGPT only, with your first AI Worker in a Claude Project. Both routes finish the bootcamp ([Step 00](step-00-before-you-come/README.md#choose-your-route)).
 
+## Three layers of AI, and the next one: where this bootcamp fits
+
+As of December 2026, OpenAI and Anthropic ship the same three layers of AI product: **chat** (ChatGPT, Claude), **proactive** (OpenAI Dots, Claude Duet) and **hands-on** (OpenAI Skydive, Claude in Chrome). The fourth, **physical**, is our forecast for 2027 and beyond. These layers are a simple map of where AI at work is going.
+
+<img src="assets/three-layers-here.png" alt="The Three Layers of AI, and the Next One, with AI Literacy for Work marked: Use it on layer 1, and a first look at layers 2 and 3. From the top: layer 4, Physical, a forecast for 2027 and beyond, where AI runs machines, robots and devices and only a person restarts after a stop (Anthropic's Model Hardware Standard, in research preview); layer 3, Hands-on, where AI works a computer or browser signed in as you (OpenAI Skydive, Claude in Chrome); layer 2, Proactive, where AI comes to you first within standing rules you set (OpenAI Dots, Claude Duet); layer 1, Chat, where you ask or hand over a task (ChatGPT, Claude). A band at the foot: in every layer, people set the limits, AI acts within them, and people stay accountable." width="100%">
+
+**This bootcamp:** you **use** layer 1, chat, with Claude and ChatGPT, and take a first look at layers 2 and 3 in Step 09. The key difference: hands-on tools act **as you**; the AI Workers that businesses build act **as themselves**, with their own identity, written limits and a named owner. In every layer, people set the limits, AI acts within them, and people stay accountable. Read the full map in the book: [Three Layers and the Next One](https://agentfactory.panaversity.org/three-layers/).
+
 ## Who it's for
 
 Students, teachers, office workers, professionals, freelancers, business owners and anyone who wants to work well with AI. No coding and no AI experience needed. If you can use email, a web browser and a spreadsheet, you're ready.
