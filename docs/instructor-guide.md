@@ -125,7 +125,7 @@ The first day has about 6 hours 50 minutes of teaching and 85 minutes of breaks;
 | 4:30 to 5:20 | Meal break | |
 | 5:20 to 6:35 | A final job from start to finish | [Step 09](../step-09-final-job/README.md) |
 | 6:35 to 7:00 | Show-and-tell: present the job you checked (scored on the final job assessment) | Step 09, instruction 7 |
-| 7:00 to 7:15 | Look ahead: MCP Apps, ambient AI Workers (Claude Duet, OpenAI Dots), and why professionals use a paid plan and Claude Desktop's Chat and Code tabs | [Step 09, Look ahead](../step-09-final-job/README.md#look-ahead-where-ai-work-is-going-about-15-minutes) |
+| 7:00 to 7:15 | Look ahead: MCP Apps, ambient AI Workers (Claude Duet, OpenAI Dots), the three layers (chat, proactive, hands-on), and why professionals use a paid plan and Claude Desktop's Chat and Code tabs | [Step 09, Look ahead](../step-09-final-job/README.md#look-ahead-where-ai-work-is-going-about-15-minutes) |
 
 ## The opening demonstration (15 minutes)
 

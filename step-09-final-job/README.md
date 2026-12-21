@@ -280,6 +280,29 @@ In this bootcamp you were always there while the AI worked. The newest AI Worker
 
 Nothing about them replaces what you learned here. They make it more important. An AI Worker that acts while you're away needs the **limits** you set in Step 07 (may do, ask first, never), **checks** written before you trust its work (Step 06), and someone who **reads what it did** and decides (your job record). The person accountable is still you.
 
+### Three product layers: chat, proactive and hands-on
+
+As of December 2026, OpenAI and Anthropic offer the **same three layers** of product (not the three layers of control from Step 07). It is a simple map of what you will meet:
+
+| Layer | What it does | ChatGPT | Claude |
+| --- | --- | --- | --- |
+| **1. Chat** | You ask, or hand over a task. It answers, or works on the task on a cloud computer, or in the desktop app on a folder on your own computer, and hands back finished files (artifacts) such as documents and slides. It remembers you and keeps your work in Projects. You used this layer in this bootcamp; in Claude, cloud tasks and work on your own folders in the desktop app need a paid plan (checked 21 December 2026). | ChatGPT | Claude |
+| **2. Proactive** | It comes to you first, as above. You approve before it sends. | [Dots](https://openai.com/index/introducing-dots/) | [Claude Duet](https://claude.com/product/claude-duet) |
+| **3. Hands-on** | It works your computer or browser for you: it clicks, types and fills in forms. | [Skydive](https://openai.com/index/meet-skydive/): you speak or type, and it works your computer | [Claude in Chrome](https://claude.com/chrome): it works in your own Chrome browser |
+
+<img alt="The Three Layers of AI Products, and the Next One. Layer 1, Chat (ChatGPT, Claude): it answers, runs tasks on a cloud computer or on your own files through the desktop app, and hands back artifacts; you start the work. Layer 2, Proactive (OpenAI Dots, Claude Duet): it comes to you first; you set standing rules and approve what matters. Layer 3, Hands-on (OpenAI Skydive, Claude in Chrome): it works a computer or browser for you, signed in as you; you approve the actions that matter. Layer 4, Physical, a dashed forecast for 2027 (Anthropic's Model Hardware Standard, in research preview): it senses and acts in the physical world; you set the limits, and only a person can restart a machine after a stop. Each layer lists the book chapters and Panaversity bootcamps that teach it. Along the bottom: in every layer, people set the limits, AI acts within them, and people stay accountable." src="../assets/three-layers-of-ai.png">
+
+The proactive and hands-on layers are on paid plans only (checked 21 December 2026). Two things to remember. First, **in every layer, the rule is the same: you set the limits, the AI works within them, and anything that matters beyond them waits for you.** Skydive pauses for your review before actions such as sending a message, and Claude in Chrome waits for your OK before a purchase or anything that can't be undone. But approval is not automatic: Duet, for example, may not ask first when it runs a task you scheduled. That is why your limits matter. Second, a hands-on tool works **as you**, signed in to your own accounts. Whatever it does, it does in your name, so the limits you wrote in Step 07 (may do, ask first, never) matter even more.
+
+**Acts as you, or acts as itself.** The AI Workers that businesses build next work the other way: they act as themselves.
+
+| A hands-on tool (Skydive, Claude in Chrome) | An AI Worker built for a business |
+| --- | --- |
+| Uses your computer or browser | Has its own computer and browser |
+| Signed in as you | Has its own identity |
+| Can do whatever your accounts can | Can do only what its written limits allow |
+| You watch what it does | A named person answers for its work |
+
 ### Why a paid Claude plan, and Claude Desktop with the Chat and Code tabs
 
 You did this whole bootcamp for free. Free tools are enough to finish it, and for many everyday tasks. But when AI becomes part of your **professional** work every day, the free limits and missing tools start to get in the way, and most people who work this way move to a paid plan. Weigh the benefits, the cost and your organisation's rules before you choose one. On [Claude's plans page](https://claude.com/pricing), **Pro** costs US$20 a month (US$17 a month paid yearly), and adds:
