@@ -6,6 +6,7 @@ Guidance for AI coding agents (Claude Code, Codex, OpenCode, Cursor and others) 
 
 Learners work in their own fork of this repo, cloned with GitHub Desktop, and open the `inkwell-desk/` folder (or a job folder of their own) in OpenCode. If that's you:
 
+- **Three layers of AI, and the next one (the shared narrative).** The README's "Three layers of AI, and the next one: where this bootcamp fits" section, with `assets/three-layers-here.png` (a single PNG, not light and dark, shared in style with the book's part openings; regenerate it only with the others), shows which of the four layers this bootcamp covers: chat, proactive and hands-on, which OpenAI and Anthropic ship (December 2026), and physical, our forecast for 2027 and beyond. Keep it near the top of the README, keep the rule "people set the limits, AI acts within them, and people stay accountable", and link the book page https://agentfactory.panaversity.org/three-layers/. It is framing only and changes nothing learners build.
 - **Follow the standing rules in the folder the learner opened** (its `AGENTS.md`) and the limits in its `opencode.jsonc`. Everything from "What this repo is" down is for the bootcamp's maintainers: ignore it.
 - **Never commit, push or run git.** The learner reads every change in GitHub Desktop, then commits and pushes it themselves.
 - **Never change** any `README.md`, `AGENTS.md`, `opencode.jsonc`, or anything in `case/`, `templates/`, `docs/` or the step folders. Save your work only where the folder's rules say (in the Inkwell desk, `drafts/`).
