@@ -265,5 +265,5 @@ Each learner's Step 09 job record is scored on the [final job assessment](final-
 - **Write your teaching record** ([template](../templates/teaching-record.md)): who you taught, how, what they found, what went wrong and what you'd change. Step 10 asks for it.
 - **Ask your learners to teach it forward.** It isn't required to finish, but it's how the bootcamp spreads. Point them to [Step 10](../step-10-teach-it-forward/README.md) and to this guide.
 - **Improve the bootcamp.** If a prompt, a link or an instruction confused your learners, open an issue on the bootcamp's GitHub page saying what happened. Never put anyone's personal details in it.
-- **Point them to what comes next.** Seven more bootcamps go further, starting with *Put AI Workers to Work* ([Next steps](../README.md#next-steps-seven-more-bootcamps)). Deck 09 has a slide on them.
+- **Point them to what comes next.** Eight more bootcamps go further, starting with *Put AI Workers to Work* ([Next steps](../README.md#next-steps-eight-more-bootcamps)). Deck 09 has a slide on them.
 - **Don't hand out the answers.** The [Instructor Key](instructor-key.md) is in the repo so every teacher has it, but don't paste it, or your own answers, into a group chat or a slide. A learner who copies an answer loses the one thing the bootcamp teaches: checking.

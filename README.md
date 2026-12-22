@@ -157,9 +157,9 @@ A bootcamp starts a skill; using it keeps it. Each step ends with a reflection, 
 
 **After you finish, teach it once**, to a friend, a colleague, a class or a family member ([Step 10](step-10-teach-it-forward/README.md)). It isn't required, but it's how this bootcamp spreads, and how you learn it properly. That's why the [Instructor Guide](docs/instructor-guide.md) is here, public, and written for first-time teachers: what to do before you teach, formats and a sample timetable, the opening demonstration, notes for every step (what to say, what to watch for, and how to check a learner's answer from the files), the final job assessment, and what goes wrong in a room. It comes with **slide decks with speaker notes** for every block ([open them on the web](https://panaversity.github.io/ai-literacy-for-work/slides/), or from the [`slides`](slides/README.md) folder). You redo the practice case yourself before you teach, then compare your answers with the [Instructor Key](docs/instructor-key.md). Learners: leave the key until you've finished, because it gives away what your checks should find.
 
-## Next steps: seven more bootcamps
+## Next steps: eight more bootcamps
 
-This bootcamp is the on-ramp. When you've finished, seven hands-on bootcamps, open to everyone on GitHub, take you further. Each is a GitHub repo you fork and work through step by step, and each prepares you for an exam. They use the same habits you learned here: brief the AI, check its work, decide what it may do, and record it.
+This bootcamp is the on-ramp. When you've finished, eight hands-on bootcamps, open to everyone on GitHub, take you further. Each is a GitHub repo you fork and work through step by step, and each prepares you for an exam. They use the same habits you learned here: brief the AI, check its work, decide what it may do, and record it.
 
 <img alt="Next steps: this bootcamp is the on-ramp to bootcamp 1, Put AI Workers to Work, then three routes: managers, builders, founders and FDEs" src="assets/next-steps.png">
 
@@ -168,6 +168,7 @@ This bootcamp is the on-ramp. When you've finished, seven hands-on bootcamps, op
 - **Managers:** bootcamp 1. Manage AI Workers at work.
 - **Builders:** bootcamps 1, 2 and 3. Build and sell MCP apps and AI Workers.
 - **Founders and FDEs:** bootcamps 4, 5, 6 and 7, the four parts of the AI-Native Founders Academy. Start an AI-native company, or become a Forward Deployed Engineer (FDE), who builds AI solutions inside a client's business. Part I needs no other bootcamp first.
+- **Security:** bootcamp 8. Defend a company's network, people and AI with AI. It stands alone and needs no other bootcamp first, but you must be able to read simple code.
 
 | # | Bootcamp | Who it's for | What you learn | Prepares you for |
 | --- | --- | --- | --- | --- |
@@ -178,8 +179,9 @@ This bootcamp is the on-ramp. When you've finished, seven hands-on bootcamps, op
 | 5 | [Build Serverless Ambient AI Workers: Keep the Worker, Change the Model (Academy Part II)](https://github.com/panaversity/learn-ambient-ai-workers) | Academy learners, after Part I | Always-on AI Workers that act on events and switch models without a rewrite | PCSF-F |
 | 6 | [Build Composable AI Workers: Run Anywhere, Connect to Anyone (Academy Part III)](https://github.com/panaversity/learn-composable-ai-workers) | Academy learners, after Part II | AI Workers built from parts that run on any platform and connect to other businesses | PCSF-P |
 | 7 | [Build Physical AI Workers Ready for the Model Hardware Standard: AI-Native Factories, Robots and Humanoids in 2027 and Beyond (Academy Part IV)](https://github.com/panaversity/learn-physical-ai) | Academy learners, after Part III (it also has a direct entry) | AI Workers that sense and act in the physical world, with sensors, boards and robots, on simulators or a small kit | PCPAI-F |
+| 8 | [AI vs. AI: Hands-On Ethical Hacking and Cyber Defense Against ARTEX-Class Attackers](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity) | Anyone who can read simple code; no other bootcamp needed first | Build a company network, attack it only in your own lab, defend it, and build Sentinel, an AI Worker that watches for attacks while people approve every change | PCCD-F, then CCNA and SecAI+ |
 
-Bootcamps 2 to 7 are for people who will write code with AI, so they need a laptop you can install developer tools on. Bootcamp 1 doesn't. Unlike this one, some of them use paid plans or services for some steps; each repo says which, and what it costs, before you start.
+Bootcamps 2 to 8 are for people who will write code with AI, so they need a laptop you can install developer tools on. Bootcamp 1 doesn't. Unlike this one, some of them use paid plans or services for some steps; each repo says which, and what it costs, before you start.
 
 ## Getting help
 

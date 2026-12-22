@@ -339,7 +339,7 @@ You learn to drive by driving. The skill from this bootcamp fades in a month unl
 - **Week 4:** look back at your job records. Which checks found something? Which never did? Keep the useful ones.
 - **Any week, if OpenCode's free models run short:** add free OpenRouter or Google AI Studio keys to OpenCode, after reading [what to know first](../docs/free-plans.md#more-free-use-your-own-free-keys-optional).
 
-**When you want more:** seven more bootcamps go further, starting with *Put AI Workers to Work*, and including building your own MCP Apps (bootcamp 2) and ambient AI Workers (bootcamp 5), then routes for managers, builders, and founders and FDEs ([Next steps](../README.md#next-steps-seven-more-bootcamps)).
+**When you want more:** eight more bootcamps go further, starting with *Put AI Workers to Work*, and including building your own MCP Apps (bootcamp 2) and ambient AI Workers (bootcamp 5), then routes for managers, builders, founders and FDEs, and security ([Next steps](../README.md#next-steps-eight-more-bootcamps)).
 
 ---
 

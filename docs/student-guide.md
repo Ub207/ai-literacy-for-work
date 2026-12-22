@@ -90,7 +90,7 @@ You've finished the bootcamp when:
 
 **Then, recommended: teach it once.** Take someone new through the bootcamp ([Step 10](../step-10-teach-it-forward/README.md)), using the public [Instructor Guide](instructor-guide.md) and its [slide decks](https://panaversity.github.io/ai-literacy-for-work/slides/), which open in any browser. It isn't required to finish, but it's how the bootcamp spreads, and teaching it is how you learn it properly.
 
-**Next: seven more bootcamps.** This bootcamp is the on-ramp. Start with *Put AI Workers to Work*, then choose a route: managers, builders, or founders and FDEs. The README lists all seven ([Next steps](../README.md#next-steps-seven-more-bootcamps)).
+**Next: eight more bootcamps.** This bootcamp is the on-ramp. Start with *Put AI Workers to Work*, then choose a route: managers, builders, founders and FDEs, or security. The README lists all eight ([Next steps](../README.md#next-steps-eight-more-bootcamps)).
 
 ## Getting help
 
